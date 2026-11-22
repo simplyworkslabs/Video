@@ -1,0 +1,55 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local render workspace and batch recovery files
+.render/
+.batch/
+
+# Generated lesson outputs
+output/
+build/
+
+Food_Science_Explained/
+nvda_short/
+Season_05_Wonders_of_the_World/
+Spinach_Oxalates_Shorts/
+starlink_orbit/
+Vegetable_Oxalates_Shorts/
+
+YouTube_Video/*
+!YouTube_Video/JSON/
+!YouTube_Video/JSON/**
+
+# Timestamped migration backups created beside lesson collections
+*_backup_*/
+
+# Redundant packaged copies of the editable JSON collections
+YouTube/**/*.zip
+
+# Local tool and editor state
+.codex/
+.idea/
+.vscode/
+*.code-workspace
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+/data/
+

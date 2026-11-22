@@ -1,0 +1,50 @@
+{
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "active_theme": "light",
+  "themes": {
+    "light": {
+      "background_top": "FAF9F6",
+      "background_middle": "F0F6FF",
+      "background_bottom": "E8F2FF",
+      "primary_text": "243247",
+      "secondary_text": "64748B",
+      "loss": "DC4545",
+      "gain": "168A5B",
+      "highlight": "B7791F",
+      "card": "FFFFFF",
+      "border": "E2E8F0",
+      "accent": "5B8FD9",
+      "subtitle_background": "F8FBFF"
+    },
+    "dark": {
+      "background_top": "101827",
+      "background_middle": "101827",
+      "background_bottom": "101827",
+      "primary_text": "FFFFFF",
+      "secondary_text": "CBD5E1",
+      "loss": "EF4444",
+      "gain": "22C55E",
+      "highlight": "FBBF24",
+      "card": "182337",
+      "border": "334155",
+      "accent": "60A5FA",
+      "subtitle_background": "08111F"
+    }
+  },
+  "colors": {"background":"101827","panel":"182337","white":"FFFFFF","gray":"CBD5E1","red":"EF4444","green":"22C55E","gold":"FBBF24","blue":"60A5FA"},
+  "voice_engine": "edge_tts",
+  "edge_voice": "en-US-AvaNeural",
+  "edge_rate": "+8%",
+  "fallback_voice": "slt",
+  "scenes": [
+    {"id":1,"start":0,"end":8,"title":"THE PERCENTAGE TRAP"},
+    {"id":2,"start":8,"end":19,"title":"START WITH $100"},
+    {"id":3,"start":19,"end":32,"title":"THE 20% RECOVERY"},
+    {"id":4,"start":32,"end":42,"title":"THE ACTUAL RESULT"},
+    {"id":5,"start":42,"end":52,"title":"DIFFERENT STARTING POINTS"},
+    {"id":6,"start":52,"end":70,"title":"THE ROAD BACK"},
+    {"id":7,"start":70,"end":82,"title":"THE KEY LESSON"},
+    {"id":8,"start":82,"end":90,"title":"REMEMBER THIS"}
+  ]
+}
