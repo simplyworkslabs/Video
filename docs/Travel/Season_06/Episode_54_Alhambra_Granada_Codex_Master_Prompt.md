@@ -501,7 +501,6 @@ Season_6_Architectural_Icons/
 6. Generate multiple original image candidates per shot and archive prompts/provenance.
 7. Check every candidate for geometry, inscription, location, rights and era.
 8. Select approved images; regenerate rejected candidates.
-9. Animate 26 shots using stable image-to-video camera paths.
 10. Inspect motion for flicker, moving walls, malformed lions and water errors.
 11. Build exactly 5,370-frame visual master.
 12. Create and license music/SFX; mix against narration priorities.

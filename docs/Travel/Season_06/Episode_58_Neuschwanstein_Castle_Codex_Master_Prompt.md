@@ -6,7 +6,7 @@
 - Six distinct 179.000-second finished videos: EN, ZH-CN, DE-DE, ES-419, PT-BR, RU-RU. Shared approved original AI visual master; language-specific voice, subtitles, typography, and metadata.
 - Each MP4 exactly 1080×1920, constant 30 fps, 5,370 video frames, H.264 yuv420p and AAC audio; use ffprobe and record results.
 - 26 locked shots, six narrative acts, no shortened edit; transitions must fit within shot frame allocations, not add frames.
-- 26+ original AI-generated image masters with at least three independently generated candidates for hero shots 05, 20 and 21; original AI image-to-video animations and source/provenance manifest.
+- 26+ original AI-generated image masters with at least three independently generated candidates for hero shots 05, 20 and 21; 
 - Six complete scripts (drafts below), six timed SRT files, six localized thumbnail variants, six full YouTube metadata packages and six voice tracks.
 - Original or demonstrably commercially licensed soundtrack and sound effects; separate stems, editable timeline, manifests, QA report and publish-ready export package.
 - No sourced stock photos, webcams, social posts, copyrighted film stills, third-party architectural photographs, or unlicensed music in any final video. Reference research is for fact checking, not footage ingestion.
@@ -53,7 +53,6 @@ Total = 179 seconds = 5,370 frames. The first major architectural reveal must be
 - No people presented as actual recorded historical footage; original reenactments must be labeled in provenance and metadata.
 - No modern traffic, helicopters, construction cranes, advertisements, tourists in period reconstructions, or anachronistic equipment.
 - All shots composed vertical 9:16 with safe areas for subtitles; prioritize accurate physical scale, coherent shadows, reflections and natural parallax.
-- Use image-to-video camera movement only if geometry holds frame-to-frame; otherwise animate 2.5D layers from original generated stills.
 - Render candidate stills, contact sheets, and selected masters. Human/editor approval gate for hero compositions and architecture accuracy before video generation.
 
 ## 6. The complete locked 26-shot storyboard and image-generation prompts
@@ -355,7 +354,7 @@ These are editorial DRAFTS, not pre-certified native translations. Each language
 ## 13. Technical production implementation
 - Create a machine-readable timeline.json with start_frame, end_frame_exclusive, duration_frames, role, asset paths and localization references. Use exact integer frame arithmetic.
 - For each shot, calculate frames = duration_seconds × 30; concatenate losslessly through a single controlled render pipeline.
-- Use ffmpeg filters for scale/crop preserving 9:16, CFR 30, 1080×1920, pixel format yuv420p; avoid fractional frame offsets and VFR image-to-video output.
+- Use ffmpeg filters for scale/crop preserving 9:16, CFR 30, 1080×1920, pixel format yuv420p; avoid fractional frame offsets.
 - Example encoding target: libx264 -pix_fmt yuv420p -r 30 -frames:v 5370 -c:a aac -ar 48000 -movflags +faststart; adjust bitrate/CRF for high quality.
 - Verify output duration 179.000 seconds for video timeline, video frame count 5370, codec, resolution, audio stream, language and subtitle alignment. AAC audio may have codec padding; do not mistake container rounding for missing video frames.
 - Use frame-exact audio trimming/padding to target duration, preserve natural last sentence and ending music.

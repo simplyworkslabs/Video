@@ -498,7 +498,6 @@ For every shot:
 5. Verify Paris geography.
 6. Verify period accuracy.
 7. Select approved imagery.
-8. Animate with image-to-video.
 9. Check motion stability.
 10. Regenerate defective footage.
 11. Record provenance.
@@ -2118,7 +2117,6 @@ For each asset record:
 - Model version.
 - Generation date.
 - Seed, if available.
-- Image-to-video model.
 - Selected output.
 - Licensing terms.
 - Commercial-use conditions.
@@ -2222,7 +2220,6 @@ Use FFprobe to confirm:
 - No missing footage.
 - No black-frame gaps.
 - No corrupted transitions.
-- No frozen image-to-video failures.
 - No clipped subtitles.
 - No abrupt ending.
 - No persistent AI labels.

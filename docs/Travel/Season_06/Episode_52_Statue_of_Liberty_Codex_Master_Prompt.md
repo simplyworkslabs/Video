@@ -86,7 +86,7 @@ Research and fact-check **before** locking scripts or generating historical reco
 
 ### Shot-by-shot AI image-generation and animation briefs
 
-For **every** shot: generate 2–4 original candidates, inspect geometry and period accuracy, select the best, animate with controlled image-to-video movement, inspect first/middle/last frames, and regenerate if the copper face, crown rays, torch, tablet, or pedestal morphs. Use high-quality photorealistic cinematic imagery with a **vertical 9:16 composition**, physically plausible light, restrained film grain, rich atmospheric depth, no baked-in text. The quoted prompts below are **shot-specific positive prompts**; append the global negative prompt in §5.
+For **every** shot: generate 2–4 original candidates, inspect geometry and period accuracy, select the best, inspect first/middle/last frames, and regenerate if the copper face, crown rays, torch, tablet, or pedestal morphs. Use high-quality photorealistic cinematic imagery with a **vertical 9:16 composition**, physically plausible light, restrained film grain, rich atmospheric depth, no baked-in text. The quoted prompts below are **shot-specific positive prompts**; append the global negative prompt in §5.
 
 **SHOT 01 — A Torch Above the Mist | 00:00–00:03 | 3s**  
 Image prompt: “Photorealistic cinematic predawn extreme low-angle view of the Statue of Liberty on Liberty Island, New York Harbor, correct copper-green patina, right arm raised holding the authentic torch, seven-ray crown, left arm holding tablet, authentic pedestal, subtle blue mist, dramatic monumental scale, vertical 9:16.”  
@@ -404,7 +404,7 @@ For each language also produce 10–15 native search tags and an upload-ready `.
 
 ## 12. Copyright, provenance, and licensing
 
-All final footage must be newly AI-generated; research may use official museum/NPS photographs as factual references **only when allowed**, but no final frame may simply reproduce a sourced image. Document prompt, generation model/version, date, seed if available, source references consulted, image-to-video model, audio and voice provider, license terms, commercial-use eligibility, font license, and selected asset filename. AI generation does **not** guarantee freedom from third-party intellectual-property rights. Avoid using official agency logos, branded ferry signage, proprietary exhibition graphics, or copyrighted modern artwork without permission. No persistent AI labels or watermarks in the final image; provide accurate platform and metadata disclosures.
+All final footage must be newly AI-generated; research may use official museum/NPS photographs as factual references **only when allowed**, but no final frame may simply reproduce a sourced image. Document prompt, generation model/version, date, seed if available, source references consulted, audio and voice provider, license terms, commercial-use eligibility, font license, and selected asset filename. AI generation does **not** guarantee freedom from third-party intellectual-property rights. Avoid using official agency logos, branded ferry signage, proprietary exhibition graphics, or copyrighted modern artwork without permission. No persistent AI labels or watermarks in the final image; provide accurate platform and metadata disclosures.
 
 ## 13. Project structure
 
@@ -514,3 +514,10 @@ Season_6_Architectural_Icons/
 **Begin Episode 52 production now.** Create six complete premium cinematic Shorts about the Statue of Liberty, not a single translated video. Make the visuals entirely originally AI-generated; maintain historical accuracy and respectful treatment of immigration and liberty. Preserve the exact six-act 179-second / 26-shot format, and build an extraordinary second climax at 02:04–02:16. Independently refine all six narration drafts to native quality and actual act durations. Generate six thumbnails, six metadata packages, six SRT files, and six fully rendered, technically validated MP4s. Report blockers honestly and do not declare completion until every required output exists and passes QA.
 
 **Next planned episode: Episode 53 — Acropolis of Athens, Greece.**
+
+``` Bash
+
+powershell -ExecutionPolicy Bypass -File .\run_episode_52.ps1
+
+```
+

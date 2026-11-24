@@ -64,8 +64,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 
 **Original AI image prompt:** “Photorealistic vertical cinematic predawn silhouette of the Sydney Opera House on Bennelong Point, recognizable but accurately proportioned precast concrete roof shells, quiet Sydney Harbour, faint horizon glow, powerful architectural mystery, premium 9:16, no text.”
 
-**Image-to-video / camera:** Fast controlled reveal from water level, no geometric morphing. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
-
 **Sound direction:** Low cinematic impact; soft harbour wind.
 
 **QA:** Check real roof groups, historical period where relevant, harbour geography, image provenance, absence of generated text, and frame-exact shot length.
@@ -76,8 +74,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 **Narrative purpose:** Establish Bennelong Point before construction with respectful historical context.
 
 **Original AI image prompt:** “Historically researched cinematic artistic reconstruction of Bennelong Point and Sydney Harbour in the mid-1950s before Sydney Opera House construction, authentic era skyline and ferry vessels, plausible waterfront geography, natural daylight, premium photorealistic vertical 9:16, no modern opera house.”
-
-**Image-to-video / camera:** Slow harbour-level lateral glide. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
 
 **Sound direction:** Harbour ambience, restrained strings.
 
@@ -90,8 +86,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 
 **Original AI image prompt:** “Photorealistic cinematic 1950s architectural studio, period drafting table with original-looking but non-reproduced conceptual hand sketches of sculptural Sydney Opera House roof groups, tracing paper and drafting tools, natural window light, historically plausible interior, 9:16, no legible fabricated archival text.”
 
-**Image-to-video / camera:** Gentle push toward sketch. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
-
 **Sound direction:** Pencil scratch and subtle ticking.
 
 **QA:** Check real roof groups, historical period where relevant, harbour geography, image provenance, absence of generated text, and frame-exact shot length.
@@ -102,8 +96,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 **Narrative purpose:** Show design becoming an engineering challenge.
 
 **Original AI image prompt:** “Elegant cinematic close-up of abstract accurate architectural study models of the Sydney Opera House roof geometry in a mid-century design studio, cream sculptural forms and precise technical drawings, soft side light, photorealistic 9:16, no modern computers.”
-
-**Image-to-video / camera:** Slow orbit around stationary model. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
 
 **Sound direction:** Music rises with curiosity.
 
@@ -116,8 +108,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 
 **Original AI image prompt:** “Breathtaking photorealistic sunrise master shot of Sydney Opera House on Bennelong Point, geometrically accurate white and cream tiled precast roof shells, warm sandstone podium, believable Sydney Harbour Bridge in geographically correct distance, golden light over deep blue water, world-class cinematic vertical 9:16, no text.”
 
-**Image-to-video / camera:** Slow aerial-style pullback revealing whole site. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
-
 **Sound direction:** First orchestral bloom.
 
 **QA:** Check real roof groups, historical period where relevant, harbour geography, image provenance, absence of generated text, and frame-exact shot length.
@@ -128,8 +118,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 **Narrative purpose:** Reveal fine geometry and surfaces.
 
 **Original AI image prompt:** “Ultra-detailed architectural macro-to-medium view of authentic Sydney Opera House precast roof ribs and white glossy/matte cream ceramic tile cladding, correct repeating tile pattern, bright Australian sunlight, premium photorealistic 9:16.”
-
-**Image-to-video / camera:** Slow lateral track across roof. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
 
 **Sound direction:** Gentle wind and light strings.
 
@@ -142,8 +130,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 
 **Original AI image prompt:** “Cinematic photorealistic architectural tabletop model showing separate Sydney Opera House shell segment shapes organized as portions of a shared spherical geometric system, restrained transparent guide lines added only in postproduction, realistic mid-century engineering studio, vertical 9:16, no fake text.”
 
-**Image-to-video / camera:** Camera moves from model to one curved segment; overlays only in post. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
-
 **Sound direction:** Soft percussive pulse.
 
 **QA:** Check real roof groups, historical period where relevant, harbour geography, image provenance, absence of generated text, and frame-exact shot length.
@@ -154,8 +140,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 **Narrative purpose:** Show the actual engineering language.
 
 **Original AI image prompt:** “Photorealistic close-up of Sydney Opera House structural precast concrete roof ribs and carefully aligned joints, historically and architecturally credible details, sunlight raking across rib curvature, no fantasy supports, premium vertical 9:16.”
-
-**Image-to-video / camera:** Smooth upward tracing of a rib. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
 
 **Sound direction:** Subtle resonant structural sound.
 
@@ -168,8 +152,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 
 **Original AI image prompt:** “Cinematic low-angle view of the Sydney Opera House broad monumental podium and steps, authentic warm-toned paving and correct roof-shell silhouettes overhead, realistic visitors for scale, afternoon light, 9:16.”
 
-**Image-to-video / camera:** Measured rise up steps. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
-
 **Sound direction:** Footsteps and distant harbour.
 
 **QA:** Check real roof groups, historical period where relevant, harbour geography, image provenance, absence of generated text, and frame-exact shot length.
@@ -180,8 +162,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 **Narrative purpose:** Highlight glazed walls under shells.
 
 **Original AI image prompt:** “Photorealistic architectural detail of Sydney Opera House glass curtain walls beneath sculptural concrete roof forms, accurate glazing proportions and structural supports, sunlight reflections of Sydney Harbour, 9:16.”
-
-**Image-to-video / camera:** Slow push past reflections. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
 
 **Sound direction:** Quiet ambient score.
 
@@ -194,8 +174,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 
 **Original AI image prompt:** “Accurate cinematic elevated view across Sydney Harbour showing Sydney Opera House at Bennelong Point, Harbour Bridge at correct spatial relationship, Circular Quay and ferries with plausible scale, crisp Australian daylight, photorealistic vertical 9:16.”
 
-**Image-to-video / camera:** Wide slow lateral aerial-style move. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
-
 **Sound direction:** Ferry horn in distance.
 
 **QA:** Check real roof groups, historical period where relevant, harbour geography, image provenance, absence of generated text, and frame-exact shot length.
@@ -206,8 +184,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 **Narrative purpose:** Establish the purpose beyond the exterior.
 
 **Original AI image prompt:** “Cinematic photorealistic Sydney Opera House performance venue interior with accurate Concert Hall timber architectural features and audience seating layout, warm stage glow, empty before a performance, vertical 9:16; verify references before generation.”
-
-**Image-to-video / camera:** Slow dolly toward stage. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
 
 **Sound direction:** Orchestral tuning ambience.
 
@@ -220,8 +196,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 
 **Original AI image prompt:** “Historically plausible artistic reconstruction of a Danish architect in a late-1950s studio viewed from behind, studying sculptural roof models and plans for Sydney Opera House, period-correct clothing and equipment, warm light, photorealistic vertical 9:16, not an asserted authentic portrait.”
 
-**Image-to-video / camera:** Slow over-shoulder push. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
-
 **Sound direction:** Piano motif begins.
 
 **QA:** Check real roof groups, historical period where relevant, harbour geography, image provenance, absence of generated text, and frame-exact shot length.
@@ -232,8 +206,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 **Narrative purpose:** Construction crews and complexity.
 
 **Original AI image prompt:** “Historically researched photorealistic reconstruction of early 1960s Sydney Opera House construction at Bennelong Point, concrete podium works, era-correct cranes, scaffolding and worker clothing, geographically credible harbour background, vertical 9:16, no modern skyscrapers.”
-
-**Image-to-video / camera:** Controlled crane rise. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
 
 **Sound direction:** Restrained construction sounds.
 
@@ -246,8 +218,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 
 **Original AI image prompt:** “Photorealistic historical artistic reconstruction of 1960s construction workers positioning large precast concrete rib segments for Sydney Opera House roof, period-accurate crane rigging and temporary supports, technically plausible sequence, respectful human scale, vertical 9:16.”
 
-**Image-to-video / camera:** Slow close tracking along supported rib. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
-
 **Sound direction:** Cable tension and tools.
 
 **QA:** Check real roof groups, historical period where relevant, harbour geography, image provenance, absence of generated text, and frame-exact shot length.
@@ -258,8 +228,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 **Narrative purpose:** Show struggle and changing leadership.
 
 **Original AI image prompt:** “Historically plausible mid-1960s Sydney Opera House partially completed roof shells and scaffolding, workers and engineers reviewing plans from a safe viewpoint, authentic Sydney Harbour background, cinematic muted light, photorealistic 9:16.”
-
-**Image-to-video / camera:** Slow retreat emphasizing scale. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
 
 **Sound direction:** Music turns reflective.
 
@@ -272,8 +240,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 
 **Original AI image prompt:** “Cinematic photorealistic 1960s architectural office with rolled plans and a partly built Sydney Opera House visible beyond window as an artistic reconstruction, no invented readable headlines, moody natural light, vertical 9:16.”
 
-**Image-to-video / camera:** Stillness with subtle push. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
-
 **Sound direction:** Quiet strings; no melodrama.
 
 **QA:** Check real roof groups, historical period where relevant, harbour geography, image provenance, absence of generated text, and frame-exact shot length.
@@ -284,8 +250,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 **Narrative purpose:** Credit later designers and builders.
 
 **Original AI image prompt:** “Historically grounded cinematic artistic reconstruction of late-1960s to early-1970s Australian architectural and engineering team reviewing Sydney Opera House interior plans, era-correct drafting tools and materials, inclusive but historically plausible people, no fabricated portraits, 9:16.”
-
-**Image-to-video / camera:** Slow lateral track. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
 
 **Sound direction:** Measured rhythm returns.
 
@@ -298,8 +262,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 
 **Original AI image prompt:** “Photorealistic dramatic low-angle view from Sydney Opera House podium looking up along accurately shaped precast concrete roof shells with visible ribs and ceramic tiles, strong golden light, true architectural proportions, vertical 9:16.”
 
-**Image-to-video / camera:** Slow accelerating upward motion along roof contour. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
-
 **Sound direction:** Crescendo begins.
 
 **QA:** Check real roof groups, historical period where relevant, harbour geography, image provenance, absence of generated text, and frame-exact shot length.
@@ -310,8 +272,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 **Narrative purpose:** Awe at the elegant resolved geometry.
 
 **Original AI image prompt:** “Ultra-photorealistic cinematic close-up to elevated perspective following the Sydney Opera House authentic spherical-derived roof shell geometry, correct precast ribs and cream-white ceramic tile surface, golden-hour harbour light, no warped architecture, premium vertical 9:16.”
-
-**Image-to-video / camera:** Physically plausible smooth glide along roof edge, never pass through solid structure. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
 
 **Sound direction:** Full orchestral swell.
 
@@ -324,8 +284,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 
 **Original AI image prompt:** “Ultimate breathtaking photorealistic cinematic aerial-style reveal of complete Sydney Opera House on Bennelong Point, authentic roof grouping and tiled shells, sparkling natural daylight on Sydney Harbour, Harbour Bridge correctly positioned, city skyline and water in coherent geography, warm sunset, vertical 9:16, no text.”
 
-**Image-to-video / camera:** Grand pullback to broad harbour panorama. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
-
 **Sound direction:** Peak orchestral chord, then breathe.
 
 **QA:** Check real roof groups, historical period where relevant, harbour geography, image provenance, absence of generated text, and frame-exact shot length.
@@ -336,8 +294,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 **Narrative purpose:** Performance and public life.
 
 **Original AI image prompt:** “Photorealistic cinematic interior of Sydney Opera House Concert Hall before an orchestral performance, verified timber architecture, musicians preparing without recognizable celebrities, authentic stage layout, warm amber lighting, premium vertical 9:16.”
-
-**Image-to-video / camera:** Slow gentle push toward performers. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
 
 **Sound direction:** Soft original orchestra rehearsal texture.
 
@@ -350,8 +306,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 
 **Original AI image prompt:** “Photorealistic serene contemporary exterior of Sydney Opera House from waterfront promenade, accurate roof geometry and tiled texture, visitors approaching, warm afternoon sunlight, UNESCO significance conveyed by narration not invented plaques, vertical 9:16.”
 
-**Image-to-video / camera:** Measured lateral glide. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
-
 **Sound direction:** Reflective melody.
 
 **QA:** Check real roof groups, historical period where relevant, harbour geography, image provenance, absence of generated text, and frame-exact shot length.
@@ -362,8 +316,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 **Narrative purpose:** Architecture meets environment.
 
 **Original AI image prompt:** “Photorealistic cinematic Sydney Opera House and harbour water at sunset, warm sky, authentic geometry and geographic relationships, elegant reflections, Sydney Harbour Bridge in plausible background, vertical 9:16.”
-
-**Image-to-video / camera:** Slow drifting water-level shot. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
 
 **Sound direction:** Soft strings.
 
@@ -376,8 +328,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 
 **Original AI image prompt:** “Cinematic photorealistic silhouette of Sydney Opera House sculptural roof forms against lavender natural twilight, correct shell spacing, calm harbour, no event projection mapping or branded lights, vertical 9:16.”
 
-**Image-to-video / camera:** Very slow pullback. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
-
 **Sound direction:** Music simplifies to piano.
 
 **QA:** Check real roof groups, historical period where relevant, harbour geography, image provenance, absence of generated text, and frame-exact shot length.
@@ -388,8 +338,6 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 **Narrative purpose:** Close on architecture as collective cultural life.
 
 **Original AI image prompt:** “Emotionally resonant photorealistic final master shot of Sydney Opera House on Bennelong Point in natural blue-hour light, accurate white-tiled sculptural roof groups, harbour reflections, correct distant bridge placement, quiet Sydney skyline, no projected artworks or logos, premium vertical documentary 9:16.”
-
-**Image-to-video / camera:** Slow graceful retreat, ending on stable composed frame. Maintain geometry continuity; reject temporal morphing or impossible camera paths.
 
 **Sound direction:** Original piano and strings resolve; natural fade.
 
