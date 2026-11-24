@@ -1,0 +1,62 @@
+[
+  {
+    "text": "The",
+    "offset": 1000000,
+    "duration": 1500000
+  },
+  {
+    "text": "main",
+    "offset": 2625000,
+    "duration": 2625000
+  },
+  {
+    "text": "structure",
+    "offset": 5375000,
+    "duration": 4500000
+  },
+  {
+    "text": "was",
+    "offset": 10000000,
+    "duration": 1625000
+  },
+  {
+    "text": "complete",
+    "offset": 11750000,
+    "duration": 4875000
+  },
+  {
+    "text": "by",
+    "offset": 16750000,
+    "duration": 1625000
+  },
+  {
+    "text": "the",
+    "offset": 18500000,
+    "duration": 1250000
+  },
+  {
+    "text": "end",
+    "offset": 20125000,
+    "duration": 3000000
+  },
+  {
+    "text": "of",
+    "offset": 23250000,
+    "duration": 625000
+  },
+  {
+    "text": "March",
+    "offset": 24000000,
+    "duration": 4000000
+  },
+  {
+    "text": "eighteen",
+    "offset": 29875000,
+    "duration": 3500000
+  },
+  {
+    "text": "eighty-nine",
+    "offset": 33500000,
+    "duration": 6250000
+  }
+]

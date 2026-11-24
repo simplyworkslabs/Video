@@ -1,0 +1,34 @@
+{
+  "stems": [
+    {
+      "file": "audio/music/eiffel_score.wav",
+      "seconds": 179.0,
+      "channels": 2,
+      "sample_rate": 24000,
+      "peak_dbfs": -16.18,
+      "last_quarter_second_silent": true,
+      "sha256": "f0a3f2b94791ee5f93eeb570d61c8452cca155e3b67d1b00d7809bbe79b167c5"
+    },
+    {
+      "file": "audio/sound_effects/eiffel_foley.wav",
+      "seconds": 179.0,
+      "channels": 2,
+      "sample_rate": 24000,
+      "peak_dbfs": -19.472,
+      "last_quarter_second_silent": true,
+      "sha256": "32915cc34095be36b317230396c1a7f0f0bcac3d371a69543b52bd9608efec16"
+    },
+    {
+      "file": "audio/music/eiffel_original_mix_bed.wav",
+      "seconds": 179.0,
+      "channels": 2,
+      "sample_rate": 24000,
+      "peak_dbfs": -16.2,
+      "last_quarter_second_silent": true,
+      "sha256": "6c785b902f43ecdca5d3061506ab3ebe6b613e3273d6c7c4bff2d9cb81f425a8"
+    }
+  ],
+  "first_reveal_rms_dbfs": -33.229242998717666,
+  "climax_rms_dbfs": -28.71635266004352,
+  "climax_gain_db": 4.512890338674147
+}

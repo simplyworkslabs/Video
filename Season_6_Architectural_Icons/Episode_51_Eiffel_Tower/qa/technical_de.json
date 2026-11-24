@@ -1,0 +1,39 @@
+{
+  "file": "C:\\Projects\\Video\\Season_6_Architectural_Icons\\Episode_51_Eiffel_Tower\\output\\Episode_51_Eiffel_Tower_DE_Final.mp4",
+  "seconds": 179.0,
+  "frames": 5370,
+  "video": "1080x1920 30 fps CFR H.264",
+  "audio": "AAC",
+  "full_decode": "PASS",
+  "black_intervals": [],
+  "sample_peak_dbfs": -5.810996,
+  "true_peak_dbtp": -5.8,
+  "picture": {
+    "frames": 5370,
+    "minimum_ssim": 0.991729,
+    "mean_ssim": 0.9972026068901322,
+    "scope": "Every frame, outside designated title and caption areas. Not exhaustive OCR."
+  },
+  "proofs": "previews/de",
+  "sha256": "c159e8b215ff2f965c6ec74cea96caa7e5c0f0bd3225c4fb66e4737873a50320",
+  "picture_sha256": "2cc6027c85c8af39ff8d8a6ab55e1d197ecd4ecc983270d34071e4b4a73239ff",
+  "technical_pass": true,
+  "captions": {
+    "cues": 41,
+    "ordered": "PASS",
+    "max_lines": 2,
+    "replacement_characters": 0
+  },
+  "locale": "de-DE",
+  "voice": "de-DE-ConradNeural",
+  "tts_client": "7.3.1",
+  "recordings": 26,
+  "narration_sha256": "485382288aa247a0e2f8ba9ea8d346cefbdee5a8a65d7438838a47df7a03b03c",
+  "captions_sha256": "66cd87ae85c7fc924d53907e5817462d25cd3f65fac56e03c4d6a96774f3538b",
+  "mix_sha256": "3c6651705122d896b85c9ff9fd97b36c22beaf4f3c0e5e6f0468e2f98729dcc9",
+  "presented_audio_seconds": 179.0,
+  "timeline_sha256": "a9fb96397bef585aa5f1d1f2e474f12ee48b9da457ab26b428fa31a7f4319430",
+  "typography_sha256": "465b1d1171bb0fa1398647dfddbf6b4ce59a0a41e4f7fb60407a131aa98b24ab",
+  "bed_sha256": "6c785b902f43ecdca5d3061506ab3ebe6b613e3273d6c7c4bff2d9cb81f425a8",
+  "native_listening_review": "Pending"
+}

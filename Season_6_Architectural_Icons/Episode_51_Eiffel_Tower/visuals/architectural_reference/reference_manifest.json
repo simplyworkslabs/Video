@@ -1,0 +1,38 @@
+[
+  {
+    "id": "reference_modern",
+    "prompt": "Episode 51 Eiffel Tower working architectural reference, reference_modern. Create one originally generated photorealistic tall portrait image. Neutral modern whole-tower elevation as if photographed from a centered elevated position on the Champ de Mars axis with an undistorted telephoto lens. Tower centered with all of base and antenna in frame, diffuse daylight and plain sky to read structural shape. Long tapering open lattice, four curved legs (far pair naturally occluded), ornamental lower arch, broad first floor at 57m, narrower second at 115m, slender long shaft from there to compact summit cabin around 276m and modern narrow antenna to 330m. Subtle warm ochre-brown metal. Seamless portrait reference plate, no comparison collage or writing. Authentic scale, no lens bending, no text, no logos, no watermarks. The tower is completely unlit and has no decorative light show, sparkle, or beacon.",
+    "provider_output": "exec-bfbb5a3b-5053-4dc8-9709-38394a4608ed.png",
+    "generation_date": "2026-11-23T21:03:16.704445+00:00",
+    "service": "OpenAI built-in image generation",
+    "model": "Version not exposed",
+    "seed": null,
+    "output_file": "visuals/architectural_reference/reference_modern.png",
+    "selected": true,
+    "sha256": "b258f21ef143cc15a5559c40e073b1128b2405d39cb03e3d4b840cf65cf549a0"
+  },
+  {
+    "id": "reference_1889",
+    "prompt": "Episode 51 Eiffel Tower working architectural reference, reference_1889. Create one originally generated photorealistic tall portrait image. 1889 World’s Fair, architectural reference plate of the original Eiffel Tower in reddish-brown painted puddled iron, neutral natural daylight. Entire historical silhouette from its four widely spaced curved legs to compact upper observation cabin and thin flagpole, no modern broadcast antennas. Broad first deck, narrower second deck, very slender top shaft, decorative lower arches, period grounds and no modern skyline. Aesthetic is a faithful photographic artistic reconstruction, rather than a weathered imitation of archival media. Authentic scale, no lens bending, no text, no logos, no watermarks. The tower is completely unlit and has no decorative light show, sparkle, or beacon.",
+    "provider_output": "exec-91493754-5a15-4fb8-8b0b-c4a6109ac40a.png",
+    "generation_date": "2026-11-23T21:03:38.641840+00:00",
+    "service": "OpenAI built-in image generation",
+    "model": "Version not exposed",
+    "seed": null,
+    "output_file": "visuals/architectural_reference/reference_1889.png",
+    "selected": true,
+    "sha256": "4adb2513962e03d8a8b179af60bb5629cb35431ae6d83537a02a0052e099e10b"
+  },
+  {
+    "id": "reference_axis",
+    "prompt": "Episode 51 Eiffel Tower working architectural reference, reference_axis. Create one originally generated photorealistic tall portrait image. Architecturally plausible modern Paris survey-style elevated oblique photo with Tour Eiffel centered on the left bank at the northwest end of the long Champ de Mars axis; Pont d’Iéna continues that axis across the Seine to the Trocadéro on the opposite, right bank, with the curved Chaillot wings where visible, and École Militaire far behind the tower down the long park axis. Keep one continuous Seine crossing the axis and clean compact Haussmann street blocks. Clearly visible actual four-legged tapering iron tower with two broad lower platforms and upper cabin. No misplaced Arc de Triomphe, no oversized copy of another Paris landmark. Soft natural daylight. Authentic scale, no lens bending, no text, no logos, no watermarks. The tower is completely unlit and has no decorative light show, sparkle, or beacon.",
+    "provider_output": "exec-ff2044e0-b11b-4821-8b00-0c1151c60a27.png",
+    "generation_date": "2026-11-23T21:04:03.004429+00:00",
+    "service": "OpenAI built-in image generation",
+    "model": "Version not exposed",
+    "seed": null,
+    "output_file": "visuals/architectural_reference/reference_axis.png",
+    "selected": true,
+    "sha256": "df6361fcbcbabaf40e1a17b646411e5b78c2ba53018104910b18502aea259519"
+  }
+]

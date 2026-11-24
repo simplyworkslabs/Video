@@ -1,0 +1,211 @@
+{
+  "episode": 51,
+  "language": "en",
+  "locale": "en-US",
+  "voice": "en-US-AvaNeural",
+  "rate": "+0%",
+  "runtime": 179,
+  "sections": [
+    [
+      0,
+      3
+    ],
+    [
+      3,
+      18
+    ],
+    [
+      18,
+      70
+    ],
+    [
+      70,
+      100
+    ],
+    [
+      100,
+      165
+    ],
+    [
+      165,
+      179
+    ]
+  ],
+  "blocks": [
+    {
+      "shot": "01",
+      "start": 0,
+      "end": 2.9,
+      "text": "Would Paris build this today?"
+    },
+    {
+      "shot": "02",
+      "start": 3.1,
+      "end": 7.9,
+      "text": "Before the tower, pale roofs lined Paris."
+    },
+    {
+      "shot": "03",
+      "start": 8.1,
+      "end": 12.9,
+      "text": "Two engineers imagined an iron tower three hundred metres high."
+    },
+    {
+      "shot": "04",
+      "start": 13.1,
+      "end": 17.9,
+      "text": "Work began in January, eighteen eighty-seven."
+    },
+    {
+      "shot": "05",
+      "start": 19.5,
+      "end": 24.9,
+      "text": "The Eiffel Tower. Built for the World’s Fair of eighteen eighty-nine."
+    },
+    {
+      "shot": "06",
+      "start": 25.1,
+      "end": 31.9,
+      "text": "With its antennas, the tower now reaches three hundred and thirty metres."
+    },
+    {
+      "shot": "07",
+      "start": 32.1,
+      "end": 38.9,
+      "text": "Four splayed legs carry the tower. Its open lattice helps it face the wind."
+    },
+    {
+      "shot": "08",
+      "start": 39.1,
+      "end": 45.9,
+      "text": "About two and a half million rivets join the ironwork."
+    },
+    {
+      "shot": "09",
+      "start": 46.1,
+      "end": 51.9,
+      "text": "The first deck spans the widening legs."
+    },
+    {
+      "shot": "10",
+      "start": 52.1,
+      "end": 58.9,
+      "text": "Engineers had to make lifts work along those curving legs."
+    },
+    {
+      "shot": "11",
+      "start": 59.1,
+      "end": 64.9,
+      "text": "Across the Seine, the Trocadéro faces the tower."
+    },
+    {
+      "shot": "12",
+      "start": 65.1,
+      "end": 69.9,
+      "text": "In eighteen eighty-nine, nothing built stood taller."
+    },
+    {
+      "shot": "13",
+      "start": 70.1,
+      "end": 76.9,
+      "text": "Maurice Koechlin and Émile Nouguier proposed the iron tower."
+    },
+    {
+      "shot": "14",
+      "start": 77.1,
+      "end": 84.9,
+      "text": "Stephen Sauvestre refined its appearance. Gustave Eiffel led the project."
+    },
+    {
+      "shot": "15",
+      "start": 85.1,
+      "end": 91.9,
+      "text": "The works at Levallois-Perret prefabricated the pieces. Crews set hot rivets on site."
+    },
+    {
+      "shot": "16",
+      "start": 92.1,
+      "end": 99.9,
+      "text": "The main structure was complete by the end of March, eighteen eighty-nine."
+    },
+    {
+      "shot": "17",
+      "start": 100.1,
+      "end": 107.9,
+      "text": "Some artists argued that the tower would overwhelm Paris. The fair drew crowds to it."
+    },
+    {
+      "shot": "18",
+      "start": 108.1,
+      "end": 115.9,
+      "text": "Soon, instruments on the summit were measuring the weather."
+    },
+    {
+      "shot": "19",
+      "start": 116.1,
+      "end": 123.9,
+      "text": "Follow the ironwork as it narrows toward the sky."
+    },
+    {
+      "shot": "20",
+      "start": 126.0,
+      "end": 129.9,
+      "text": "Higher, past the lattice."
+    },
+    {
+      "shot": "21",
+      "start": 132.4,
+      "end": 135.9,
+      "text": "And now, Paris."
+    },
+    {
+      "shot": "22",
+      "start": 136.1,
+      "end": 143.9,
+      "text": "Wireless tests sent signals to the Panthéon. Military radio later made the tower strategically useful."
+    },
+    {
+      "shot": "23",
+      "start": 144.1,
+      "end": 150.9,
+      "text": "Its original concession ran for twenty years. Radio helped make a case for keeping it."
+    },
+    {
+      "shot": "24",
+      "start": 151.1,
+      "end": 157.9,
+      "text": "Along the Seine, the rooflines still meet the river."
+    },
+    {
+      "shot": "25",
+      "start": 158.1,
+      "end": 164.9,
+      "text": "The tower has become part of how we see this city."
+    },
+    {
+      "shot": "26",
+      "start": 165.5,
+      "end": 176.75,
+      "text": "Engineers once asked how far iron could reach. Paris has spent generations discovering how far their idea could go."
+    }
+  ],
+  "fit_within_sections": true,
+  "launcher": "run_episode_51.ps1",
+  "editorial_fallbacks": {
+    "06": [
+      "Modern antennas take it to three hundred and thirty metres."
+    ],
+    "13": [
+      "Koechlin and Nouguier proposed the tower."
+    ],
+    "14": [
+      "Sauvestre refined its design. Eiffel led the project."
+    ],
+    "16": [
+      "The iron frame was finished in March, eighteen eighty-nine."
+    ],
+    "22": [
+      "Wireless tests, then military radio, helped secure its future."
+    ]
+  }
+}

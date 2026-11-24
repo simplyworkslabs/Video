@@ -1,0 +1,52 @@
+[
+  {
+    "text": "O",
+    "offset": 1000000,
+    "duration": 750000
+  },
+  {
+    "text": "primeiro",
+    "offset": 1875000,
+    "duration": 4125000
+  },
+  {
+    "text": "piso",
+    "offset": 6125000,
+    "duration": 3500000
+  },
+  {
+    "text": "ocupa",
+    "offset": 9750000,
+    "duration": 4000000
+  },
+  {
+    "text": "o",
+    "offset": 13875000,
+    "duration": 375000
+  },
+  {
+    "text": "vão",
+    "offset": 14375000,
+    "duration": 3000000
+  },
+  {
+    "text": "entre",
+    "offset": 17500000,
+    "duration": 1750000
+  },
+  {
+    "text": "os",
+    "offset": 19375000,
+    "duration": 875000
+  },
+  {
+    "text": "quatro",
+    "offset": 20375000,
+    "duration": 3125000
+  },
+  {
+    "text": "apoios",
+    "offset": 23625000,
+    "duration": 6000000
+  }
+]

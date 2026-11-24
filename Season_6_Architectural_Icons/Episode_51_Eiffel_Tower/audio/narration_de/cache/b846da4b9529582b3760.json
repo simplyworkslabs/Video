@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Die",
+    "offset": 1000000,
+    "duration": 1625000
+  },
+  {
+    "text": "erste",
+    "offset": 2750000,
+    "duration": 3000000
+  },
+  {
+    "text": "Plattform",
+    "offset": 5875000,
+    "duration": 5750000
+  },
+  {
+    "text": "überspannt",
+    "offset": 11750000,
+    "duration": 5000000
+  },
+  {
+    "text": "die",
+    "offset": 16875000,
+    "duration": 1125000
+  },
+  {
+    "text": "vier",
+    "offset": 18125000,
+    "duration": 1875000
+  },
+  {
+    "text": "Beine",
+    "offset": 20125000,
+    "duration": 4625000
+  }
+]

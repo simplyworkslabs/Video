@@ -1,0 +1,67 @@
+[
+  {
+    "text": "Na",
+    "offset": 1000000,
+    "duration": 2000000
+  },
+  {
+    "text": "outra",
+    "offset": 3125000,
+    "duration": 2625000
+  },
+  {
+    "text": "margem",
+    "offset": 5875000,
+    "duration": 3750000
+  },
+  {
+    "text": "do",
+    "offset": 9750000,
+    "duration": 1125000
+  },
+  {
+    "text": "Sena",
+    "offset": 11000000,
+    "duration": 4125000
+  },
+  {
+    "text": "o",
+    "offset": 17750000,
+    "duration": 625000
+  },
+  {
+    "text": "Trocadéro",
+    "offset": 18500000,
+    "duration": 5875000
+  },
+  {
+    "text": "fica",
+    "offset": 24500000,
+    "duration": 2875000
+  },
+  {
+    "text": "de",
+    "offset": 27500000,
+    "duration": 1000000
+  },
+  {
+    "text": "frente",
+    "offset": 28625000,
+    "duration": 3875000
+  },
+  {
+    "text": "para",
+    "offset": 32625000,
+    "duration": 1500000
+  },
+  {
+    "text": "a",
+    "offset": 34250000,
+    "duration": 500000
+  },
+  {
+    "text": "torre",
+    "offset": 34875000,
+    "duration": 3625000
+  }
+]

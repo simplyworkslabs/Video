@@ -1,0 +1,82 @@
+[
+  {
+    "text": "A",
+    "offset": 1000000,
+    "duration": 1000000
+  },
+  {
+    "text": "concessão",
+    "offset": 2125000,
+    "duration": 5750000
+  },
+  {
+    "text": "original",
+    "offset": 8000000,
+    "duration": 5750000
+  },
+  {
+    "text": "era",
+    "offset": 13875000,
+    "duration": 1750000
+  },
+  {
+    "text": "de",
+    "offset": 15750000,
+    "duration": 1125000
+  },
+  {
+    "text": "vinte",
+    "offset": 17000000,
+    "duration": 3000000
+  },
+  {
+    "text": "anos",
+    "offset": 20125000,
+    "duration": 4500000
+  },
+  {
+    "text": "A",
+    "offset": 27250000,
+    "duration": 1000000
+  },
+  {
+    "text": "comunicação",
+    "offset": 28375000,
+    "duration": 7625000
+  },
+  {
+    "text": "ajudou",
+    "offset": 36125000,
+    "duration": 3875000
+  },
+  {
+    "text": "a",
+    "offset": 40125000,
+    "duration": 375000
+  },
+  {
+    "text": "manter",
+    "offset": 40625000,
+    "duration": 3250000
+  },
+  {
+    "text": "a",
+    "offset": 44000000,
+    "duration": 875000
+  },
+  {
+    "text": "torre",
+    "offset": 45250000,
+    "duration": 3000000
+  },
+  {
+    "text": "de",
+    "offset": 48375000,
+    "duration": 1000000
+  },
+  {
+    "text": "pé",
+    "offset": 49500000,
+    "duration": 2750000
+  }
+]

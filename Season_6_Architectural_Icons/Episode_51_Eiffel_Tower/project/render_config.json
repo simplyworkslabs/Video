@@ -1,0 +1,72 @@
+{
+  "episode": 51,
+  "destination": "Eiffel Tower, Paris, France",
+  "output_prefix": "Episode_51_Eiffel_Tower",
+  "runtime": 179,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "frames": 5370,
+  "sections": [
+    [
+      0,
+      3
+    ],
+    [
+      3,
+      18
+    ],
+    [
+      18,
+      70
+    ],
+    [
+      70,
+      100
+    ],
+    [
+      100,
+      165
+    ],
+    [
+      165,
+      179
+    ]
+  ],
+  "required_languages": [
+    "en",
+    "zh",
+    "de",
+    "es",
+    "pt",
+    "ru"
+  ],
+  "score_name": "eiffel_original_mix_bed.wav",
+  "persistent_labels": false,
+  "thumbnail_titles": {
+    "en": [
+      "THE IRON GIANT\nOF PARIS",
+      "THE EIFFEL TOWER"
+    ],
+    "zh": [
+      "巴黎的钢铁巨人",
+      "埃菲尔铁塔"
+    ],
+    "de": [
+      "DER EISERNE RIESE",
+      "DER EIFFELTURM"
+    ],
+    "es": [
+      "EL GIGANTE\nDE HIERRO",
+      "LA TORRE EIFFEL"
+    ],
+    "pt": [
+      "O GIGANTE\nDE FERRO",
+      "A TORRE EIFFEL"
+    ],
+    "ru": [
+      "ЖЕЛЕЗНЫЙ\nГИГАНТ",
+      "ЭЙФЕЛЕВА БАШНЯ"
+    ]
+  }
+}

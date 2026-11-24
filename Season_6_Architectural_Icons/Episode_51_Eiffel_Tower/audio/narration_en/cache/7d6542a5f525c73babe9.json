@@ -1,0 +1,77 @@
+[
+  {
+    "text": "Some",
+    "offset": 1000000,
+    "duration": 3125000
+  },
+  {
+    "text": "artists",
+    "offset": 4250000,
+    "duration": 3625000
+  },
+  {
+    "text": "argued",
+    "offset": 8000000,
+    "duration": 4875000
+  },
+  {
+    "text": "that",
+    "offset": 13000000,
+    "duration": 1500000
+  },
+  {
+    "text": "the",
+    "offset": 14625000,
+    "duration": 875000
+  },
+  {
+    "text": "tower",
+    "offset": 15625000,
+    "duration": 4250000
+  },
+  {
+    "text": "would",
+    "offset": 20000000,
+    "duration": 1500000
+  },
+  {
+    "text": "overwhelm",
+    "offset": 21625000,
+    "duration": 4750000
+  },
+  {
+    "text": "Paris",
+    "offset": 26500000,
+    "duration": 6250000
+  },
+  {
+    "text": "The",
+    "offset": 36375000,
+    "duration": 1875000
+  },
+  {
+    "text": "fair",
+    "offset": 38375000,
+    "duration": 3625000
+  },
+  {
+    "text": "drew",
+    "offset": 42125000,
+    "duration": 2375000
+  },
+  {
+    "text": "crowds",
+    "offset": 44625000,
+    "duration": 3750000
+  },
+  {
+    "text": "to",
+    "offset": 48500000,
+    "duration": 1375000
+  },
+  {
+    "text": "it",
+    "offset": 50000000,
+    "duration": 2625000
+  }
+]

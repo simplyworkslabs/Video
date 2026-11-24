@@ -1,0 +1,23 @@
+{
+  "episode": 51,
+  "image_manifest": "manifests/ai_generation_manifest.json",
+  "storyboard": "scripts/storyboard.json",
+  "voice_provider": "Edge TTS at natural rate; recordings logged by the runner",
+  "soundtrack": [
+    "audio/music/eiffel_score.wav",
+    "audio/sound_effects/eiffel_foley.wav",
+    "audio/music/eiffel_original_mix_bed.wav"
+  ],
+  "text_fonts": [
+    "Arial",
+    "Noto Sans SC"
+  ],
+  "rights": "manifests/commercial_use.md",
+  "motion_method": "FFmpeg pan and zoom over original AI stills",
+  "animation_engine": "2025-10-12-git-0bc54cddb1-full_build-www.gyan.dev",
+  "image_to_video_model": null,
+  "master": "visuals/visual_master/picture_179.mp4",
+  "master_sha256": "2cc6027c85c8af39ff8d8a6ab55e1d197ecd4ecc983270d34071e4b4a73239ff",
+  "shot_lineage": "qa/visual_inputs.json",
+  "score_and_effects_qa": "qa/score_and_effects.json"
+}

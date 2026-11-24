@@ -1,0 +1,57 @@
+[
+  {
+    "text": "The",
+    "offset": 1000000,
+    "duration": 1750000
+  },
+  {
+    "text": "Eiffel",
+    "offset": 2875000,
+    "duration": 3500000
+  },
+  {
+    "text": "Tower",
+    "offset": 6500000,
+    "duration": 4875000
+  },
+  {
+    "text": "Built",
+    "offset": 15000000,
+    "duration": 2875000
+  },
+  {
+    "text": "for",
+    "offset": 18000000,
+    "duration": 1125000
+  },
+  {
+    "text": "the",
+    "offset": 19250000,
+    "duration": 1125000
+  },
+  {
+    "text": "World’s",
+    "offset": 20500000,
+    "duration": 3625000
+  },
+  {
+    "text": "Fair",
+    "offset": 24250000,
+    "duration": 3750000
+  },
+  {
+    "text": "of",
+    "offset": 28125000,
+    "duration": 1375000
+  },
+  {
+    "text": "eighteen",
+    "offset": 30250000,
+    "duration": 4000000
+  },
+  {
+    "text": "eighty-nine",
+    "offset": 34375000,
+    "duration": 6125000
+  }
+]

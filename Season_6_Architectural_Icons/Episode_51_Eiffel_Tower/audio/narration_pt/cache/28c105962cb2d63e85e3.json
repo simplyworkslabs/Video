@@ -1,0 +1,42 @@
+[
+  {
+    "text": "A",
+    "offset": 1000000,
+    "duration": 1250000
+  },
+  {
+    "text": "Torre",
+    "offset": 2375000,
+    "duration": 2500000
+  },
+  {
+    "text": "Eiffel",
+    "offset": 5000000,
+    "duration": 4625000
+  },
+  {
+    "text": "criada",
+    "offset": 10375000,
+    "duration": 4875000
+  },
+  {
+    "text": "para",
+    "offset": 15375000,
+    "duration": 1500000
+  },
+  {
+    "text": "a",
+    "offset": 17000000,
+    "duration": 250000
+  },
+  {
+    "text": "Exposição",
+    "offset": 17375000,
+    "duration": 6000000
+  },
+  {
+    "text": "Universal",
+    "offset": 23500000,
+    "duration": 6875000
+  }
+]

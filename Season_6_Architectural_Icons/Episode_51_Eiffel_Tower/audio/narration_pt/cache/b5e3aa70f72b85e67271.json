@@ -1,0 +1,22 @@
+[
+  {
+    "text": "E",
+    "offset": 1000000,
+    "duration": 1000000
+  },
+  {
+    "text": "Paris",
+    "offset": 2125000,
+    "duration": 3625000
+  },
+  {
+    "text": "se",
+    "offset": 5875000,
+    "duration": 1125000
+  },
+  {
+    "text": "abre",
+    "offset": 7125000,
+    "duration": 4000000
+  }
+]

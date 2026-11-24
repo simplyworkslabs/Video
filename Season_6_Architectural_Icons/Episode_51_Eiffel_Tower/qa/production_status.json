@@ -1,0 +1,74 @@
+{
+  "episode": 51,
+  "selected_shots": 26,
+  "generated_candidates": 62,
+  "reference_plates": 3,
+  "thumbnails": 6,
+  "preview": "previews/Episode_51_Eiffel_Tower_Picture_and_Score.mp4",
+  "preview_qa": "qa/picture_and_score_preview.json",
+  "language_status": {
+    "en": {
+      "locale": "en-US",
+      "script": true,
+      "thumbnail": true,
+      "publishing_package": true,
+      "title_proofs": 5,
+      "narration_status": "Connection denied before first take",
+      "subtitle_status": "Pending speech",
+      "final_mp4_status": "Pending speech"
+    },
+    "zh": {
+      "locale": "zh-CN",
+      "script": true,
+      "thumbnail": true,
+      "publishing_package": true,
+      "title_proofs": 5,
+      "narration_status": "Connection denied before first take",
+      "subtitle_status": "Pending speech",
+      "final_mp4_status": "Pending speech"
+    },
+    "de": {
+      "locale": "de-DE",
+      "script": true,
+      "thumbnail": true,
+      "publishing_package": true,
+      "title_proofs": 5,
+      "narration_status": "Connection denied before first take",
+      "subtitle_status": "Pending speech",
+      "final_mp4_status": "Pending speech"
+    },
+    "es": {
+      "locale": "es-MX",
+      "script": true,
+      "thumbnail": true,
+      "publishing_package": true,
+      "title_proofs": 5,
+      "narration_status": "Connection denied before first take",
+      "subtitle_status": "Pending speech",
+      "final_mp4_status": "Pending speech"
+    },
+    "pt": {
+      "locale": "pt-BR",
+      "script": true,
+      "thumbnail": true,
+      "publishing_package": true,
+      "title_proofs": 5,
+      "narration_status": "Connection denied before first take",
+      "subtitle_status": "Pending speech",
+      "final_mp4_status": "Pending speech"
+    },
+    "ru": {
+      "locale": "ru-RU",
+      "script": true,
+      "thumbnail": true,
+      "publishing_package": true,
+      "title_proofs": 5,
+      "narration_status": "Connection denied before first take",
+      "subtitle_status": "Pending speech",
+      "final_mp4_status": "Pending speech"
+    }
+  },
+  "speech_endpoint": "speech.platform.bing.com:443",
+  "picture_motion": "Controlled digital pan and zoom",
+  "neural_image_to_video": "No connected image-to-video model"
+}

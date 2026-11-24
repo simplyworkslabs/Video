@@ -1,0 +1,22 @@
+[
+  {
+    "text": "París",
+    "offset": 1000000,
+    "duration": 4000000
+  },
+  {
+    "text": "sin",
+    "offset": 5125000,
+    "duration": 1875000
+  },
+  {
+    "text": "esta",
+    "offset": 7125000,
+    "duration": 2625000
+  },
+  {
+    "text": "torre",
+    "offset": 9875000,
+    "duration": 4375000
+  }
+]

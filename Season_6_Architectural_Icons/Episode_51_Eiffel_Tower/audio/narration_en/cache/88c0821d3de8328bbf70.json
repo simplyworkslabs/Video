@@ -1,0 +1,42 @@
+[
+  {
+    "text": "Across",
+    "offset": 1000000,
+    "duration": 4750000
+  },
+  {
+    "text": "the",
+    "offset": 5875000,
+    "duration": 1125000
+  },
+  {
+    "text": "Seine",
+    "offset": 7125000,
+    "duration": 4625000
+  },
+  {
+    "text": "the",
+    "offset": 15250000,
+    "duration": 1000000
+  },
+  {
+    "text": "Trocadéro",
+    "offset": 16375000,
+    "duration": 8500000
+  },
+  {
+    "text": "faces",
+    "offset": 25000000,
+    "duration": 4750000
+  },
+  {
+    "text": "the",
+    "offset": 29875000,
+    "duration": 1000000
+  },
+  {
+    "text": "tower",
+    "offset": 31000000,
+    "duration": 5250000
+  }
+]

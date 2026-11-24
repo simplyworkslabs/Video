@@ -1,0 +1,47 @@
+[
+  {
+    "text": "Oben",
+    "offset": 1000000,
+    "duration": 3375000
+  },
+  {
+    "text": "auf",
+    "offset": 4500000,
+    "duration": 1375000
+  },
+  {
+    "text": "dem",
+    "offset": 6000000,
+    "duration": 1500000
+  },
+  {
+    "text": "Turm",
+    "offset": 7625000,
+    "duration": 3000000
+  },
+  {
+    "text": "wurden",
+    "offset": 10750000,
+    "duration": 3125000
+  },
+  {
+    "text": "schon",
+    "offset": 14000000,
+    "duration": 2375000
+  },
+  {
+    "text": "früh",
+    "offset": 16500000,
+    "duration": 2375000
+  },
+  {
+    "text": "Wetterdaten",
+    "offset": 19000000,
+    "duration": 5875000
+  },
+  {
+    "text": "gesammelt",
+    "offset": 25000000,
+    "duration": 6125000
+  }
+]

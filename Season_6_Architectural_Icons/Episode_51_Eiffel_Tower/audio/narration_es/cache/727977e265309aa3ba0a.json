@@ -1,0 +1,47 @@
+[
+  {
+    "text": "La",
+    "offset": 1000000,
+    "duration": 1750000
+  },
+  {
+    "text": "Torre",
+    "offset": 2875000,
+    "duration": 3375000
+  },
+  {
+    "text": "Eiffel",
+    "offset": 6375000,
+    "duration": 4625000
+  },
+  {
+    "text": "Una",
+    "offset": 19750000,
+    "duration": 2750000
+  },
+  {
+    "text": "obra",
+    "offset": 22625000,
+    "duration": 2625000
+  },
+  {
+    "text": "para",
+    "offset": 25375000,
+    "duration": 1625000
+  },
+  {
+    "text": "la",
+    "offset": 27125000,
+    "duration": 750000
+  },
+  {
+    "text": "Exposición",
+    "offset": 28000000,
+    "duration": 7250000
+  },
+  {
+    "text": "Universal",
+    "offset": 35375000,
+    "duration": 6750000
+  }
+]

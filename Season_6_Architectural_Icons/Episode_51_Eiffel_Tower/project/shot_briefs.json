@@ -1,0 +1,236 @@
+[
+  {
+    "id": "01",
+    "name": "The Iron Giant",
+    "motion": "down",
+    "era": "modern",
+    "visual_type": "Generated architectural study",
+    "prompt": "Full Eiffel Tower, looming up from subtle predawn mist over Haussmann rooftops. Deep blue ambient dawn with pastel horizon, entirely unlit, authentic faint silhouette with wide legs, observation decks and slender mast. Three-quarter view, foreground rooftops do not conceal the whole base.",
+    "accuracy": "Original AI-generated scenic study. Entire tower unlit by fixtures."
+  },
+  {
+    "id": "02",
+    "name": "Paris Before the Tower",
+    "motion": "right",
+    "era": "historical",
+    "visual_type": "Artistic historical reconstruction",
+    "prompt": "Paris in the mid-1880s before construction of the Eiffel Tower, a Haussmann avenue from a second-floor balcony, pale stone apartments, restrained horse-drawn vehicle and period hats, natural lavender morning atmosphere. Entire skyline is without the Eiffel Tower. No cars, traffic lights, modern signage or steel skyscrapers.",
+    "accuracy": "Unidentified fictional subjects only. Period hardware, paint and skyline."
+  },
+  {
+    "id": "03",
+    "name": "The Engineering Vision",
+    "motion": "push",
+    "era": "historical",
+    "visual_type": "Artistic historical reconstruction",
+    "prompt": "Freestanding 1880s French engineering-office oak drafting table, large ink-and-graphite elevation drawing of a proposed Eiffel-type iron 300-metre tower with its tapering profile and four-leg base in perspective, dividers, wooden ruler and inkwell, lamp-free window side light. Drawing is a newly imagined engineering study with no words or numbers and no fictitious signature.",
+    "accuracy": "Unidentified fictional subjects only. Period hardware, paint and skyline."
+  },
+  {
+    "id": "04",
+    "name": "The Four Foundations",
+    "motion": "rise",
+    "era": "historical",
+    "visual_type": "Artistic historical reconstruction",
+    "prompt": "Historically informed 1887 Champ de Mars construction site, early four independent splayed iron support legs, short red-primed wrought-iron starts above exposed masonry foundations, simple timber temporary scaffolding and small period hoists, distant flat Paris roofline. No modern tall tower already erect, no concrete high-rises, no modern crane.",
+    "accuracy": "Unidentified fictional subjects only. Period hardware, paint and skyline."
+  },
+  {
+    "id": "05",
+    "name": "First Monumental Reveal",
+    "motion": "pull",
+    "era": "modern",
+    "visual_type": "Generated architectural study",
+    "prompt": "Golden sunrise wide portrait of the entire authentic Eiffel Tower seen from southeast along the long striped lawns of Champ de Mars looking northwest. Correct wide skirt of curved splayed legs and two low tier decks, slender taper, compact upper observation cabin and narrow antenna; visible long parklike axis, no river flowing through the park. Glancing champagne light, soft blue Paris haze, gracefully framed negative sky.",
+    "accuracy": "Original AI-generated scenic study. Entire tower unlit by fixtures."
+  },
+  {
+    "id": "06",
+    "name": "The Iron Lattice",
+    "motion": "right",
+    "era": "modern",
+    "visual_type": "Generated architectural study",
+    "prompt": "Close oblique detail of actual Eiffel Tower lattice, ochre-brown painted wrought-iron diagonals meeting with rows of domed rivets, broad primary members and smaller repeated triangulation. Morning side light and softly blurred Paris far beyond. No welding seams, hex bolts, loose twists or impossible intersections.",
+    "accuracy": "Original AI-generated scenic study. Entire tower unlit by fixtures."
+  },
+  {
+    "id": "07",
+    "name": "Four Great Arches",
+    "motion": "rise",
+    "era": "modern",
+    "visual_type": "Generated architectural study",
+    "prompt": "From the public esplanade beneath the Eiffel Tower looking obliquely upward across its four curved legs, painted warm iron lattice, ornamental lower arch between the near pair, receding rear pair in perspective, broad first floor overhead, realistic depth and Paris daylight, no novel support column.",
+    "accuracy": "Original AI-generated scenic study. Entire tower unlit by fixtures."
+  },
+  {
+    "id": "08",
+    "name": "Rivets and Precision",
+    "motion": "left",
+    "era": "modern",
+    "visual_type": "Generated architectural study",
+    "prompt": "Extreme close detail of red-brown weathered painted wrought-iron overlap plates on Eiffel Tower. Crisp rounded rivet heads aligned in parallel, a real gusset junction, believable pressure contact and tiny paint flakes. Warm smooth light, no nuts or worn brand marks.",
+    "accuracy": "Original AI-generated scenic study. Entire tower unlit by fixtures."
+  },
+  {
+    "id": "09",
+    "name": "The First Platform",
+    "motion": "rise",
+    "era": "modern",
+    "visual_type": "Generated architectural study",
+    "prompt": "Architectural detail of the Eiffel Tower first floor externally, seen from below and off-axis, broad low horizontal platform about 57 m up connected to curving lattice legs, modest glazed pavilion and structural bracing, some natural garden glimpse. Clear daytime, only first platform emphasized.",
+    "accuracy": "Original AI-generated scenic study. Entire tower unlit by fixtures."
+  },
+  {
+    "id": "10",
+    "name": "The Second Level",
+    "motion": "rise",
+    "era": "modern",
+    "visual_type": "Generated architectural study",
+    "prompt": "Second floor of Eiffel Tower, viewed from a plausible adjacent elevated oblique angle looking past narrowed square gathering of lattice piers into Paris, solid horizontal second deck of smaller footprint than the first, perspective away through bracing, Haussmann roofs in natural softly filtered light. No invented extra decks.",
+    "accuracy": "Original AI-generated scenic study. Entire tower unlit by fixtures."
+  },
+  {
+    "id": "11",
+    "name": "Paris and the Seine",
+    "motion": "right",
+    "era": "modern",
+    "visual_type": "Generated architectural study",
+    "prompt": "Elevated camera from southwest sees Eiffel Tower beside the continuously bending Seine, Pont d’Iéna connects tower plaza on left bank with Trocadéro on right bank, pale Haussmann blocks and green street tree strips, Champ de Mars starts southeast of tower on same bank. Natural daylight, aerial documentary geography, no competing landmark.",
+    "accuracy": "Original AI-generated scenic study. Entire tower unlit by fixtures."
+  },
+  {
+    "id": "12",
+    "name": "A New Skyline",
+    "motion": "pull",
+    "era": "modern",
+    "visual_type": "Generated architectural study",
+    "prompt": "Entire Eiffel Tower high above low pale limestone Paris roofs from a distant plausible southwest viewpoint, compressing the city with moderate telephoto and a hazy horizon. Metal naturally colored, correct observation levels and spire tapers smoothly. No improbable close-up Arc de Triomphe or Montmartre.",
+    "accuracy": "Original AI-generated scenic study. Entire tower unlit by fixtures."
+  },
+  {
+    "id": "13",
+    "name": "The Engineers",
+    "motion": "left",
+    "era": "historical",
+    "visual_type": "Artistic historical reconstruction",
+    "prompt": "Fictional unidentifiable French engineering office staff in 1880s quayside workshop, their backs and profiles low in frame over a blank technical elevation and period brass dividers on a timber drafting surface, authentic plain jackets and collars, calm concentrated collaboration, late-century clerestory light. No recognizable historical portrait or readable annotations.",
+    "accuracy": "Unidentified fictional subjects only. Period hardware, paint and skyline."
+  },
+  {
+    "id": "14",
+    "name": "The Ironworkers",
+    "motion": "rise",
+    "era": "historical",
+    "visual_type": "Artistic historical reconstruction",
+    "prompt": "1888 Eiffel Tower construction crew at a low intermediate timber work staging, red-primed puddled-iron inclined bracing and old riveted parts, sound timber work deck with rails, a modest steam-powered period hoist suggested by simple ropes and pulleys, workers wearing caps and jackets of late 1880s, broad positioning plausible, not dangerously posed for camera.",
+    "accuracy": "Unidentified fictional subjects only. Period hardware, paint and skyline."
+  },
+  {
+    "id": "15",
+    "name": "The Riveting Team",
+    "motion": "right",
+    "era": "historical",
+    "visual_type": "Artistic historical reconstruction",
+    "prompt": "Close artistic reconstruction of hot hand riveting in a late 1880s French iron workshop. A partly glowing rivet actually fits through the aligned iron plates. Simple metal tongs and hammer held separately by workers with plausible hands, another support tool against the back side, subdued warm natural shop light, tiny or zero sparks. No welding torch or modern tool.",
+    "accuracy": "Unidentified fictional subjects only. Period hardware, paint and skyline."
+  },
+  {
+    "id": "16",
+    "name": "The Tower Rises",
+    "motion": "rise",
+    "era": "historical",
+    "visual_type": "Artistic historical reconstruction",
+    "prompt": "Eiffel Tower under construction in early 1889, nearly complete reddish-brown tapered iron lattice with broad first and second floors in position, unfinished upper observation area and small timber staging high on the shaft, courtyard exteriors and simple period lifting tackle below. No modern broadcast antenna or post-1889 skyline.",
+    "accuracy": "Unidentified fictional subjects only. Period hardware, paint and skyline."
+  },
+  {
+    "id": "17",
+    "name": "An Unwelcome Giant?",
+    "motion": "push",
+    "era": "historical",
+    "visual_type": "Artistic historical reconstruction",
+    "prompt": "The completed 1889 Eiffel Tower in muted red-brown coating and slim historical flagstaff seen between modest weathered Haussmann façades. Distant anonymous 1889 Parisians and horse carriage on gravel street, dignified period atmosphere. Correct decks and four-legged base where visible, diffuse afternoon light. No modern lamps or advertisements.",
+    "accuracy": "Unidentified fictional subjects only. Period hardware, paint and skyline."
+  },
+  {
+    "id": "18",
+    "name": "More Than a Monument",
+    "motion": "left",
+    "era": "historical",
+    "visual_type": "Artistic historical reconstruction",
+    "prompt": "Interpretive close study of circa-1900 French wireless telegraph workshop at a window inside the Eiffel Tower. A believable brass Morse key, braided conductors, wood base and period coils beside muted early brown iron bars with Paris beyond. Focus on surfaces and tools; no invented readouts, no modern antenna hardware or modern radios.",
+    "accuracy": "Unidentified fictional subjects only. Period hardware, paint and skyline."
+  },
+  {
+    "id": "19",
+    "name": "The Iron Spine",
+    "motion": "rise",
+    "era": "modern",
+    "visual_type": "Generated architectural study",
+    "prompt": "Intense low-angle oblique view ascending visually along the slant of the Eiffel Tower's real central lattice above its second floor. Converging diagonals and smaller secondary bracing, rivets and sky glimpses. Large-format still with open central sightline, dynamic golden sidelight. No bending steel or tunnel of repeated platforms.",
+    "accuracy": "Original AI-generated scenic study. Entire tower unlit by fixtures."
+  },
+  {
+    "id": "20",
+    "name": "Rising Through the Tower",
+    "motion": "rise",
+    "era": "modern",
+    "visual_type": "Generated architectural study",
+    "prompt": "Dramatic view from just outside the open upper Eiffel Tower lattice, looking upward past actual tapering riveted diagonal members and across a gap to a lower realistic Paris rooftop horizon. Natural warm side light, stable single timber-free modern iron structure, upper observation cabin suggested above, room for a digital vertical camera clearance. No fly-through solid beams, no extra tower spire.",
+    "accuracy": "Original AI-generated scenic study. Entire tower unlit by fixtures."
+  },
+  {
+    "id": "21",
+    "name": "Paris Revealed",
+    "motion": "pull",
+    "era": "modern",
+    "visual_type": "Generated architectural study",
+    "prompt": "An immense golden-hour Paris aerial-style panorama from obliquely above the compact top of the Eiffel Tower and offset well to the southeast so its entire laterally undistorted structure is visible. Tower stands on LEFT bank, Seine behind it crosses view transversely and carries ONLY the Pont d’Iéna on the Champ de Mars axis towards Trocadéro on the opposite bank. Historic cream rooftops spread away. Low warm sun on iron, fully unilluminated, not oversaturated, impressive sky depth.",
+    "accuracy": "Original AI-generated scenic study. Entire tower unlit by fixtures."
+  },
+  {
+    "id": "22",
+    "name": "The City Beyond",
+    "motion": "right",
+    "era": "modern",
+    "visual_type": "Generated architectural study",
+    "prompt": "Quiet realistic view from the Eiffel Tower through a riveted brown diagonal on one side, looking out across low Paris rooftops and the Seine in soft late day. Foreground silhouette partial and authentic, river broad and continuous, no invented landmarks, real geography atmosphere.",
+    "accuracy": "Original AI-generated scenic study. Entire tower unlit by fixtures."
+  },
+  {
+    "id": "23",
+    "name": "The Living Landmark",
+    "motion": "left",
+    "era": "modern",
+    "visual_type": "Generated architectural study",
+    "prompt": "Small group of anonymous modern visitors, loosely spaced and fully natural candid posture, seen from behind on a safe broad public park promenade near the Eiffel Tower, some viewing the pillar arches. Genuine-scale late-afternoon Paris, face detail unimportant, no close selfie, logos or labels.",
+    "accuracy": "Original AI-generated scenic study. Entire tower unlit by fixtures."
+  },
+  {
+    "id": "24",
+    "name": "The Seine at Sunset",
+    "motion": "right",
+    "era": "modern",
+    "visual_type": "Generated architectural study",
+    "prompt": "Paris from a west Seine embankment sunset viewpoint, weathered stone parapet and warm river reflections lead to accurate Eiffel Tower in natural silhouette beyond a single plausible stone bridge. Tower is on the correct bank with slender mast and authentic platform widths. No illumination on any tower member, no decorative fittings or beam.",
+    "accuracy": "Original AI-generated scenic study. Entire tower unlit by fixtures."
+  },
+  {
+    "id": "25",
+    "name": "The Iron Silhouette",
+    "motion": "pull",
+    "era": "modern",
+    "visual_type": "Generated architectural study",
+    "prompt": "Restrained silhouette of the correct entire Eiffel Tower with recognizable two lower platforms and slender upper cabin beyond roofline against violet-to-amber natural civil twilight. Soft haze, some pale windows in city at most, tower is entirely dark and unlit. No recognizable spotlights, sparkles, crown lights or beacon.",
+    "accuracy": "Original AI-generated scenic study. Entire tower unlit by fixtures."
+  },
+  {
+    "id": "26",
+    "name": "The Dream That Stayed",
+    "motion": "pull",
+    "era": "modern",
+    "visual_type": "Generated architectural study",
+    "prompt": "Peaceful unilluminated Eiffel Tower above Paris in softly natural indigo blue hour from a plausible elevated viewpoint, slate roofs lower, wide airy sky above its graceful taper, bronze patina barely readable in residual daylight. City is quiet and monumental with room for unobtrusive type. No tower illumination, sparkle, searchlight, beacon or added glow.",
+    "accuracy": "Original AI-generated scenic study. Entire tower unlit by fixtures."
+  }
+]

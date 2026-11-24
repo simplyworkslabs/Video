@@ -2453,3 +2453,9 @@ This will give Season 6 a stronger, more consistent visual identity across all 1
 
 **Next episode: Episode 52 — Statue of Liberty, New York City, USA.**
 
+``` Bash
+
+powershell -ExecutionPolicy Bypass -File .\run_episode_51.ps1
+
+```
+

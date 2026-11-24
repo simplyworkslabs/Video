@@ -1,0 +1,27 @@
+[
+  {
+    "text": "Más",
+    "offset": 1000000,
+    "duration": 3000000
+  },
+  {
+    "text": "arriba",
+    "offset": 4125000,
+    "duration": 4750000
+  },
+  {
+    "text": "entre",
+    "offset": 11000000,
+    "duration": 2875000
+  },
+  {
+    "text": "las",
+    "offset": 14000000,
+    "duration": 1875000
+  },
+  {
+    "text": "vigas",
+    "offset": 16000000,
+    "duration": 5375000
+  }
+]

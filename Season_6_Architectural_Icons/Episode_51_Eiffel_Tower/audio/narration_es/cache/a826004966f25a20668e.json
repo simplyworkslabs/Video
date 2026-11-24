@@ -1,0 +1,52 @@
+[
+  {
+    "text": "La",
+    "offset": 1000000,
+    "duration": 1625000
+  },
+  {
+    "text": "torre",
+    "offset": 2750000,
+    "duration": 3000000
+  },
+  {
+    "text": "mira",
+    "offset": 5875000,
+    "duration": 3000000
+  },
+  {
+    "text": "al",
+    "offset": 9000000,
+    "duration": 1000000
+  },
+  {
+    "text": "Trocadero",
+    "offset": 10125000,
+    "duration": 6000000
+  },
+  {
+    "text": "al",
+    "offset": 18375000,
+    "duration": 1750000
+  },
+  {
+    "text": "otro",
+    "offset": 20250000,
+    "duration": 2625000
+  },
+  {
+    "text": "lado",
+    "offset": 23000000,
+    "duration": 3375000
+  },
+  {
+    "text": "del",
+    "offset": 26500000,
+    "duration": 1750000
+  },
+  {
+    "text": "Sena",
+    "offset": 28375000,
+    "duration": 4000000
+  }
+]

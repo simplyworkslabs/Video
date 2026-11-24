@@ -1,0 +1,42 @@
+[
+  {
+    "text": "隔",
+    "offset": 1000000,
+    "duration": 2000000
+  },
+  {
+    "text": "着",
+    "offset": 3000000,
+    "duration": 1125000
+  },
+  {
+    "text": "塞纳河",
+    "offset": 4250000,
+    "duration": 7250000
+  },
+  {
+    "text": "铁塔",
+    "offset": 14500000,
+    "duration": 5125000
+  },
+  {
+    "text": "与",
+    "offset": 19875000,
+    "duration": 1625000
+  },
+  {
+    "text": "特罗",
+    "offset": 21625000,
+    "duration": 3000000
+  },
+  {
+    "text": "卡德罗",
+    "offset": 24750000,
+    "duration": 6875000
+  },
+  {
+    "text": "遥遥相对",
+    "offset": 32500000,
+    "duration": 8875000
+  }
+]

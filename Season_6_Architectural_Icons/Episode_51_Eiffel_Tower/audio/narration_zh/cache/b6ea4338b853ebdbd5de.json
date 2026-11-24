@@ -1,0 +1,32 @@
+[
+  {
+    "text": "巴黎",
+    "offset": 1000000,
+    "duration": 3875000
+  },
+  {
+    "text": "会",
+    "offset": 5000000,
+    "duration": 1875000
+  },
+  {
+    "text": "选",
+    "offset": 6875000,
+    "duration": 1875000
+  },
+  {
+    "text": "这",
+    "offset": 8875000,
+    "duration": 1250000
+  },
+  {
+    "text": "座塔",
+    "offset": 10125000,
+    "duration": 3625000
+  },
+  {
+    "text": "吗",
+    "offset": 13750000,
+    "duration": 2750000
+  }
+]

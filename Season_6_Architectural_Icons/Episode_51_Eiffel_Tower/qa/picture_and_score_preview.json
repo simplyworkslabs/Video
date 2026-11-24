@@ -1,0 +1,14 @@
+{
+  "file": "C:\\Projects\\Video\\Season_6_Architectural_Icons\\Episode_51_Eiffel_Tower\\previews\\Episode_51_Eiffel_Tower_Picture_and_Score.mp4",
+  "seconds": 179.0,
+  "frames": 5370,
+  "video": "1080x1920 30 fps CFR H.264",
+  "audio": "AAC",
+  "full_decode": "PASS",
+  "black_intervals": [],
+  "sample_peak_dbfs": -16.214952,
+  "true_peak_dbtp": -16.2,
+  "sha256": "d66bad0a6aabe8043faa9aefd2446d47efad74342f6d674af37daf5fd07441bf",
+  "presented_audio_seconds": 179,
+  "purpose": "Undubbed picture, score and effects proof"
+}
