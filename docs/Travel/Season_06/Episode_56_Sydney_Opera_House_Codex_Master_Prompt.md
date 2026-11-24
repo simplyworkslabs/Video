@@ -648,3 +648,9 @@ Verify each of 26 clips has exactly the specified duration × 30 frames, and ass
 ## FINAL DIRECTIVE
 Create **Episode 56 — Sydney Opera House: The Impossible Dream That Became an Icon**, a four-language cinematic documentary premiere-quality installment of Season 6. Preserve exactly 179 seconds and 5,370 frames per language, use all 26 original AI-generated shots, build the emotional second climax from 02:04 to 02:16, and deliver the four validated MP4s plus complete production assets. This story is about architectural imagination made real through geometry, collaboration, persistence, and the performing arts. Begin production; if any capability is unavailable, identify it precisely rather than claiming completion.
 
+``` Bash
+
+powershell -ExecutionPolicy Bypass -File .\run_episode_56.ps1
+
+```
+
