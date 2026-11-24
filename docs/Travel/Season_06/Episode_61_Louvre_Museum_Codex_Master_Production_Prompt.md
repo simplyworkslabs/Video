@@ -1,12 +1,14 @@
 # CODEX MASTER PRODUCTION PROMPT — EPISODE 61
 
+**Authoritative locale allowlist (revised):** EN (English), ZH (Simplified Chinese, zh-CN), DE (German, de-DE), RU (Russian, ru-RU). Use existing filename conventions for these four locales only. This overrides inherited pipeline locale defaults. Generate exactly four localized deliverable sets; do not create additional locales. Preserve existing historical outputs and published videos; do not delete them. Validate the locale set before generation and again in the final delivery manifest. The original six-act structure and episode-specific 26-shot timeline remain unchanged.
+
 ## Season 6 — Architectural Icons of the World | Musée du Louvre, Paris, France
 
-**Codex configuration:** GPT-6.2 Sol, **High reasoning effort**. Execute a complete production, not merely a planning exercise. Produce six independent YouTube Shorts with verifiable architectural research, original AI imagery, original/localized sound and complete publication packages. Do not declare a deliverable complete unless its real output exists and passes QA.
+**Codex configuration:** GPT-6.2 Sol, **High reasoning effort**. Execute a complete production, not merely a planning exercise. Produce four independent YouTube Shorts with verifiable architectural research, original AI imagery, original/localized sound and complete publication packages. Do not declare a deliverable complete unless its real output exists and passes QA.
 
 ## 1. Immutable production contract
 
-- Six independently produced localized versions: EN, ZH-CN, DE-DE, ES-419, PT-BR, RU-RU. Each receives native-quality narration, subtitles, all typography, thumbnail, title, description, tags, hashtags, pinned comment, and locale-specific QA. Never merely dub a single unlocalized master without adapting text timing and graphic placement.
+- Four independently produced localized versions: EN, ZH-CN, DE-DE, RU-RU. Each receives native-quality narration, subtitles, all typography, thumbnail, title, description, tags, hashtags, pinned comment, and locale-specific QA. Never merely dub a single unlocalized master without adapting text timing and graphic placement.
 - Every final MP4: exactly **179.000 seconds**, **1080×1920**, progressive **30 fps constant**, **5,370 decoded frames**, H.264 video + 48-kHz AAC audio. Target -14 LUFS integrated and maximum -1 dBTP, subject to platform-safe review. Verify frame count via ffprobe AND decoded frames, check first and last PTS, subtitle sync and sound tail. No duplicate/drop frames.
 - Six-part established editorial structure: Hook shot 1 (00:00–00:03); Mystery shots 2–4 (00:03–00:18); Sensory/Architectural Showcase shots 5–12 (00:18–01:10); Human Layer shots 13–16 (01:10–01:40); Hidden Side/Peak shots 17–22 (01:40–02:16); Legacy/Closing shots 23–26 (02:16–02:59). Exactly **26 cuts/shots** according to the locked frame grid below.
 - **First reveal** 00:18–00:25, shot 5. **Second climax** 02:04–02:16, shots 21–22. Preserve these two distinct emotional peaks and precise timing in all locales.
@@ -300,7 +302,7 @@ Each frame interval is inclusive. Timecode is elapsed video time at 30 fps. Outp
 
 **Negative prompt and QA:** No source photographs or stock, no documentary clips, no copyrighted artwork copies, no invented Louvre structures, no impossible city geography, no AI gibberish text, no extra glass pyramids, no hallucinated historical costumes, no anachronistic objects, no morphing stone geometry, no watermarks. For any pre-modern depiction add locale-specific “AI historical reconstruction” overlay in post, not baked into image. Compare approved still to site map and period reference guide. Save `shot_26_hero`, `shot_26_alt_a`, `shot_26_alt_b`, `shot_26_clean`, `shot_26_motion`, generation metadata, reviewer decision and provenance hash.
 
-## 5. Six complete localized narration drafts — 26 lines each
+## 5. Four complete localized narration drafts — 26 lines each
 
 These are complete editorial narration drafts aligned line-by-line to shots 01–26. **Record all lines in each language** with native-quality speakers or commercially authorized TTS voices; review pronunciation, inflection, idiom, breath and duration with a native editor. Short lines are deliberate: use the remaining shot time for music and visuals. If speech is too long, make a documented meaning-preserving local rewrite, not a faster unnatural delivery. Do not read section headings, shot numbers or reconstruction disclosure aloud unless editorially appropriate. Subtitles must follow the FINAL recorded script, not an unapproved draft. Use UTF-8, preserve accent marks and Cyrillic/CJK. Pronunciation guide: Louvre / Musée du Louvre, Seine, Cour Carrée, Cour Napoléon, Pierre Lescot, I. M. Pei.
 
@@ -469,116 +471,6 @@ These are complete editorial narration drafts aligned line-by-line to shots 01�
 26. Von der Festung zum Museum: eine Geschichte, die weitergeht.
 
 
-### ES-419 — full narration (26 beats)
-
-01. Antes de las obras maestras, aquí hubo una fortaleza.
-
-02. En el París medieval, un rey levantó defensas.
-
-03. Sus muros debían proteger la ciudad.
-
-04. Bajo el museo actual todavía quedan vestigios.
-
-05. Este es el Louvre: siglos de historia superpuestos.
-
-06. La fortaleza se convirtió poco a poco en palacio real.
-
-07. El Renacimiento transformó sus fachadas.
-
-08. Cada reinado dejó nuevas huellas arquitectónicas.
-
-09. Los patios expresaban poder mediante la simetría.
-
-10. Grandes galerías abrían perspectivas interminables.
-
-11. El palacio creció junto al Sena.
-
-12. Pero su propósito estaba por cambiar.
-
-13. Las colecciones reales servían antes a la corte.
-
-14. En 1793, el Louvre abrió como museo público.
-
-15. El arte encontró un nuevo espacio ciudadano.
-
-16. Y los cimientos medievales nunca desaparecieron del todo.
-
-17. Siglos después llegó una idea audaz.
-
-18. Una pirámide de vidrio y metal.
-
-19. La geometría moderna dialogó con la piedra antigua.
-
-20. Debajo, una nueva entrada conectó el museo.
-
-21. Mira cómo la fortaleza se vuelve palacio y museo.
-
-22. Y surge la pirámide: comienza otro capítulo.
-
-23. Hoy la gente se reúne donde antes gobernaban reyes.
-
-24. Lo antiguo y lo nuevo se reflejan mutuamente.
-
-25. El Louvre perduró al transformar su significado.
-
-26. De fortaleza a museo: una historia que sigue viva.
-
-
-### PT-BR — full narration (26 beats)
-
-01. Antes das obras-primas, havia aqui uma fortaleza.
-
-02. Na Paris medieval, um rei ergueu defesas.
-
-03. Seus muros deveriam proteger a cidade.
-
-04. Sob o museu atual, ainda restam vestígios.
-
-05. Este é o Louvre: séculos de história sobrepostos.
-
-06. A fortaleza virou, aos poucos, um palácio real.
-
-07. O Renascimento transformou suas fachadas.
-
-08. Cada reinado deixou marcas na arquitetura.
-
-09. Os pátios expressavam poder por meio da simetria.
-
-10. Grandes galerias criavam perspectivas impressionantes.
-
-11. O palácio cresceu às margens do Sena.
-
-12. Mas sua função estava prestes a mudar.
-
-13. As coleções reais antes serviam à corte.
-
-14. Em 1793, o Louvre abriu como museu público.
-
-15. A arte ganhou um novo espaço para todos.
-
-16. E as fundações medievais não desapareceram por completo.
-
-17. Séculos depois, surgiu uma ideia ousada.
-
-18. Uma pirâmide de vidro e metal.
-
-19. A geometria moderna encontrou a pedra antiga.
-
-20. Sob ela, uma nova entrada integrou o museu.
-
-21. Veja a fortaleza virar palácio e depois museu.
-
-22. Então surge a pirâmide: começa outro capítulo.
-
-23. Hoje, pessoas se encontram onde reis governavam.
-
-24. O antigo e o novo se refletem.
-
-25. O Louvre permaneceu vivo ao transformar seu significado.
-
-26. De fortaleza a museu: uma história em movimento.
-
-
 ### RU-RU — full narration (26 beats)
 
 01. До шедевров здесь стояла крепость.
@@ -636,15 +528,15 @@ These are complete editorial narration drafts aligned line-by-line to shots 01�
 
 ## 6. Localization, subtitles and on-screen typography
 
-Create six separate script finalizations, narration WAVs, time-aligned SRT and ASS subtitle tracks, burned-in subtitle deliverables and optional clean masters. Subtitle events align to spoken words, not merely full shot durations; use no more than two lines at a time, readable high-contrast sans-serif with subtle shadow and generous mobile safe margins. Prefer Noto Sans / equivalent for Latin, Noto Sans CJK SC for Chinese, Noto Sans for Cyrillic; verify licensing and glyph coverage. Chinese Simplified only for ZH-CN; neutral Latin American Spanish for ES-419; Brazilian idiom for PT-BR; German and Russian native editorial review. Avoid untranslatable text baked into AI images. Use consistent visual system but locally adjust line breaks and font size, never shrink below readability.
+Create four separate script finalizations, narration WAVs, time-aligned SRT and ASS subtitle tracks, burned-in subtitle deliverables and optional clean masters. Subtitle events align to spoken words, not merely full shot durations; use no more than two lines at a time, readable high-contrast sans-serif with subtle shadow and generous mobile safe margins. Prefer Noto Sans / equivalent for Latin, Noto Sans CJK SC for Chinese, Noto Sans for Cyrillic; verify licensing and glyph coverage. Chinese Simplified only for ZH-CN; German and Russian native editorial review. Avoid untranslatable text baked into AI images. Use consistent visual system but locally adjust line breaks and font size, never shrink below readability.
 
-Suggested localized opening cards: EN **THE LOUVRE / From Fortress to Museum**; ZH-CN **卢浮宫 / 从堡垒到艺术殿堂**; DE-DE **DER LOUVRE / Von der Festung zum Museum**; ES-419 **EL LOUVRE / De fortaleza a museo**; PT-BR **O LOUVRE / De fortaleza a museu**; RU-RU **ЛУВР / От крепости к музею**. Closing title and AI historical reconstruction disclosures must also be localized. Provide exact final overlay text in a locale manifest. Render an end slate that remains legible within shot 26 without adding time.
+Suggested localized opening cards: EN **THE LOUVRE / From Fortress to Museum**; ZH-CN **卢浮宫 / 从堡垒到艺术殿堂**; DE-DE **DER LOUVRE / Von der Festung zum Museum**; RU-RU **ЛУВР / От крепости к музею**. Closing title and AI historical reconstruction disclosures must also be localized. Provide exact final overlay text in a locale manifest. Render an end slate that remains legible within shot 26 without adding time.
 
 ## 7. Original score, sound design and licensing
 
-Compose a genuinely original orchestral score or use properly licensed material explicitly cleared for commercial online video and six localized derivatives. No imitation of a living composer or recognizable copyrighted theme. Suggested six-act arrangement: 00:00–00:18 mysterious low strings and stone ambience; 00:18–00:25 full reveal bloom; 00:25–01:10 courtly textures and steady harmonic movement (do not falsely present reconstructed period music as authentic); 01:10–01:40 human-scale intimate theme; 01:40–02:04 geometric rhythmic tension; 02:04–02:16 orchestral apex; 02:16–02:59 spacious reflective resolution. Produce original/licensed footfalls, stone-room ambience, river air, gallery reverberation and gentle courtyard sound, mixed under voice. Avoid using museum ambient recordings or copyrighted public performances without rights. Keep VO clear and dynamic range mobile-friendly. Record music composer, stems, license, dates, rights holder and cue sheets.
+Compose a genuinely original orchestral score or use properly licensed material explicitly cleared for commercial online video and four localized derivatives. No imitation of a living composer or recognizable copyrighted theme. Suggested six-act arrangement: 00:00–00:18 mysterious low strings and stone ambience; 00:18–00:25 full reveal bloom; 00:25–01:10 courtly textures and steady harmonic movement (do not falsely present reconstructed period music as authentic); 01:10–01:40 human-scale intimate theme; 01:40–02:04 geometric rhythmic tension; 02:04–02:16 orchestral apex; 02:16–02:59 spacious reflective resolution. Produce original/licensed footfalls, stone-room ambience, river air, gallery reverberation and gentle courtyard sound, mixed under voice. Avoid using museum ambient recordings or copyrighted public performances without rights. Keep VO clear and dynamic range mobile-friendly. Record music composer, stems, license, dates, rights holder and cue sheets.
 
-## 8. Six complete localized publishing packages
+## 8. Four complete localized publishing packages
 
 For each locale output `youtube/{locale}/title.txt`, `description.md`, `tags.txt`, `hashtags.txt`, `pinned_comment.txt`, and 3 alternative original AI-generated thumbnail candidates plus chosen thumbnail. The following is a full starting package; fact-check and polish for search intent and natural native language. Append verified primary-source links, AI reconstruction disclosure, music credits when required and a non-misleading CTA in final descriptions.
 
@@ -693,36 +585,6 @@ For each locale output `youtube/{locale}/title.txt`, `description.md`, `tags.txt
 **Thumbnail overlay:** Der Louvre — create a SHORTER native-language high-impact 2–5-word variant, check at phone size.
 
 
-### ES-419 — YouTube publishing copy
-
-**Title:** Museo del Louvre: De fortaleza medieval a ícono mundial
-
-**Description draft:** Descubre cómo el Louvre pasó de fortaleza medieval a palacio real, museo público e ícono arquitectónico. Recorremos sus fachadas renacentistas y la pirámide de vidrio de I. M. Pei. Las escenas históricas son reconstrucciones con IA. Add verified official research links and music credit if required. Encourage viewers to subscribe for the next architectural episode.
-
-**Tags:** Louvre,París,arquitectura,pirámide del Louvre,historia del Louvre,I M Pei,Renacimiento,museos,documental corto
-
-**Hashtags:** #Louvre #París #Arquitectura #Historia #Shorts
-
-**Pinned comment:** ¿Qué etapa del Louvre te impresiona más: fortaleza, palacio, museo o pirámide?
-
-**Thumbnail overlay:** Museo del Louvre — create a SHORTER native-language high-impact 2–5-word variant, check at phone size.
-
-
-### PT-BR — YouTube publishing copy
-
-**Title:** Museu do Louvre: De fortaleza medieval a ícone mundial
-
-**Description draft:** Conheça a transformação do Louvre: de fortaleza medieval a palácio real, museu público e marco da arquitetura. Veja as fachadas renascentistas e a pirâmide de vidro de I. M. Pei. Cenas históricas são reconstruções com IA. Add verified official research links and music credit if required. Encourage viewers to subscribe for the next architectural episode.
-
-**Tags:** Louvre,Paris,arquitetura,pirâmide do Louvre,história do Louvre,I M Pei,Renascimento,museu,documentário curto
-
-**Hashtags:** #Louvre #Paris #Arquitetura #História #Shorts
-
-**Pinned comment:** Qual transformação do Louvre mais surpreende você?
-
-**Thumbnail overlay:** Museu do Louvre — create a SHORTER native-language high-impact 2–5-word variant, check at phone size.
-
-
 ### RU-RU — YouTube publishing copy
 
 **Title:** Лувр: От средневековой крепости до музея мирового значения
@@ -738,7 +600,7 @@ For each locale output `youtube/{locale}/title.txt`, `description.md`, `tags.txt
 **Thumbnail overlay:** Лувр — create a SHORTER native-language high-impact 2–5-word variant, check at phone size.
 
 
-## 9. Six individually localized thumbnail-generation prompts
+## 9. Four individually localized thumbnail-generation prompts
 
 Produce 3 wholly original AI image candidates **per locale** (18 total), each 1080×1920 source, with an additional 1280×720 optional cross-platform crop; all typography must be applied later in the compositor and proofread. Use consistent visual identity but choose local headline length for readability. Candidate A: majestic Cour Napoléon, glass pyramid sharply silhouetted against golden palace façade, deep twilight blue, clean upper-third space, high-detail photorealistic AI scene. Candidate B: split-era conceptual transition, left researched medieval Louvre fortress reconstruction, right modern pyramid and palace; visible editorial division, explicit AI reconstruction disclosure, no fake archival photograph. Candidate C: low-angle geometric pyramid grid reflecting accurately arranged Renaissance façades, dramatic but plausible lighting, high subject contrast. Generate all 18 from original prompts/seeds, no source-photo editing or copying. Native reviewer signs off each localized title, thumbnail and mobile-size crop. Avoid fake Mona Lisa reproduction and misleading claims such as “the secret they hid.”
 
@@ -747,7 +609,7 @@ Produce 3 wholly original AI image candidates **per locale** (18 total), each 10
 ```text
 Episode_61_Louvre_Museum/
   research/{verified_sources.md,fact_register.csv,site_geometry_map.md,period_reference_guide.md,reconstruction_disclosures.md}
-  scripts/{EN,ZH-CN,DE-DE,ES-419,PT-BR,RU-RU}/{narration_draft.md,narration_final.md,pronunciation.md,editor_signoff.md}
+  scripts/{EN,ZH-CN,DE-DE,RU-RU}/{narration_draft.md,narration_final.md,pronunciation.md,editor_signoff.md}
   assets/shot_01...shot_26/{hero,alt_a,alt_b,clean,motion,prompt.json,provenance.json,qa.png}
   audio/{locale}/{narration.wav,mix.wav,stems/}
   music/{score.wav,stems/,cue_sheet.csv,licenses/}
@@ -762,7 +624,7 @@ Episode_61_Louvre_Museum/
   delivery/README.md
 ```
 
-Use deterministic edit manifests keyed by frame numbers. Create render pipeline with FFmpeg or equivalent, with explicit `fps=30`, 1080×1920 scale/crop strategy and fixed 5,370-frame timeline. Normalize all source sequences to CFR; don't rely on nominal source fps. Use subtitle safe-area checks, validate glyph rendering for six scripts, test short samples before full render, and store reusable editable timelines. Preserve all raw AI prompts and generated masters for provenance. Include machine-readable shot CSV with columns shot, part, start_frame, end_frame, duration_frames, reveal_marker, reconstruction_flag, visual_asset, VO_line_id, audio_cue.
+Use deterministic edit manifests keyed by frame numbers. Create render pipeline with FFmpeg or equivalent, with explicit `fps=30`, 1080×1920 scale/crop strategy and fixed 5,370-frame timeline. Normalize all source sequences to CFR; don't rely on nominal source fps. Use subtitle safe-area checks, validate glyph rendering for four scripts, test short samples before full render, and store reusable editable timelines. Preserve all raw AI prompts and generated masters for provenance. Include machine-readable shot CSV with columns shot, part, start_frame, end_frame, duration_frames, reveal_marker, reconstruction_flag, visual_asset, VO_line_id, audio_cue.
 
 ## 11. Automated QA and acceptance gates
 
@@ -774,12 +636,12 @@ Use deterministic edit manifests keyed by frame numbers. Create render pipeline 
 4. Historical fact register completed; claims verified from authoritative sources; architectural geometry approved; no unverified figures, false UNESCO claims, impossible historic reconstructions or fabricated museum exhibits.
 5. Native-quality final narration for every locale, 26 mapped lines or approved documented adaptations; no clipped words, incorrect pronunciation or unnatural speed; exact subtitle synchronization and no font tofu/missing diacritics.
 6. Audio rights validated for commercial worldwide YouTube publication, all required licenses stored; intelligible voice, no clipping, correct loudness/peak and clean final audio tail.
-7. All six locale packages contain title, description, tags, hashtags, pinned comment, opening/closing graphics and three original thumbnail candidates; factual, culturally appropriate, spellchecked and no misleading clickbait.
+7. All four locale packages contain title, description, tags, hashtags, pinned comment, opening/closing graphics and three original thumbnail candidates; factual, culturally appropriate, spellchecked and no misleading clickbait.
 8. Verify title/subtitle legibility at mobile dimensions and within platform-safe areas; inspect all 26 shots for geometric drift, incorrect reflections, anachronisms and visible AI artifacts.
 9. Output `qa/release_summary.md` with PASS/FAIL for every gate, exact evidence paths, reviewer, date, exceptions and remediation. **Do not declare PASS if any evidence is missing.**
 
 ## 12. Execution order and failure protocol
 
-Phase A: research and claim register; Phase B: finalize shot visual reference maps; Phase C: generate original AI visual assets with alternates and provenance; Phase D: produce six native narration recordings and edit-specific translations; Phase E: compose/license music and design sound; Phase F: create subtitles, localized overlays and metadata; Phase G: render six independent masters; Phase H: machine QA and human historical/visual/native-language review; Phase I: final delivery report with actual file paths, SHA-256 checksums, remaining caveats and licenses. If a generation, license, source verification or QA gate fails, **stop that deliverable, log failure and correct it**; do not fabricate output or report success. If AI visual tools or internet research are unavailable, supply a precise blocker report and continue only with legitimately completable stages.
+Phase A: research and claim register; Phase B: finalize shot visual reference maps; Phase C: generate original AI visual assets with alternates and provenance; Phase D: produce four native narration recordings and edit-specific translations; Phase E: compose/license music and design sound; Phase F: create subtitles, localized overlays and metadata; Phase G: render four independent masters; Phase H: machine QA and human historical/visual/native-language review; Phase I: final delivery report with actual file paths, SHA-256 checksums, remaining caveats and licenses. If a generation, license, source verification or QA gate fails, **stop that deliverable, log failure and correct it**; do not fabricate output or report success. If AI visual tools or internet research are unavailable, supply a precise blocker report and continue only with legitimately completable stages.
 
-**Final instruction to Codex:** Produce the episode as an executable end-to-end production with original, traceable assets and verified facts, not a generic storyboard. Preserve the immutable six-language 179-second 26-shot contract and both cinematic moments. Return a delivery manifest and honest evidence-based acceptance report.
+**Final instruction to Codex:** Produce the episode as an executable end-to-end production with original, traceable assets and verified facts, not a generic storyboard. Preserve the immutable four-language 179-second 26-shot contract and both cinematic moments. Return a delivery manifest and honest evidence-based acceptance report.

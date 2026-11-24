@@ -1,15 +1,17 @@
 # EPISODE 70 — TEOTIHUACAN: THE CITY OF MYSTERIOUS ORIGINS
+
+**Mandatory locale allowlist:** EN (en-US), ZH-CN (ZH), DE-DE (DE), RU-RU (RU) only. This overrides inherited pipeline settings. Generate and validate exactly four localized deliverable sets; do not create other locales. Preserve existing files and published videos.
 ## Complete Codex Master Production Prompt | Season 7 — Lost Cities & Ancient Civilizations
 **Chinese title:** 特奥蒂瓦坎：神秘的金字塔之城  
 **Location:** Teotihuacan, State of Mexico, Mexico  
 **Target system:** Codex GPT-6.2 Sol, High reasoning effort  
-**Deliverable:** SIX separate localized 179-second vertical YouTube Shorts: EN, ZH-CN, DE-DE, ES-419, PT-BR, RU-RU.  
+**Deliverable:** FOUR separate localized 179-second vertical YouTube Shorts: EN, ZH-CN, DE-DE, RU-RU.  
 **Status:** Production specification and editorial drafts; verify before publishing.
 
 ## 0. Mission and non-negotiable rules
 Produce a captivating, historically responsible cinematic documentary about Teotihuacan, not Chichén Itzá, Tenochtitlan, or an Aztec-built city. Show the archaeological evidence, the city’s urban organization, four signature monuments, social life, long-distance networks, debates about political authority, and a cautious reconstruction of its ancient appearance. The focus is the people and their city, not sensational mystery.
 
-- SIX independently rendered, separately narrated, separately subtitled and packaged language editions. No one-size-fits-all dub track. Native-speaker editorial review is mandatory.
+- FOUR independently rendered, separately narrated, separately subtitled and packaged language editions. No one-size-fits-all dub track. Native-speaker editorial review is mandatory.
 - EXACT runtime 179.000 seconds; 30 fps constant frame rate; EXACT 5,370 frames per version; vertical 1080×1920 progressive, H.264 high-quality delivery MP4, AAC audio 48 kHz.
 - EXACT 26 shots using the frame-accurate grid below. Preserve two signature moments: 00:18–00:25 and 02:04–02:16. Note the latter begins one second into shot 19 and ends one second before shot 20 finishes; keyframe at 124 and 136 seconds.
 - Six narrative movements; each movement contains the corresponding shots in the shot table. No hard scene breaks required at movement boundaries.
@@ -73,7 +75,7 @@ Shot times are half-open intervals [start,end). Shots 1–3 are 6 seconds; shots
 
 **Critical climax sub-timing:** 02:04 (frame 3720) begins within shot 19, which runs 02:03–02:10; 02:16 (frame 4080) occurs within shot 20, which runs 02:10–02:17. Reserve the exact frame range [3720,4080) for the second signature moment. First reveal frames [540,750).
 
-## 4. Twenty-six fully individualized AI-generation shot briefs
+## 4. Twenty-four fully individualized AI-generation shot briefs
 **Global positive prompt prefix for every shot:** original photorealistic cinematic documentary-quality AI imagery, Teotihuacan central Mexico, historically researched archaeological fidelity, natural atmospheric light, realistic material textures, accurate terrain and spatial geography, vertical 9:16 composition, 4K generation preferred for reframing, clean documentary aesthetic, no watermarks, no embedded English-only text, no modern tourist crowds in ancient reconstructions.
 **Global negative prompt for every shot:** no Aztec Empire costumes or glyphs passed off as Teotihuacan, no Maya pyramids from Tikal or Chichén Itzá, no Inca masonry, no Egyptian pyramids, no fantasy temples, no floating architecture, no anachronistic steel/glass, no invented kings, no fictional hieroglyphs, no sensational sacrifice, no copyright source image, no web photo, no stock footage, no impossible sun position, no unsafe climbing, no misaligned pyramid placement.
 
@@ -321,62 +323,6 @@ Localization rules: preserve factual caution and documentary voice; natural nati
 **25 [02:45–02:52]:** Das Wunder sind nicht nur die Pyramiden, sondern auch ihre Erbauer.
 **26 [02:52–02:59]:** Teotihuacan zeigt, wie viel uns antike Städte noch erzählen können.
 
-### ES-419 — 26 shot-aligned lines
-**01 [00:00–00:06]:** Mucho antes de los aztecas, surgió una enorme ciudad en el altiplano mexicano.
-**02 [00:06–00:12]:** Sus constructores planearon calles, templos y extensos barrios residenciales.
-**03 [00:12–00:18]:** Pero todavía debatimos cómo se organizaba su gobierno.
-**04 [00:18–00:25]:** Entonces aparece la Calzada de los Muertos: una metrópolis asombrosa.
-**05 [00:25–00:32]:** Teotihuacan empezó a crecer en los últimos siglos antes de nuestra era.
-**06 [00:32–00:39]:** Durante los primeros siglos de nuestra era se volvió una gran ciudad.
-**07 [00:39–00:46]:** Sus calles ordenadas revelan una planificación urbana extraordinaria.
-**08 [00:46–00:53]:** Más allá de las pirámides, las familias vivían y trabajaban en conjuntos habitacionales.
-**09 [00:53–01:00]:** Sus artesanos elaboraban cerámica, murales y objetos que circulaban por Mesoamérica.
-**10 [01:00–01:07]:** La Pirámide del Sol se convirtió en uno de los grandes monumentos de América antigua.
-**11 [01:07–01:14]:** Su enorme volumen refleja trabajo organizado e ingeniería ambiciosa.
-**12 [01:14–01:21]:** Al norte de la calzada, la Pirámide de la Luna domina el paisaje.
-**13 [01:21–01:28]:** Su plaza y plataformas formaban un imponente espacio ceremonial.
-**14 [01:28–01:35]:** En la Ciudadela, serpientes emplumadas decoran otro templo extraordinario.
-**15 [01:35–01:42]:** Los colores transformaban superficies que hoy vemos principalmente grises.
-**16 [01:42–01:49]:** Los murales nos acercan al mundo artístico de esta ciudad.
-**17 [01:49–01:56]:** Sus conexiones se extendían mucho más allá del valle.
-**18 [01:56–02:03]:** Pero los arqueólogos aún debaten cómo se distribuía el poder.
-**19 [02:03–02:10]:** Imaginemos calles llenas de vida, edificios pintados y patios activos.
-**20 [02:10–02:17]:** La ciudad cambió, pero sus piedras todavía revelan una habilidad asombrosa.
-**21 [02:17–02:24]:** En el siglo sexto, la destrucción y los cambios sociales transformaron la metrópolis.
-**22 [02:24–02:31]:** Siglos después, hablantes de náhuatl le dieron su nombre actual.
-**23 [02:31–02:38]:** Hoy la arqueología sigue encontrando pistas sobre sus habitantes.
-**24 [02:38–02:45]:** Sus monumentos protegidos son parte del patrimonio compartido de la humanidad.
-**25 [02:45–02:52]:** La maravilla no son solo las pirámides, sino la sociedad que las construyó.
-**26 [02:52–02:59]:** Teotihuacan nos recuerda cuánto pueden enseñarnos las ciudades antiguas.
-
-### PT-BR — 26 shot-aligned lines
-**01 [00:00–00:06]:** Muito antes dos astecas, uma enorme cidade surgiu no planalto mexicano.
-**02 [00:06–00:12]:** Seus construtores planejaram ruas, templos e extensos bairros residenciais.
-**03 [00:12–00:18]:** Mas a organização de seu governo ainda é debatida.
-**04 [00:18–00:25]:** Então surge a Avenida dos Mortos: uma metrópole impressionante.
-**05 [00:25–00:32]:** Teotihuacan começou a crescer nos últimos séculos antes da Era Comum.
-**06 [00:32–00:39]:** Nos primeiros séculos da nossa era, tornou-se um grande centro urbano.
-**07 [00:39–00:46]:** Suas ruas ordenadas revelam um planejamento urbano extraordinário.
-**08 [00:46–00:53]:** Além das pirâmides, famílias viviam e trabalhavam em conjuntos residenciais.
-**09 [00:53–01:00]:** Artesãos produziam cerâmicas, murais e objetos que circulavam pela Mesoamérica.
-**10 [01:00–01:07]:** A Pirâmide do Sol tornou-se um dos grandes monumentos da América antiga.
-**11 [01:07–01:14]:** Seu volume imenso revela trabalho organizado e engenharia ambiciosa.
-**12 [01:14–01:21]:** No extremo norte da avenida, a Pirâmide da Lua domina a paisagem.
-**13 [01:21–01:28]:** Sua praça e plataformas formavam um espaço cerimonial monumental.
-**14 [01:28–01:35]:** Na Cidadela, serpentes emplumadas decoram outro templo notável.
-**15 [01:35–01:42]:** As cores transformavam superfícies que hoje parecem principalmente cinzentas.
-**16 [01:42–01:49]:** Os murais revelam aspectos do universo artístico da cidade.
-**17 [01:49–01:56]:** Suas conexões alcançavam regiões muito além do vale.
-**18 [01:56–02:03]:** Mas os arqueólogos ainda debatem como o poder era organizado.
-**19 [02:03–02:10]:** Imagine ruas movimentadas, edifícios pintados e pátios cheios de vida.
-**20 [02:10–02:17]:** A cidade mudou, mas suas pedras ainda revelam uma habilidade extraordinária.
-**21 [02:17–02:24]:** No século sexto, destruição e mudanças sociais transformaram a metrópole.
-**22 [02:24–02:31]:** Séculos depois, falantes de náuatle deram ao lugar seu nome conhecido.
-**23 [02:31–02:38]:** Hoje, a arqueologia continua encontrando pistas sobre seus habitantes.
-**24 [02:38–02:45]:** Seus monumentos protegidos fazem parte do patrimônio comum da humanidade.
-**25 [02:45–02:52]:** A verdadeira maravilha não são apenas as pirâmides, mas quem as construiu.
-**26 [02:52–02:59]:** Teotihuacan mostra quanto as cidades antigas ainda podem nos ensinar.
-
 ### RU-RU — 26 shot-aligned lines
 **01 [00:00–00:06]:** Задолго до ацтеков на Мексиканском нагорье возник огромный город.
 **02 [00:06–00:12]:** Его строители спланировали улицы, храмы и обширные жилые кварталы.
@@ -405,15 +351,15 @@ Localization rules: preserve factual caution and documentary voice; natural nati
 **25 [02:45–02:52]:** Главное чудо — не только пирамиды, но и общество, создавшее их.
 **26 [02:52–02:59]:** Теотиуакан напоминает, как многому нас ещё учат древние города.
 
-## 7. Subtitles, typography, and six-version audio pipeline
+## 7. Subtitles, typography, and four-version audio pipeline
 - Render independent VO in each language by native speakers or suitably licensed synthetic voices that sound natural. Record VO as dry mono WAV 48 kHz/24-bit; normalize and de-ess gently; avoid excessive compression.
 - Produce SRT and timed ASS/graphic captions for each language with per-word/phrase synchronization where practical. Do not use one language’s timings as a substitute for another. Maintain line breaks and reading speed for mobile.
 - Suggested font families: Noto Sans for EN/DE/ES/PT; Noto Sans CJK SC for ZH-CN; Noto Sans for Cyrillic RU. Confirm font licenses and package only video renders, not font binaries. Use clean off-white typography with dark shadow and 10% edge safe margins.
-- For reconstructed sequences, burn a clearly legible localized label: EN “Historical reconstruction”; ZH-CN “历史复原示意”; DE-DE “Historische Rekonstruktion”; ES-419 “Reconstrucción histórica”; PT-BR “Reconstrução histórica”; RU-RU “Историческая реконструкция”. Label should be legible during 00:18 reveal if it depicts a reconstructed setting and 02:04–02:16.
+- For reconstructed sequences, burn a clearly legible localized label: EN “Historical reconstruction”; ZH-CN “历史复原示意”; DE-DE “Historische Rekonstruktion”; RU-RU “Историческая реконструкция”. Label should be legible during 00:18 reveal if it depicts a reconstructed setting and 02:04–02:16.
 - Mix original/licensed cinematic score, light wind/footsteps/stone ambience, subtle transitions, no alleged authentic ancient ceremonial audio. Original score theme: mystery → awe → measured discovery → contemplative finish. Maintain VO clarity and platform-safe loudness; inspect true peak and integrated LUFS per rendered edition.
 - Translate all visible titles, disclaimers, closing calls-to-action, video descriptions, captions, tags, thumbnails and pinned comments; no English-only leftovers.
 
-## 8. Six original localized thumbnail concepts
+## 8. Four original localized thumbnail concepts
 ### Thumbnail EN: TEOTIHUACAN — WHO BUILT THIS CITY?
 **AI art prompt:** Generate original vertical 1080×1920 dramatic sunrise aerial of Pyramid of the Sun and Avenue of the Dead with Pyramid of the Moon in correct distant orientation, cinematic warm volcanic palette, foreground pyramid clearly legible, clean upper-third text-safe sky, no pre-rendered text, no watermarks, no Aztec visual clichés. Produce a fresh seed/variant specific to this locale; composite title and hook afterward using licensed font and native text proofing.
 **QA:** text must fit mobile crop; no obscured monuments; proper accents and Cyrillic/Chinese glyphs; original art and rights logged.
@@ -421,12 +367,6 @@ Localization rules: preserve factual caution and documentary voice; natural nati
 **AI art prompt:** Generate original vertical 1080×1920 dramatic sunrise aerial of Pyramid of the Sun and Avenue of the Dead with Pyramid of the Moon in correct distant orientation, cinematic warm volcanic palette, foreground pyramid clearly legible, clean upper-third text-safe sky, no pre-rendered text, no watermarks, no Aztec visual clichés. Produce a fresh seed/variant specific to this locale; composite title and hook afterward using licensed font and native text proofing.
 **QA:** text must fit mobile crop; no obscured monuments; proper accents and Cyrillic/Chinese glyphs; original art and rights logged.
 ### Thumbnail DE-DE: TEOTIHUACAN — WER ERBAUTE DIESE STADT?
-**AI art prompt:** Generate original vertical 1080×1920 dramatic sunrise aerial of Pyramid of the Sun and Avenue of the Dead with Pyramid of the Moon in correct distant orientation, cinematic warm volcanic palette, foreground pyramid clearly legible, clean upper-third text-safe sky, no pre-rendered text, no watermarks, no Aztec visual clichés. Produce a fresh seed/variant specific to this locale; composite title and hook afterward using licensed font and native text proofing.
-**QA:** text must fit mobile crop; no obscured monuments; proper accents and Cyrillic/Chinese glyphs; original art and rights logged.
-### Thumbnail ES-419: TEOTIHUACAN — ¿QUIÉN CONSTRUYÓ ESTA CIUDAD?
-**AI art prompt:** Generate original vertical 1080×1920 dramatic sunrise aerial of Pyramid of the Sun and Avenue of the Dead with Pyramid of the Moon in correct distant orientation, cinematic warm volcanic palette, foreground pyramid clearly legible, clean upper-third text-safe sky, no pre-rendered text, no watermarks, no Aztec visual clichés. Produce a fresh seed/variant specific to this locale; composite title and hook afterward using licensed font and native text proofing.
-**QA:** text must fit mobile crop; no obscured monuments; proper accents and Cyrillic/Chinese glyphs; original art and rights logged.
-### Thumbnail PT-BR: TEOTIHUACAN — QUEM CONSTRUIU ESTA CIDADE?
 **AI art prompt:** Generate original vertical 1080×1920 dramatic sunrise aerial of Pyramid of the Sun and Avenue of the Dead with Pyramid of the Moon in correct distant orientation, cinematic warm volcanic palette, foreground pyramid clearly legible, clean upper-third text-safe sky, no pre-rendered text, no watermarks, no Aztec visual clichés. Produce a fresh seed/variant specific to this locale; composite title and hook afterward using licensed font and native text proofing.
 **QA:** text must fit mobile crop; no obscured monuments; proper accents and Cyrillic/Chinese glyphs; original art and rights logged.
 ### Thumbnail RU-RU: ТЕОТИУАКАН — КТО ПОСТРОИЛ ЭТОТ ГОРОД?
@@ -456,20 +396,6 @@ Each kit includes a unique title, original description, hashtags, tags, and pinn
 **Search tags (localized variants should be researched):** Teotihuacan, Pyramid of the Sun, Pyramid of the Moon, Avenue of the Dead, Mexico archaeology, ancient Mesoamerica, historical reconstruction, lost cities, ancient history
 **Pinned comment:** Was fasziniert dich am meisten: die Pyramiden, der Stadtplan oder die offene Frage nach der Herrschaft?
 
-### ES-419
-**Title:** Teotihuacan: ¿Quién construyó esta ciudad antigua? | Ep. 70
-**Description:** Recorre la Pirámide del Sol, la Pirámide de la Luna y la Calzada de los Muertos. Descubre su planeación urbana y las preguntas que la arqueología aún investiga. Las reconstrucciones son interpretaciones históricas. Season 7 · Episode 70. AI-generated original visuals; historical reconstruction is labeled.
-**Hashtags:** #Teotihuacan #AncientCivilizations #LostCities #Archaeology #HistoryShorts
-**Search tags (localized variants should be researched):** Teotihuacan, Pyramid of the Sun, Pyramid of the Moon, Avenue of the Dead, Mexico archaeology, ancient Mesoamerica, historical reconstruction, lost cities, ancient history
-**Pinned comment:** ¿Qué te sorprende más: las pirámides, la planeación urbana o el misterio de su gobierno?
-
-### PT-BR
-**Title:** Teotihuacan: Quem construiu essa cidade antiga? | Ep. 70
-**Description:** Conheça a Pirâmide do Sol, a Pirâmide da Lua e a Avenida dos Mortos. Explore o planejamento urbano e as questões ainda debatidas pela arqueologia. As reconstruções são interpretações históricas. Season 7 · Episode 70. AI-generated original visuals; historical reconstruction is labeled.
-**Hashtags:** #Teotihuacan #AncientCivilizations #LostCities #Archaeology #HistoryShorts
-**Search tags (localized variants should be researched):** Teotihuacan, Pyramid of the Sun, Pyramid of the Moon, Avenue of the Dead, Mexico archaeology, ancient Mesoamerica, historical reconstruction, lost cities, ancient history
-**Pinned comment:** O que mais impressiona você: as pirâmides, o planejamento urbano ou o mistério do governo?
-
 ### RU-RU
 **Title:** Теотиуакан: Кто построил этот древний город? | Серия 70
 **Description:** Откройте пирамиды Солнца и Луны и Дорогу мёртвых. Узнайте о планировке Теотиуакана и вопросах, на которые археология ещё ищет ответы. Реконструкции — исторические интерпретации. Season 7 · Episode 70. AI-generated original visuals; historical reconstruction is labeled.
@@ -484,7 +410,7 @@ Episode_70_Teotihuacan/
   visual_prompts/shot_01.md ... shot_26.md
   generated_assets/shot_01/... shot_26/...
   audio/music_master.wav, sfx_manifest.csv
-  locales/EN/; ZH-CN/; DE-DE/; ES-419/; PT-BR/; RU-RU/
+  locales/EN/; ZH-CN/; DE-DE/; RU-RU/
     narration.wav, narration_script.md, subtitles.srt, captions.ass
     thumbnail.png, title_description_tags.md, pinned_comment.txt
     Episode_70_Teotihuacan_<LOCALE>_179s_1080x1920.mp4
@@ -498,9 +424,9 @@ Episode_70_Teotihuacan/
 **Gate A — Research:** Compile cited claim ledger, archaeology map, reconstruction uncertainty notes. Resolve all high-risk claims before asset generation.
 **Gate B — Storyboard:** Build 26-shot animatic to exact frame intervals, mark reveal frames 540–750 and climax frames 3720–4080; obtain editorial approval.
 **Gate C — Original assets:** Generate original visuals from each shot brief, compare to site plan, reject incorrect architecture, document rights/provenance.
-**Gate D — Language adaptation:** Have six native-speaking editors verify 26-line scripts and localization; record VO; adjust pacing by performance and permitted concise wording without shifting shot grid.
-**Gate E — Sound and graphics:** Compose/license score, source permitted SFX, render separate captions, titles, disclaimer overlays and six thumbnails.
-**Gate F — Render:** Six independent final renders, constant 30fps, 1080×1920, 5,370 frames, exact 179 seconds; deliver separate caption and metadata files.
+**Gate D — Language adaptation:** Have four native-speaking editors verify 26-line scripts and localization; record VO; adjust pacing by performance and permitted concise wording without shifting shot grid.
+**Gate E — Sound and graphics:** Compose/license score, source permitted SFX, render separate captions, titles, disclaimer overlays and four thumbnails.
+**Gate F — Render:** Four independent final renders, constant 30fps, 1080×1920, 5,370 frames, exact 179 seconds; deliver separate caption and metadata files.
 **Gate G — QA:** Run automated media probes and manual human visual/audio/historical checks; correct and rerender failed versions; final production report with sign-offs.
 
 ## 12. Automated and human acceptance tests
@@ -508,10 +434,10 @@ Episode_70_Teotihuacan/
 - **Shot timing:** compare scene edit decision list to 26-shot grid; no missing/extra shot; 00:18–00:25 and 02:04–02:16 must be visually distinct, correctly aligned and clear.
 - **Visual correctness:** human reviewer checks Teotihuacan landmark placement, non-Aztec attribution, no copied imagery, no invented glyphs, no unsupported ritual, no unsafe or inaccurate modern site access.
 - **Historical reconstruction:** label is visible and localized; no reconstruction portrayed as verified documentary footage; separate uncertainty notes provided.
-- **Language quality:** native reviewer approves all six complete scripts, spoken names, subtitle segmentation, thumbnail and metadata; audio naturally timed and synced.
+- **Language quality:** native reviewer approves all four complete scripts, spoken names, subtitle segmentation, thumbnail and metadata; audio naturally timed and synced.
 - **Rights:** all visual assets AI-original with permitted commercial use under applicable terms; no unlicensed sound/music/font; source facts cited; manifest complete.
 - **Audio:** no clipped narration, no harsh music ducking, no unexpected silences or cut-off endings; inspect loudness and true peak; music remains below speech.
-- **Packaging:** six MP4s, six SRTs, six thumbnails, six publishing kits, scripts, sources, manifests, and QA report. Do not mark production complete if any item is missing.
+- **Packaging:** four MP4s, four SRTs, four thumbnails, four publishing kits, scripts, sources, manifests, and QA report. Do not mark production complete if any item is missing.
 
 ## 13. Editorial red flags and corrections
 | Incorrect / risky | Required treatment |
@@ -526,4 +452,4 @@ Episode_70_Teotihuacan/
 | “Lost people vanished” | Avoid erasing historical continuity and descendant communities |
 
 ## 14. Final instruction to Codex
-Execute the workflow to create all six final localized 179-second YouTube Shorts and supporting artifacts, not merely a plan. Prioritize archaeological accuracy, narrative clarity, visual originality, and human-centered storytelling. Where a historical claim or reconstruction is uncertain, research it and transparently qualify or omit it; never fabricate certainty. Where a tool or model cannot meet licensing or visual requirements, document the blocker and seek an allowed original generation alternative. Return an auditable production report with six video paths, frame counts, language QA, historical sources, and complete provenance. The next episode is Episode 71 — Ephesus, Türkiye.
+Execute the workflow to create all four final localized 179-second YouTube Shorts and supporting artifacts, not merely a plan. Prioritize archaeological accuracy, narrative clarity, visual originality, and human-centered storytelling. Where a historical claim or reconstruction is uncertain, research it and transparently qualify or omit it; never fabricate certainty. Where a tool or model cannot meet licensing or visual requirements, document the blocker and seek an allowed original generation alternative. Return an auditable production report with four video paths, frame counts, language QA, historical sources, and complete provenance. The next episode is Episode 71 — Ephesus, Türkiye.

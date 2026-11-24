@@ -1,5 +1,7 @@
 # CODEX MASTER PRODUCTION PROMPT — EPISODE 68
 
+**Mandatory locale allowlist:** EN (en-US), ZH-CN (ZH), DE-DE (DE), RU-RU (RU) only. This overrides inherited pipeline settings. Generate and validate exactly four localized deliverable sets; do not create other locales. Preserve existing files and published videos.
+
 **Series:** Season 7 — Lost Cities & Ancient Civilizations / 第七季：失落之城与古代文明
 **Episode:** 68 — Great Zimbabwe: Africa’s Great Stone City / 大津巴布韦：非洲宏伟的石头之城
 **Destination:** Great Zimbabwe National Monument, Masvingo Province, Zimbabwe
@@ -7,7 +9,7 @@
 
 ## 0. Non-negotiable contract
 
-- Deliver SIX separately produced 179-second YouTube Shorts: EN, ZH-CN, DE-DE, ES-419, PT-BR, RU-RU. Do not just swap subtitle tracks over one English-language video: adapt text, timing, title cards, thumbnails and metadata to each locale.
+- Deliver FOUR separately produced 179-second YouTube Shorts: EN, ZH-CN, DE-DE, RU-RU. Do not just swap subtitle tracks over one English-language video: adapt text, timing, title cards, thumbnails and metadata to each locale.
 - 1080×1920 vertical, 30 fps constant frame rate, exactly 5,370 frames per output. 26 shots; exact timecode grid below. Audio duration exactly 179.000 seconds.
 - Six narrative acts. First signature reveal at 00:18–00:25. Second signature climax at 02:04–02:16 (124–136 s), precisely keyframed across shots 19–20.
 - All visual content newly generated with AI for this production: no webcams, stock photos, scraped images, film footage, existing illustrations, pre-existing map imagery or reused copyrighted visuals. References may be researched for facts only; do not paste reference images into output. Keep generator settings, licenses, prompts and hashes in provenance manifest.
@@ -39,42 +41,42 @@ Color: granite gray, ochre, savanna gold, forest green and warm amber. Camera: s
 
 The first three shots are 6 seconds each. Shots 4–26 are 7 seconds each. Use frame-accurate cuts and exact source durations. All 26 prompts below require NEW original image/video generation, 9:16 vertical composition, cinematic physically credible lighting, coherent geology, masonry and monument geometry. Generate multiple candidates, check accuracy against scholarly site plans, select best and document prompts/seeds/models/licenses. **Never use generated visuals as historical proof.**
 
-### SHOT 01 — Granite landscape awakening · 00:00–00:06 · frames 0–179
+### SHOT 01 — Granite landscape awakening · 00:00–00:06 · frames 0000–0179
 **Original AI generation prompt:** Ultra-wide dawn view of granite kopjes and wooded savanna near Masvingo; natural terrain, no invented monuments. Site-specific accuracy: southern Zimbabwe granite, authentic Great Zimbabwe masonry and correct relative placement of known structures; cinematic 9:16 composition; natural detail; no text or logos baked into images; no modern infrastructure unless clearly in present-day context.
 **Camera and motion:** Generate coherent 30 fps movement with stable geometry and no melting masonry, temporal flicker, invented staircases or floating stones. Preserve original architecture proportions; use parallax and gentle camera travel rather than impossible drone paths.
 **Narrative anchor (EN):** The landscape around Great Zimbabwe holds a remarkable architectural story.
 **Audio:** Original score + subtle authentic-sounding natural ambience (wind, birds, footsteps when context appropriate). Do not claim reconstructed sound is an authentic historical recording.
 **Graphics:** Label any reconstructed scene “Historical reconstruction / interpretive visualization” in the relevant language. Use accessible contrast and respect subtitle safe area.
 
-### SHOT 02 — Stone texture · 00:06–00:12 · frames 180–359
+### SHOT 02 — Stone texture · 00:06–00:12 · frames 0180–0359
 **Original AI generation prompt:** Extreme close-up of hand-laid granite blocks, dry joints, natural irregularity. Site-specific accuracy: southern Zimbabwe granite, authentic Great Zimbabwe masonry and correct relative placement of known structures; cinematic 9:16 composition; natural detail; no text or logos baked into images; no modern infrastructure unless clearly in present-day context.
 **Camera and motion:** Generate coherent 30 fps movement with stable geometry and no melting masonry, temporal flicker, invented staircases or floating stones. Preserve original architecture proportions; use parallax and gentle camera travel rather than impossible drone paths.
 **Narrative anchor (EN):** Its builders fitted granite stones together without mortar.
 **Audio:** Original score + subtle authentic-sounding natural ambience (wind, birds, footsteps when context appropriate). Do not claim reconstructed sound is an authentic historical recording.
 **Graphics:** Label any reconstructed scene “Historical reconstruction / interpretive visualization” in the relevant language. Use accessible contrast and respect subtitle safe area.
 
-### SHOT 03 — First approach · 00:12–00:18 · frames 360–539
+### SHOT 03 — First approach · 00:12–00:18 · frames 0360–0539
 **Original AI generation prompt:** Low tracking movement along an accurately scaled surviving stone wall. Site-specific accuracy: southern Zimbabwe granite, authentic Great Zimbabwe masonry and correct relative placement of known structures; cinematic 9:16 composition; natural detail; no text or logos baked into images; no modern infrastructure unless clearly in present-day context.
 **Camera and motion:** Generate coherent 30 fps movement with stable geometry and no melting masonry, temporal flicker, invented staircases or floating stones. Preserve original architecture proportions; use parallax and gentle camera travel rather than impossible drone paths.
 **Narrative anchor (EN):** The walls lead us toward a city that once held regional power.
 **Audio:** Original score + subtle authentic-sounding natural ambience (wind, birds, footsteps when context appropriate). Do not claim reconstructed sound is an authentic historical recording.
 **Graphics:** Label any reconstructed scene “Historical reconstruction / interpretive visualization” in the relevant language. Use accessible contrast and respect subtitle safe area.
 
-### SHOT 04 — FIRST REVEAL: Great Enclosure · 00:18–00:25 · frames 540–749
+### SHOT 04 — FIRST REVEAL: Great Enclosure · 00:18–00:25 · frames 0540–0749
 **Original AI generation prompt:** Continuous aerial rise above granite ridge to reveal accurate Great Enclosure footprint; 18–25 seconds. Site-specific accuracy: southern Zimbabwe granite, authentic Great Zimbabwe masonry and correct relative placement of known structures; cinematic 9:16 composition; natural detail; no text or logos baked into images; no modern infrastructure unless clearly in present-day context.
 **Camera and motion:** Generate coherent 30 fps movement with stable geometry and no melting masonry, temporal flicker, invented staircases or floating stones. Preserve original architecture proportions; use parallax and gentle camera travel rather than impossible drone paths.
 **Narrative anchor (EN):** Here is Great Zimbabwe, one of medieval Africa’s great stone-built centers.
 **Audio:** Original score + subtle authentic-sounding natural ambience (wind, birds, footsteps when context appropriate). Do not claim reconstructed sound is an authentic historical recording.
 **Graphics:** Label any reconstructed scene “Historical reconstruction / interpretive visualization” in the relevant language. Use accessible contrast and respect subtitle safe area.
 
-### SHOT 05 — The curved enclosure · 00:25–00:32 · frames 750–959
+### SHOT 05 — The curved enclosure · 00:25–00:32 · frames 0750–0959
 **Original AI generation prompt:** Measured orbit showing oval outer wall and real spatial relationship to nearby remains. Site-specific accuracy: southern Zimbabwe granite, authentic Great Zimbabwe masonry and correct relative placement of known structures; cinematic 9:16 composition; natural detail; no text or logos baked into images; no modern infrastructure unless clearly in present-day context.
 **Camera and motion:** Generate coherent 30 fps movement with stable geometry and no melting masonry, temporal flicker, invented staircases or floating stones. Preserve original architecture proportions; use parallax and gentle camera travel rather than impossible drone paths.
 **Narrative anchor (EN):** The Great Enclosure’s sweeping walls reveal immense skill and planning.
 **Audio:** Original score + subtle authentic-sounding natural ambience (wind, birds, footsteps when context appropriate). Do not claim reconstructed sound is an authentic historical recording.
 **Graphics:** Label any reconstructed scene “Historical reconstruction / interpretive visualization” in the relevant language. Use accessible contrast and respect subtitle safe area.
 
-### SHOT 06 — Granite construction · 00:32–00:39 · frames 960–1169
+### SHOT 06 — Granite construction · 00:32–00:39 · frames 0960–1169
 **Original AI generation prompt:** Close sequence of individually placed granite blocks, no mortar, no modern tools. Site-specific accuracy: southern Zimbabwe granite, authentic Great Zimbabwe masonry and correct relative placement of known structures; cinematic 9:16 composition; natural detail; no text or logos baked into images; no modern infrastructure unless clearly in present-day context.
 **Camera and motion:** Generate coherent 30 fps movement with stable geometry and no melting masonry, temporal flicker, invented staircases or floating stones. Preserve original architecture proportions; use parallax and gentle camera travel rather than impossible drone paths.
 **Narrative anchor (EN):** Generations of builders developed a distinctive tradition of dry-stone construction.
@@ -221,7 +223,7 @@ The first three shots are 6 seconds each. Shots 4–26 are 7 seconds each. Use f
 **Audio:** Original score + subtle authentic-sounding natural ambience (wind, birds, footsteps when context appropriate). Do not claim reconstructed sound is an authentic historical recording.
 **Graphics:** Label any reconstructed scene “Historical reconstruction / interpretive visualization” in the relevant language. Use accessible contrast and respect subtitle safe area.
 
-## 4. Six complete shot-aligned localized narration drafts
+## 4. Four complete shot-aligned localized narration drafts
 
 These are ORIGINAL working drafts, not certified translations. Native editors must check accuracy, pronunciation, register, subtitle segmentation and speaking time. For each 6–7 second shot, target natural voice pace and retain intentional silence for image/music. Do not speed up unnaturally. Each line is assigned to exactly one shot. If timing requires changes, rewrite within that shot without altering frame grid.
 
@@ -312,64 +314,6 @@ These are ORIGINAL working drafts, not certified translations. Native editors mu
 25. **02:45–02:52** — Diese Mauern bewahren das Können vieler Generationen.
 26. **02:52–02:59** — Great Zimbabwe zeigt: Geschichte lebt in Steinen und in lebendigem Erbe weiter.
 
-### ES-419 — 26-shot narration
-
-01. **00:00–00:06** — El paisaje de Gran Zimbabue guarda una historia arquitectónica extraordinaria.
-02. **00:06–00:12** — Sus constructores unieron bloques de granito sin utilizar mortero.
-03. **00:12–00:18** — Seguimos las murallas hacia un antiguo centro de poder regional.
-04. **00:18–00:25** — Este es Gran Zimbabue, uno de los grandes centros de piedra del África medieval.
-05. **00:25–00:32** — Las curvas del Gran Recinto revelan habilidad y planificación.
-06. **00:32–00:39** — Generaciones de constructores perfeccionaron una tradición de piedra seca.
-07. **00:39–00:46** — Estas enormes murallas exigieron conocimientos y un trabajo extraordinario.
-08. **00:46–00:53** — Dentro del recinto se alza una misteriosa torre cónica maciza.
-09. **00:53–01:00** — Su significado original sigue en debate; no debemos inventarlo.
-10. **01:00–01:07** — En la colina, otras construcciones se integran entre rocas de granito.
-11. **01:07–01:14** — Sus arquitectos aprovecharon el paisaje natural.
-12. **01:14–01:21** — El sitio se desarrolló durante siglos, no en un solo momento.
-13. **01:21–01:28** — En el valle quedan vestigios de una comunidad mucho más extensa.
-14. **01:28–01:35** — Más allá de los muros, las familias vivían y trabajaban.
-15. **01:35–01:42** — Los hallazgos arqueológicos revelan redes comerciales de gran alcance.
-16. **01:42–01:49** — Cerámicas importadas y cuentas de vidrio hablan de intercambios lejanos.
-17. **01:49–01:56** — El comercio conectaba el interior con el mundo del océano Índico.
-18. **01:56–02:03** — Gran Zimbabue forma parte de la historia de comunidades del sur de África.
-19. **02:03–02:10** — Imaginemos ahora este lugar durante su época de esplendor.
-20. **02:10–02:17** — Entre los muros había viviendas y senderos llenos de vida.
-21. **02:17–02:24** — Sus habitantes formaron una sociedad compleja, con tradiciones propias.
-22. **02:24–02:31** — La ciudad cambió, pero el legado de sus constructores permanece.
-23. **02:31–02:38** — Con el tiempo cambiaron los centros de poder y las rutas comerciales.
-24. **02:38–02:45** — Las pruebas señalan a constructores africanos locales, no a extranjeros imaginarios.
-25. **02:45–02:52** — Estas piedras conservan el ingenio de muchas generaciones.
-26. **02:52–02:59** — Gran Zimbabue nos recuerda que la historia vive en la piedra y en la herencia cultural.
-
-### PT-BR — 26-shot narration
-
-01. **00:00–00:06** — A paisagem do Grande Zimbábue guarda uma história arquitetônica extraordinária.
-02. **00:06–00:12** — Seus construtores encaixavam blocos de granito sem usar argamassa.
-03. **00:12–00:18** — Seguimos as muralhas rumo a um antigo centro de poder regional.
-04. **00:18–00:25** — Este é o Grande Zimbábue, um dos grandes centros de pedra da África medieval.
-05. **00:25–00:32** — As curvas do Grande Recinto revelam técnica e planejamento impressionantes.
-06. **00:32–00:39** — Gerações de construtores aperfeiçoaram a tradição da alvenaria de pedra seca.
-07. **00:39–00:46** — Essas muralhas exigiram conhecimento, habilidade e muito trabalho.
-08. **00:46–00:53** — Dentro do recinto existe uma misteriosa torre cônica maciça.
-09. **00:53–01:00** — Seu significado original ainda é debatido; não devemos inventar respostas.
-10. **01:00–01:07** — No alto da colina, outras construções se misturam às rochas de granito.
-11. **01:07–01:14** — Os construtores trabalharam em harmonia com a paisagem.
-12. **01:14–01:21** — O local se desenvolveu ao longo de séculos, não de uma só vez.
-13. **01:21–01:28** — No vale, há vestígios de uma comunidade muito maior.
-14. **01:28–01:35** — Além das muralhas, famílias viviam e trabalhavam.
-15. **01:35–01:42** — Achados arqueológicos revelam amplas redes de comércio.
-16. **01:42–01:49** — Cerâmicas importadas e contas de vidro mostram contatos distantes.
-17. **01:49–01:56** — O comércio ligava o interior ao mundo do oceano Índico.
-18. **01:56–02:03** — O Grande Zimbábue faz parte da história das comunidades do sul da África.
-19. **02:03–02:10** — Agora, imagine este lugar em seu período de prosperidade.
-20. **02:10–02:17** — Entre os muros, havia casas e caminhos cheios de vida.
-21. **02:17–02:24** — Seus habitantes construíram uma sociedade complexa e com tradições próprias.
-22. **02:24–02:31** — A cidade mudou, mas o legado de seus construtores permanece.
-23. **02:31–02:38** — Com o tempo, mudaram as rotas comerciais e os centros de poder.
-24. **02:38–02:45** — As evidências apontam para construtores africanos locais, não estrangeiros imaginários.
-25. **02:45–02:52** — Essas muralhas guardam o talento de muitas gerações.
-26. **02:52–02:59** — O Grande Zimbábue mostra que a história vive na pedra e na herança cultural.
-
 ### RU-RU — 26-shot narration
 
 01. **00:00–00:06** — Ландшафт вокруг Большого Зимбабве хранит удивительную историю архитектуры.
@@ -401,28 +345,24 @@ These are ORIGINAL working drafts, not certified translations. Native editors mu
 
 ## 5. On-screen localization and subtitles
 
-Provide six independently edited voice tracks with natural native pronunciation (Zimbabwe / Great Zimbabwe and local names checked with credible linguistic sources). For every locale deliver: timed SRT, ASS or equivalent styled captions, readable title cards, reconstruction label, lower-third location labels, credits and accessibility transcript. Burn in one localized caption layer per video; also provide separate SRT. Never transliterate or translate proper names without checking conventions. Caption maximum two lines, reasonable reading speed, high contrast, avoid lower 20% UI obstruction.
+Provide four independently edited voice tracks with natural native pronunciation (Zimbabwe / Great Zimbabwe and local names checked with credible linguistic sources). For every locale deliver: timed SRT, ASS or equivalent styled captions, readable title cards, reconstruction label, lower-third location labels, credits and accessibility transcript. Burn in one localized caption layer per video; also provide separate SRT. Never transliterate or translate proper names without checking conventions. Caption maximum two lines, reasonable reading speed, high contrast, avoid lower 20% UI obstruction.
 
 Language-specific title card suggestions:
 - EN: GREAT ZIMBABWE / AFRICA’S GREAT STONE CITY
 - ZH-CN: 大津巴布韦 / 非洲宏伟的石头之城
 - DE-DE: GROSS-SIMBABWE / AFRIKAS GROSSE STEINSTADT
-- ES-419: GRAN ZIMBABUE / LA GRAN CIUDAD DE PIEDRA
-- PT-BR: GRANDE ZIMBÁBUE / A GRANDE CIDADE DE PEDRA
 - RU-RU: БОЛЬШОЕ ЗИМБАБВЕ / ВЕЛИКИЙ КАМЕННЫЙ ГОРОД АФРИКИ
 
-## 6. Six ORIGINAL thumbnail generation prompts
+## 6. Four ORIGINAL thumbnail generation prompts
 
 All thumbnails: separately generate 1080×1920 AI originals with high-quality legible locale-specific text overlaid in post (not generated by image model). Never use actual copyrighted photography. Ensure architecture follows Great Enclosure shape, no generic fantasy fortress.
 
 - **EN:** New original AI hero shot: sunrise aerial of accurately reconstructed *surviving* Great Enclosure, curved dry-stone wall and surrounding granite terrain, dramatic natural light, center-right architecture, clear left text-safe zone, no people, no fantasy buildings. Overlay headline **GREAT ZIMBABWE** and optional subline **The stone city of Africa** in post; typography adapted to language and safe margins.
 - **ZH-CN:** New original AI hero shot: sunrise aerial of accurately reconstructed *surviving* Great Enclosure, curved dry-stone wall and surrounding granite terrain, dramatic natural light, center-right architecture, clear left text-safe zone, no people, no fantasy buildings. Overlay headline **大津巴布韦** and optional subline **非洲的石头之城** in post; typography adapted to language and safe margins.
 - **DE-DE:** New original AI hero shot: sunrise aerial of accurately reconstructed *surviving* Great Enclosure, curved dry-stone wall and surrounding granite terrain, dramatic natural light, center-right architecture, clear left text-safe zone, no people, no fantasy buildings. Overlay headline **GROSS-SIMBABWE** and optional subline **Die große Steinstadt** in post; typography adapted to language and safe margins.
-- **ES-419:** New original AI hero shot: sunrise aerial of accurately reconstructed *surviving* Great Enclosure, curved dry-stone wall and surrounding granite terrain, dramatic natural light, center-right architecture, clear left text-safe zone, no people, no fantasy buildings. Overlay headline **GRAN ZIMBABUE** and optional subline **La ciudad de piedra** in post; typography adapted to language and safe margins.
-- **PT-BR:** New original AI hero shot: sunrise aerial of accurately reconstructed *surviving* Great Enclosure, curved dry-stone wall and surrounding granite terrain, dramatic natural light, center-right architecture, clear left text-safe zone, no people, no fantasy buildings. Overlay headline **GRANDE ZIMBÁBUE** and optional subline **A cidade de pedra** in post; typography adapted to language and safe margins.
 - **RU-RU:** New original AI hero shot: sunrise aerial of accurately reconstructed *surviving* Great Enclosure, curved dry-stone wall and surrounding granite terrain, dramatic natural light, center-right architecture, clear left text-safe zone, no people, no fantasy buildings. Overlay headline **БОЛЬШОЕ ЗИМБАБВЕ** and optional subline **Великий каменный город** in post; typography adapted to language and safe margins.
 
-## 7. Six localized YouTube publishing kits
+## 7. Four localized YouTube publishing kits
 
 Produce separate titles, two-paragraph descriptions, 12–20 relevant tags, 3–5 hashtags, pinned comment, thumbnail alt text, and one factual source note per language. Drafts below are a starting point; localize idiomatically and avoid unverified superlatives. Descriptions must disclose AI-generated historical visualizations and distinguish them from archaeological remains.
 
@@ -444,18 +384,6 @@ Produce separate titles, two-paragraph descriptions, 12–20 relevant tags, 3–
 **Pinned comment:** Welches Detail der Steinarchitektur beeindruckt dich am meisten?
 **Tags / hashtags:** Generate 12–20 relevant localized tags and 3–5 localized hashtags, including the established series name; verify spelling and avoid misleading tags.
 
-### ES-419
-**Title:** Gran Zimbabue: la gran ciudad de piedra de África
-**Description:** Descubre las murallas de piedra seca, el Gran Recinto y las redes comerciales de Gran Zimbabue. Las reconstrucciones históricas son visualizaciones originales generadas con IA, no imágenes de archivo.
-**Pinned comment:** ¿Qué detalle de esta arquitectura te sorprendió más?
-**Tags / hashtags:** Generate 12–20 relevant localized tags and 3–5 localized hashtags, including the established series name; verify spelling and avoid misleading tags.
-
-### PT-BR
-**Title:** Grande Zimbábue: a grande cidade de pedra da África
-**Description:** Conheça as muralhas de pedra seca, o Grande Recinto e as redes comerciais do Grande Zimbábue. As reconstruções históricas são interpretações originais geradas por IA, não registros de época.
-**Pinned comment:** Qual detalhe dessa arquitetura mais impressionou você?
-**Tags / hashtags:** Generate 12–20 relevant localized tags and 3–5 localized hashtags, including the established series name; verify spelling and avoid misleading tags.
-
 ### RU-RU
 **Title:** Большое Зимбабве: великий каменный город Африки
 **Description:** Узнайте о каменных стенах без раствора, Большом ограждении и торговых связях Большого Зимбабве. Исторические реконструкции созданы с помощью ИИ и не являются архивными кадрами.
@@ -464,7 +392,7 @@ Produce separate titles, two-paragraph descriptions, 12–20 relevant tags, 3–
 
 ## 8. Original audio, voice, and mix
 
-- Compose an original thematic score in six stems (ambient intro, architectural wonder, trade/history, reconstruction climax, reflective ending, natural ambience). Instrumental textures must not be presented as historically authentic Shona music unless verified. Avoid unlicensed samples and imitations of existing compositions.
+- Compose an original thematic score in four stems (ambient intro, architectural wonder, trade/history, reconstruction climax, reflective ending, natural ambience). Instrumental textures must not be presented as historically authentic Shona music unless verified. Avoid unlicensed samples and imitations of existing compositions.
 - Voice-over: one natural native-quality voice per locale; consistent warm, authoritative documentary delivery. Check pronunciation of Great Zimbabwe, Shona and Masvingo. Voice content must fit allocated 6–7-second shots with breathing room.
 - Mix target: integrated loudness around -14 LUFS (platform dependent), true peak at or below -1 dBTP; dialogue intelligible on phones. Test mono fold-down. Save clean dialogue, music and SFX stems.
 - Avoid copyrighted sound recordings and undocumented libraries. Maintain audio generation and licensing log.
@@ -475,17 +403,17 @@ For every scene record: shot number, visual model/provider/version, complete gen
 
 ## 10. Rendering, folder structure, and automated QA
 
-Suggested output layout: `Episode_68_Great_Zimbabwe/{research,storyboards,ai_assets,audio,subtitles,thumbnails,metadata,provenance,qa,final}/{EN,ZH-CN,DE-DE,ES-419,PT-BR,RU-RU}` as appropriate. Final videos named `Episode_68_Great_Zimbabwe_<LOCALE>_179s_1080x1920.mp4`.
+Suggested output layout: `Episode_68_Great_Zimbabwe/{research,storyboards,ai_assets,audio,subtitles,thumbnails,metadata,provenance,qa,final}/{EN,ZH-CN,DE-DE,RU-RU}` as appropriate. Final videos named `Episode_68_Great_Zimbabwe_<LOCALE>_179s_1080x1920.mp4`.
 
-QA must verify via ffprobe or equivalent: codec H.264, dimensions 1080x1920, CFR 30/1, exactly 5,370 decoded video frames, duration 179.000 s, correct audio stream and no silent/truncated ends. Validate six independent outputs, all 26 shots and cut points, first reveal 18–25, climax 124–136, subtitle legibility, language accuracy, no text hallucinations, no flickering/melting masonry, no historically unsupported details, no reused web imagery, no missing rights metadata. Produce per-locale QA report and contact sheet with 26 shot thumbnails.
+QA must verify via ffprobe or equivalent: codec H.264, dimensions 1080x1920, CFR 30/1, exactly 5,370 decoded video frames, duration 179.000 s, correct audio stream and no silent/truncated ends. Validate four independent outputs, all 26 shots and cut points, first reveal 18–25, climax 124–136, subtitle legibility, language accuracy, no text hallucinations, no flickering/melting masonry, no historically unsupported details, no reused web imagery, no missing rights metadata. Produce per-locale QA report and contact sheet with 26 shot thumbnails.
 
 ## 11. Final acceptance checklist
 
 - [ ] Credible archaeology source dossier, contested points and fact-check notes complete.
 - [ ] 26 scene prompts executed with newly generated original visuals; no stock, webcams, scraped imagery or existing photographs.
-- [ ] Six scripts native-reviewed, recorded and frame-aligned.
-- [ ] Six separate 179.000-second 1080×1920 30 fps videos, exactly 5,370 frames each.
-- [ ] Six localized subtitle files, title cards, thumbnails, descriptions, tags and pinned comments.
+- [ ] Four scripts native-reviewed, recorded and frame-aligned.
+- [ ] Four separate 179.000-second 1080×1920 30 fps videos, exactly 5,370 frames each.
+- [ ] Four localized subtitle files, title cards, thumbnails, descriptions, tags and pinned comments.
 - [ ] All historical reconstructions visibly labeled and their uncertainty documented.
 - [ ] No colonial outsider-builder myths, no invented tower symbolism, no misleading statements about Shona cultural continuity.
 - [ ] Commercial-use rights and provenance manifest complete for every asset.

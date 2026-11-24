@@ -1,18 +1,20 @@
 # EPISODE 74 — MESA VERDE: THE CITIES BENEATH THE CLIFFS
 
+**Mandatory locale allowlist:** EN (en-US), ZH-CN (ZH), DE-DE (DE), RU-RU (RU) only. This overrides inherited pipeline settings. Generate and validate exactly four localized deliverable sets; do not create other locales. Preserve existing files and published videos.
+
 ## Complete Codex master production prompt — Season 7: Lost Cities & Ancient Civilizations
 
-**Codex:** GPT-6.2 Sol · High reasoning. **Mission:** Research, script, generate, animate, narrate, render, review, and deliver six separately localized 179-second premium cinematic YouTube Shorts. This is an executable production brief, not a request for a plan. Do not falsely report finished deliverables if tools or reviews are unavailable.
+**Codex:** GPT-6.2 Sol · High reasoning. **Mission:** Research, script, generate, animate, narrate, render, review, and deliver four separately localized 179-second premium cinematic YouTube Shorts. This is an executable production brief, not a request for a plan. Do not falsely report finished deliverables if tools or reviews are unavailable.
 
 ## Nonnegotiable output contract
 
-- Six independent MP4s: EN, ZH-CN, DE-DE, ES-419, PT-BR, RU-RU. Each exactly 179.000 s, 1080×1920, 30 fps constant frame rate, 5,370 decoded frames, H.264 video and 48 kHz stereo audio. Include project source and mezzanine masters.
+- Four independent MP4s: EN, ZH-CN, DE-DE, RU-RU. Each exactly 179.000 s, 1080×1920, 30 fps constant frame rate, 5,370 decoded frames, H.264 video and 48 kHz stereo audio. Include project source and mezzanine masters.
 
 - 26 locked shots with exact frame boundaries; six narrative acts; reveal shot 04 from 00:18–00:25; second climax shots 20–21 from 02:04–02:16; one-second VO-free shot 19; 15-second shot 26 including legible end card.
 
 - Generate 100% of final visuals originally with AI. Never use webcams, stock footage, downloaded photography, documentary footage, existing stills, screenshots, tracing, or externally sourced image pixels. Research-only references may be consulted but cannot enter final video pixels.
 
-- Six localized narration tracks, subtitle SRTs, localized on-screen labels, thumbnails, titles, descriptions, tags, hashtags, pinned comments, and audio mix masters. Native editorial review mandatory before publication.
+- Four localized narration tracks, subtitle SRTs, localized on-screen labels, thumbnails, titles, descriptions, tags, hashtags, pinned comments, and audio mix masters. Native editorial review mandatory before publication.
 
 - Historically sourced and descendant-community-sensitive interpretation. No staged sacred ceremonies, fabricated tribal costumes, invented identifiable Indigenous people, or claims that Pueblo peoples vanished. Clearly label interpretive historical reconstructions in each language.
 
@@ -40,157 +42,157 @@ For EACH shot below: generate at least one unique high-resolution original AI ke
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 02 — Stone and shelter | 00:07–00:13 | 6s | frames 0007–0389
+### SHOT 02 — Stone and shelter | 00:07–00:13 | 6s | frames 0210–0389
 **Standalone original AI generation prompt:** Macro sandstone textures, ancient masonry stones in cliff alcove, careful physically plausible sunlight. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 03 — A hidden alcove | 00:13–00:18 | 5s | frames 0013–0539
+### SHOT 03 — A hidden alcove | 00:13–00:18 | 5s | frames 0390–0539
 **Standalone original AI generation prompt:** Glide along towering sandstone overhang, Cliff Palace still concealed, preserve site geography. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 04 — FIRST REVEAL: Cliff Palace | 00:18–00:25 | 7s | frames 0018–0749
+### SHOT 04 — FIRST REVEAL: Cliff Palace | 00:18–00:25 | 7s | frames 0540–0749
 **Standalone original AI generation prompt:** At 00:18–00:25, dramatic continuous turn into vast Cliff Palace alcove; accurate approximate surviving geometry; explicitly distinguish AI-generated reconstruction from current ruin depiction. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 05 — Ancestral Pueblo communities | 00:25–00:32 | 7s | frames 0025–0959
+### SHOT 05 — Ancestral Pueblo communities | 00:25–00:32 | 7s | frames 0750–0959
 **Standalone original AI generation prompt:** Respectful wide architecture-focused view, no invented named people, inhabited site only if labeled interpretive. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 06 — Long history of settlement | 00:32–00:39 | 7s | frames 0032–1169
+### SHOT 06 — Long history of settlement | 00:32–00:39 | 7s | frames 0960–1169
 **Standalone original AI generation prompt:** Original time-layer architectural diagram of mesa-top habitation to later alcove dwellings, clear date ranges verified by research. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 07 — Late thirteenth-century homes | 00:39–00:46 | 7s | frames 0039–1379
+### SHOT 07 — Late thirteenth-century homes | 00:39–00:46 | 7s | frames 1170–1379
 **Standalone original AI generation prompt:** Evidence-informed reconstruction of late 1100s–1200s cliff masonry rooms, stable plan and truthful uncertainty labels. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 08 — Rooms beneath rock | 00:46–00:53 | 7s | frames 0046–1589
+### SHOT 08 — Rooms beneath rock | 00:46–00:53 | 7s | frames 1380–1589
 **Standalone original AI generation prompt:** Close dolly along sandstone and masonry rooms, wood beams only where evidenced, no invented frescoes. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 09 — Cliff Palace aerial | 00:53–01:00 | 7s | frames 0053–1799
+### SHOT 09 — Cliff Palace aerial | 00:53–01:00 | 7s | frames 1590–1799
 **Standalone original AI generation prompt:** Measured, site-informed wide view of Cliff Palace and alcove; show rooms and kivas accurately without fake access paths. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 10 — Kivas and gathering | 01:00–01:07 | 7s | frames 0060–2009
+### SHOT 10 — Kivas and gathering | 01:00–01:07 | 7s | frames 1800–2009
 **Standalone original AI generation prompt:** Overhead architecture-focused view of circular kiva remains, explain uses carefully, no staged sacred ritual. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 11 — Balcony House ledge | 01:07–01:14 | 7s | frames 0067–2219
+### SHOT 11 — Balcony House ledge | 01:07–01:14 | 7s | frames 2010–2219
 **Standalone original AI generation prompt:** Photoreal original reconstruction of Balcony House cliff setting; no invented dangerous tourist path or people. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 12 — Masonry and timber | 01:14–01:21 | 7s | frames 0074–2429
+### SHOT 12 — Masonry and timber | 01:14–01:21 | 7s | frames 2220–2429
 **Standalone original AI generation prompt:** Close-up masonry joints, roof-beam sockets and architecture, only research-backed materials. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 13 — Square Tower House | 01:21–01:28 | 7s | frames 0081–2639
+### SHOT 13 — Square Tower House | 01:21–01:28 | 7s | frames 2430–2639
 **Standalone original AI generation prompt:** Vertical crane along the preserved multi-story tower at Square Tower House, respect its documented geometry. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 14 — Spruce Tree House | 01:28–01:35 | 7s | frames 0088–2849
+### SHOT 14 — Spruce Tree House | 01:28–01:35 | 7s | frames 2640–2849
 **Standalone original AI generation prompt:** Site-grounded sweeping shot of Spruce Tree House in alcove, natural light, no speculative additions. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 15 — Water and farming | 01:35–01:42 | 7s | frames 0095–3059
+### SHOT 15 — Water and farming | 01:35–01:42 | 7s | frames 2850–3059
 **Standalone original AI generation prompt:** Evidence-informed mesa-top agriculture and landscape, no exact undocumented crop calendar; interpretive label. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 16 — Changing seasons | 01:42–01:49 | 7s | frames 0102–3269
+### SHOT 16 — Changing seasons | 01:42–01:49 | 7s | frames 3060–3269
 **Standalone original AI generation prompt:** Canyon in seasonal transition, no sensational drought effects or fabricated environmental evidence. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 17 — Regional connections | 01:49–01:56 | 7s | frames 0109–3479
+### SHOT 17 — Regional connections | 01:49–01:56 | 7s | frames 3270–3479
 **Standalone original AI generation prompt:** Original geographic schematic of Mesa Verde and wider Pueblo world; verified geography, no invented migration arrows. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 18 — Migration, not disappearance | 01:56–02:03 | 7s | frames 0116–3689
+### SHOT 18 — Migration, not disappearance | 01:56–02:03 | 7s | frames 3480–3689
 **Standalone original AI generation prompt:** Landscape transition toward broader Pueblo homelands, no invented ceremonial departure or one definitive route. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 19 — One second of silence | 02:03–02:04 | 1s | frames 0123–3719
+### SHOT 19 — One second of silence | 02:03–02:04 | 1s | frames 3690–3719
 **Standalone original AI generation prompt:** Locked still view of cliff wall, quiet environmental bed, zero narration for exactly 30 frames. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** SILENT — exactly 30 frames, no narration.
 
-### SHOT 20 — CLIMAX A: inhabited alcove | 02:04–02:10 | 6s | frames 0124–3899
+### SHOT 20 — CLIMAX A: inhabited alcove | 02:04–02:10 | 6s | frames 3720–3899
 **Standalone original AI generation prompt:** 02:04–02:10 exact camera match: interpretive inhabited Cliff Palace with evidence-backed architecture and restrained daily movement; on-screen label reconstruction in each language. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 21 — CLIMAX B: present-day site | 02:10–02:16 | 6s | frames 0130–4079
+### SHOT 21 — CLIMAX B: present-day site | 02:10–02:16 | 6s | frames 3900–4079
 **Standalone original AI generation prompt:** 02:10–02:16 geometry-preserving match dissolve to AI-created contemporary-inspired ruins, no actual site photography, slowly rise to canyon. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 22 — Living descendant communities | 02:16–02:23 | 7s | frames 0136–4289
+### SHOT 22 — Living descendant communities | 02:16–02:23 | 7s | frames 4080–4289
 **Standalone original AI generation prompt:** Original abstract landscape and present-day Pueblo community continuity conveyed with respectful text; do not fabricate identifiable portraits or ceremonies. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 23 — Multiple reasons for change | 02:23–02:30 | 7s | frames 0143–4499
+### SHOT 23 — Multiple reasons for change | 02:23–02:30 | 7s | frames 4290–4499
 **Standalone original AI generation prompt:** Original neutral visual of climate records, landscapes and settlement maps, distinguish hypotheses, no single-cause claim. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 24 — Care and preservation | 02:30–02:37 | 7s | frames 0150–4709
+### SHOT 24 — Care and preservation | 02:30–02:37 | 7s | frames 4500–4709
 **Standalone original AI generation prompt:** Generic conservation activity without faked NPS insignia or false archival footage; conservation as present-day interpretive visualization. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 25 — World heritage | 02:37–02:44 | 7s | frames 0157–4919
+### SHOT 25 — World heritage | 02:37–02:44 | 7s | frames 4710–4919
 **Standalone original AI generation prompt:** Quiet sunset view of Cliff Palace, overlay 1978 UNESCO World Heritage designation verified against official source. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-### SHOT 26 — Reflection and tease | 02:44–02:59 | 15s | frames 0164–5369
+### SHOT 26 — Reflection and tease | 02:44–02:59 | 15s | frames 4920–5369
 **Standalone original AI generation prompt:** 15s canyon twilight panorama, generous closing beat, legible original episode card, next episode 75 Nan Madol Micronesia. Compose for 1080×1920 vertical documentary realism with natural sandstone textures, coherent depth, stable geometry, non-fantasy architecture, plausible light and camera motion. Generate all pixels originally.
 **Camera/motion:** Use a gentle controlled move appropriate to the brief, smooth temporal consistency and intentional parallax; do not use real-site photo-to-video.
 **Historical and ethical gate:** Check geometry, chronology, materials, contemporary-vs-ancient distinctions and any human activity against cited evidence; label interpretive reconstructions in the localized output.
 **Audio/VO slot:** Localized narration draft from language matrix below; leave room for natural breaths and subtitles.
 
-## Complete six-language 26-shot narration drafts — 156 segments
+## Complete four-language 26-shot narration drafts — 104 segments
 
 These are timed editorial drafts, not proof of native fluency or completed fact-checking. Have native-language editors adjust idiom, terminology, pronunciation and syllable density without changing historical meaning or frame boundaries. Every language must retain silent shot 19. Prefer shorter VO than forced speed; do not extend or shorten shots. Check subtitle segmentation and readability separately.
 
@@ -356,114 +358,6 @@ These are timed editorial drafts, not proof of native fluency or completed fact-
 
 26 | 02:44–02:59 | Dies sind Häuser von Vorfahren, kein verschwundenes Volk. Als Nächstes: Nan Madol.
 
-### ES-419 — 26-shot VO matrix
-
-01 | 00:00–00:07 | Entre estos cañones vivieron muchas generaciones.
-
-02 | 00:07–00:13 | Los acantilados ofrecían refugio y desafíos.
-
-03 | 00:13–00:18 | Desde el cañón, las viviendas casi no se distinguen.
-
-04 | 00:18–00:25 | Entonces aparece Cliff Palace bajo la inmensa roca.
-
-05 | 00:25–00:32 | Comunidades ancestrales pueblo construyeron estos lugares.
-
-06 | 00:32–00:39 | La región estuvo habitada mucho antes de estas viviendas.
-
-07 | 00:39–00:46 | Muchas viviendas famosas datan de los siglos doce y trece.
-
-08 | 00:46–00:53 | Los constructores adaptaron sus habitaciones a la roca.
-
-09 | 00:53–01:00 | Cliff Palace es el mayor asentamiento en acantilado de Mesa Verde.
-
-10 | 01:00–01:07 | Las kivas circulares eran importantes espacios comunitarios.
-
-11 | 01:07–01:14 | Balcony House muestra cómo aprovechar salientes estrechos.
-
-12 | 01:14–01:21 | Piedra y madera formaban edificios complejos.
-
-13 | 01:21–01:28 | Square Tower House revela una arquitectura de varios pisos.
-
-14 | 01:28–01:35 | Spruce Tree House conserva otro gran asentamiento.
-
-15 | 01:35–01:42 | La vida también dependía de la agricultura y del agua.
-
-16 | 01:42–01:49 | Las condiciones cambiantes influyeron durante generaciones.
-
-17 | 01:49–01:56 | Las comunidades mantenían vínculos regionales.
-
-18 | 01:56–02:03 | A finales del siglo trece, muchas familias emigraron.
-
-19 | 02:03–02:04 | [NO VO — silence]
-
-20 | 02:04–02:10 | Imaginemos estas habitaciones llenas de vida.
-
-21 | 02:10–02:16 | Sus muros siguen siendo parte de una herencia viva.
-
-22 | 02:16–02:23 | Las comunidades pueblo descendientes mantienen esta historia.
-
-23 | 02:23–02:30 | Se estudian sequías, recursos y cambios sociales.
-
-24 | 02:30–02:37 | La conservación protege estos lugares frágiles.
-
-25 | 02:37–02:44 | Mesa Verde fue inscrito como Patrimonio Mundial en 1978.
-
-26 | 02:44–02:59 | Son hogares ancestrales, no un pueblo desaparecido. Sigue: Nan Madol.
-
-### PT-BR — 26-shot VO matrix
-
-01 | 00:00–00:07 | Entre estes cânions, viveram muitas gerações.
-
-02 | 00:07–00:13 | Os penhascos ofereciam abrigo e desafios.
-
-03 | 00:13–00:18 | Do cânion, as moradias quase não aparecem.
-
-04 | 00:18–00:25 | Então surge Cliff Palace sob a imensa rocha.
-
-05 | 00:25–00:32 | Comunidades ancestrais pueblo construíram esses lugares.
-
-06 | 00:32–00:39 | A região era habitada muito antes dessas moradias.
-
-07 | 00:39–00:46 | Muitas moradias famosas datam dos séculos doze e treze.
-
-08 | 00:46–00:53 | Os construtores adaptaram os cômodos à rocha.
-
-09 | 00:53–01:00 | Cliff Palace é a maior habitação em penhasco de Mesa Verde.
-
-10 | 01:00–01:07 | As kivas circulares eram importantes espaços comunitários.
-
-11 | 01:07–01:14 | Balcony House mostra o uso de saliências estreitas.
-
-12 | 01:14–01:21 | Pedra e madeira formavam construções complexas.
-
-13 | 01:21–01:28 | Square Tower House revela uma arquitetura de vários andares.
-
-14 | 01:28–01:35 | Spruce Tree House preserva outro grande assentamento.
-
-15 | 01:35–01:42 | A vida também dependia da agricultura e da água.
-
-16 | 01:42–01:49 | Mudanças nas condições influenciaram gerações.
-
-17 | 01:49–01:56 | As comunidades mantinham conexões regionais.
-
-18 | 01:56–02:03 | No fim do século treze, muitas famílias migraram.
-
-19 | 02:03–02:04 | [NO VO — silence]
-
-20 | 02:04–02:10 | Imagine esses cômodos quando eram habitados.
-
-21 | 02:10–02:16 | Os muros preservados integram uma herança viva.
-
-22 | 02:16–02:23 | Comunidades pueblo descendentes mantêm essa história.
-
-23 | 02:23–02:30 | Pesquisadores estudam secas, recursos e mudanças sociais.
-
-24 | 02:30–02:37 | A conservação protege esses locais frágeis.
-
-25 | 02:37–02:44 | Mesa Verde tornou-se Patrimônio Mundial em 1978.
-
-26 | 02:44–02:59 | São lares ancestrais, não um povo desaparecido. A seguir: Nan Madol.
-
 ### RU-RU — 26-shot VO matrix
 
 01 | 00:00–00:07 | Среди этих каньонов жили многие поколения.
@@ -520,9 +414,9 @@ These are timed editorial drafts, not proof of native fluency or completed fact-
 
 ## Then & Now technical choreography and research disclosure
 
-Shot 04 must unveil the Cliff Palace alcove without invented architecture. Shot 20 (frames 3720–3899) is explicitly labeled evidence-informed historical reconstruction of an inhabited late-13th-century cliff dwelling. Shot 21 (frames 3900–4079) is a matched geometry dissolve to an original AI visualization of the archaeological site today. Use identical lens, camera path, masonry anchors, canyon rock contours and horizon, so the transition looks physically coherent. Distinguish documented wall heights and rooms from speculative roofs, finishes, human activities, and furnishings. Label in all six languages: EN “Interpretive reconstruction”; ZH-CN “历史推测复原”; DE-DE “Historische Rekonstruktion”; ES-419 “Reconstrucción interpretativa”; PT-BR “Reconstrução interpretativa”; RU-RU “Художественная реконструкция”. Keep labels visible for relevant reconstruction shots, not merely in credits.
+Shot 04 must unveil the Cliff Palace alcove without invented architecture. Shot 20 (frames 3720–3899) is explicitly labeled evidence-informed historical reconstruction of an inhabited late-13th-century cliff dwelling. Shot 21 (frames 3900–4079) is a matched geometry dissolve to an original AI visualization of the archaeological site today. Use identical lens, camera path, masonry anchors, canyon rock contours and horizon, so the transition looks physically coherent. Distinguish documented wall heights and rooms from speculative roofs, finishes, human activities, and furnishings. Label in all four languages: EN “Interpretive reconstruction”; ZH-CN “历史推测复原”; DE-DE “Historische Rekonstruktion”; RU-RU “Художественная реконструкция”. Keep labels visible for relevant reconstruction shots, not merely in credits.
 
-## Six localized thumbnail briefs
+## Four localized thumbnail briefs
 
 **EN:** Generate a unique original AI portrait cover of accurately proportioned Cliff Palace nested beneath dramatic sandstone alcove, dawn side light, premium documentary photography aesthetic without using any actual photographs. Composite native headline “MESA VERDE” and subhead “HOMES IN THE CLIFFS” as editable typography AFTER image generation. Produce clean no-text and final 1080×1920 versions, safe zones and 10%-scale legibility checks.
 
@@ -530,13 +424,11 @@ Shot 04 must unveil the Cliff Palace alcove without invented architecture. Shot 
 
 **DE-DE:** Generate a unique original AI portrait cover of accurately proportioned Cliff Palace nested beneath dramatic sandstone alcove, dawn side light, premium documentary photography aesthetic without using any actual photographs. Composite native headline “MESA VERDE” and subhead “HÄUSER IM FELS” as editable typography AFTER image generation. Produce clean no-text and final 1080×1920 versions, safe zones and 10%-scale legibility checks.
 
-**ES-419:** Generate a unique original AI portrait cover of accurately proportioned Cliff Palace nested beneath dramatic sandstone alcove, dawn side light, premium documentary photography aesthetic without using any actual photographs. Composite native headline “MESA VERDE” and subhead “HOGARES EN LA ROCA” as editable typography AFTER image generation. Produce clean no-text and final 1080×1920 versions, safe zones and 10%-scale legibility checks.
 
-**PT-BR:** Generate a unique original AI portrait cover of accurately proportioned Cliff Palace nested beneath dramatic sandstone alcove, dawn side light, premium documentary photography aesthetic without using any actual photographs. Composite native headline “MESA VERDE” and subhead “CASAS NOS PENHASCOS” as editable typography AFTER image generation. Produce clean no-text and final 1080×1920 versions, safe zones and 10%-scale legibility checks.
 
 **RU-RU:** Generate a unique original AI portrait cover of accurately proportioned Cliff Palace nested beneath dramatic sandstone alcove, dawn side light, premium documentary photography aesthetic without using any actual photographs. Composite native headline “МЕСА-ВЕРДЕ” and subhead “ДОМА В СКАЛАХ” as editable typography AFTER image generation. Produce clean no-text and final 1080×1920 versions, safe zones and 10%-scale legibility checks.
 
-## Six fully localized YouTube publishing kits
+## Four fully localized YouTube publishing kits
 
 ### EN
 **Title:** Mesa Verde: Ancient Homes Hidden in the Cliffs | #Shorts
@@ -562,22 +454,6 @@ Shot 04 must unveil the Cliff Palace alcove without invented architecture. Shot 
 **Pinned comment:** Welches architektonische Detail hat dich am meisten überrascht?
 **Editorial instruction:** Native editor verify terminology, character limits, localized SEO and culturally sensitive wording; include appropriate credit/disclosure and Season 7 Episode 74 context.
 
-### ES-419
-**Title:** Mesa Verde: Hogares ocultos en los acantilados | #Shorts
-**Description:** Explora las viviendas ancestrales pueblo de Mesa Verde, desde Cliff Palace hasta Balcony House, y conoce el legado vivo de sus comunidades descendientes. Las reconstrucciones están señaladas.
-**Tags:** Mesa Verde,Cliff Palace,pueblos ancestrales,Colorado,arqueología
-**Hashtags:** #MesaVerde #Historia #Arqueología
-**Pinned comment:** ¿Qué detalle de estas viviendas te sorprendió más?
-**Editorial instruction:** Native editor verify terminology, character limits, localized SEO and culturally sensitive wording; include appropriate credit/disclosure and Season 7 Episode 74 context.
-
-### PT-BR
-**Title:** Mesa Verde: Casas escondidas nos penhascos | #Shorts
-**Description:** Explore as moradias ancestrais pueblo de Mesa Verde, de Cliff Palace a Balcony House, e descubra a herança viva das comunidades descendentes. Reconstruções interpretativas estão identificadas.
-**Tags:** Mesa Verde,Cliff Palace,povos pueblo,Colorado,arqueologia
-**Hashtags:** #MesaVerde #História #Arqueologia
-**Pinned comment:** Qual detalhe dessas construções mais surpreendeu você?
-**Editorial instruction:** Native editor verify terminology, character limits, localized SEO and culturally sensitive wording; include appropriate credit/disclosure and Season 7 Episode 74 context.
-
 ### RU-RU
 **Title:** Меса-Верде: Дома под скалами | История #Shorts
 **Description:** Откройте скальные жилища предков современных пуэбло: Клифф-Палас, Балкони-Хаус и живое культурное наследие. Художественные реконструкции отмечены.
@@ -588,11 +464,11 @@ Shot 04 must unveil the Cliff Palace alcove without invented architecture. Shot 
 
 ## Sound, voice, subtitles and localization workflow
 
-Generate six independently directed natural voiceovers; confirm all commercial TTS rights and voice consent. Delivery: clear, neutral, subtly energetic and reflective, not sensational; preserve pronunciation of Mesa Verde, Cliff Palace, kiva and Indigenous terms. Make language-specific subtitle files with UTF-8 Unicode, correct punctuation, max two lines, mobile safe margins, no collision with reconstruction label. Place original music under voice; mix to clear dialogue with no clipping, avoid stereotyped “tribal” sound effects, avoid copying recognizable copyrighted melodies, document rights for every stem. For 1-second shot 19, mute narration exactly, optionally keep faint wind ambience. For end card, ensure 15 seconds including localized next episode teaser “Nan Madol — Micronesia”.
+Generate four independently directed natural voiceovers; confirm all commercial TTS rights and voice consent. Delivery: clear, neutral, subtly energetic and reflective, not sensational; preserve pronunciation of Mesa Verde, Cliff Palace, kiva and Indigenous terms. Make language-specific subtitle files with UTF-8 Unicode, correct punctuation, max two lines, mobile safe margins, no collision with reconstruction label. Place original music under voice; mix to clear dialogue with no clipping, avoid stereotyped “tribal” sound effects, avoid copying recognizable copyrighted melodies, document rights for every stem. For 1-second shot 19, mute narration exactly, optionally keep faint wind ambience. For end card, ensure 15 seconds including localized next episode teaser “Nan Madol — Micronesia”.
 
 ## File tree and end-to-end execution order
 
-Create `Episode_74_Mesa_Verde/` with `research/sources.md`, `research/claims.csv`, `research/community_review.md`, `scripts/{lang}/narration.md`, `scripts/{lang}/subtitles.srt`, `storyboard/shotlist.csv`, `storyboard/visual_bible.md`, `assets/shot_01..shot_26/{generation_prompt.txt,keyframes,animation,metadata.json}`, `audio/{lang}/{voice,music,sfx,mix}`, `thumbnails/{lang}/{clean,composited}`, `publishing/{lang}/{title,description,tags,hashtags,pinned_comment}.txt`, `renders/{lang}/Episode_74_Mesa_Verde_{lang}.mp4`, `provenance/manifest.json`, `qa/{lang}.json`, `qa/final_report.md`. Pipeline: research → claim approval → descendant-sensitive review → shot design → original AI generation → animation → language adaptation → six VO recordings → music/SFX → subtitles → renders → technical QA → editorial signoff → deliver. Do not silently substitute external media for missing generated assets.
+Create `Episode_74_Mesa_Verde/` with `research/sources.md`, `research/claims.csv`, `research/community_review.md`, `scripts/{lang}/narration.md`, `scripts/{lang}/subtitles.srt`, `storyboard/shotlist.csv`, `storyboard/visual_bible.md`, `assets/shot_01..shot_26/{generation_prompt.txt,keyframes,animation,metadata.json}`, `audio/{lang}/{voice,music,sfx,mix}`, `thumbnails/{lang}/{clean,composited}`, `publishing/{lang}/{title,description,tags,hashtags,pinned_comment}.txt`, `renders/{lang}/Episode_74_Mesa_Verde_{lang}.mp4`, `provenance/manifest.json`, `qa/{lang}.json`, `qa/final_report.md`. Pipeline: research → claim approval → descendant-sensitive review → shot design → original AI generation → animation → language adaptation → four VO recordings → music/SFX → subtitles → renders → technical QA → editorial signoff → deliver. Do not silently substitute external media for missing generated assets.
 
 ## Frame-accurate rendering and technical QA
 
@@ -606,14 +482,14 @@ Create `Episode_74_Mesa_Verde/` with `research/sources.md`, `research/claims.csv
 
 - Check every subtitle for timing, UTF-8 glyph coverage, no clipped lines, proper punctuation, mobile safe zones, readable over backgrounds, and language-appropriate captions.
 
-- Review all 156 VO segments for meaning, pronunciation, local idiom, timing, no clipping and no false claims; require six native-language signoffs.
+- Review all 104 VO segments for meaning, pronunciation, local idiom, timing, no clipping and no false claims; require four native-language signoffs.
 
 - Review historical claims and culturally sensitive depictions, distinguish descendant communities from ancient ancestors, no invented sacred ritual, no vanished-people framing.
 
 - Audit music, image and voice licenses; verify original generated pixels and model commercial permissions; hash all files and record any exceptions.
 
-- Confirm six distinct localized thumbnails and metadata sets, episode number 74 and teaser for Episode 75 Nan Madol.
+- Confirm four distinct localized thumbnails and metadata sets, episode number 74 and teaser for Episode 75 Nan Madol.
 
 ## Acceptance, reporting, and no-fabrication requirement
 
-Deliver six actual playable MP4s and six localized thumbnails, source project, manifests, subtitles, metadata and independent QA evidence. Provide measured duration and frame counts, file paths, SHA256, fact-check reviewer signoff, native-language signoff, asset rights status, unresolved risks and explicit completion status. If access to generation, voices, or cultural review is unavailable, report blocker and output only the genuinely completed materials; never claim production, approval or historical consultation happened when it did not. Begin by building research/claims.csv and the locked 26-shot storyboard, then execute the production pipeline.
+Deliver six actual playable MP4s and four localized thumbnails, source project, manifests, subtitles, metadata and independent QA evidence. Provide measured duration and frame counts, file paths, SHA256, fact-check reviewer signoff, native-language signoff, asset rights status, unresolved risks and explicit completion status. If access to generation, voices, or cultural review is unavailable, report blocker and output only the genuinely completed materials; never claim production, approval or historical consultation happened when it did not. Begin by building research/claims.csv and the locked 26-shot storyboard, then execute the production pipeline.

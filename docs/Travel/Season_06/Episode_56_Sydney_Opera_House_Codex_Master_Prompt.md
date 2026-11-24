@@ -1,14 +1,16 @@
 # CODEX MASTER PRODUCTION PROMPT
+
+**Authoritative locale allowlist (revised):** EN (English), ZH (Simplified Chinese, zh-CN), DE (German, de-DE), RU (Russian, ru-RU). Use existing filename conventions for these four locales only. This overrides inherited pipeline locale defaults. Generate exactly four localized deliverable sets; do not create additional locales. Preserve existing historical outputs and published videos; do not delete them. Validate the locale set before generation and again in the final delivery manifest. The original six-act structure and episode-specific 26-shot timeline remain unchanged.
 # SEASON 6 — ARCHITECTURAL ICONS OF THE WORLD
 ## EPISODE 56 — SYDNEY OPERA HOUSE, SYDNEY, AUSTRALIA
 ### THE IMPOSSIBLE DREAM THAT BECAME AN ICON
 ### 悉尼歌剧院：从大胆梦想到世界建筑传奇
 
-**Execution target:** Codex GPT-6.2 Sol, High reasoning effort. Produce six independent premium documentary YouTube Shorts (EN, ZH-CN, DE-DE, ES-419, PT-BR, RU-RU) from one original AI-generated cinematic visual master. Deliver actual files, not merely plans. Do not claim a render, human review, clearance, or factual verification that has not occurred.
+**Execution target:** Codex GPT-6.2 Sol, High reasoning effort. Produce four independent premium documentary YouTube Shorts (EN, ZH-CN, DE-DE, RU-RU) from one original AI-generated cinematic visual master. Deliver actual files, not merely plans. Do not claim a render, human review, clearance, or factual verification that has not occurred.
 
 **Exact runtime:** 179.000 seconds per version; 5,370 frames; constant 30 fps; 1080×1920 portrait; H.264/yuv420p/AAC MP4. Exactly 26 frame-locked shots. **Second climax: 02:04–02:16.**
 
-**Nonnegotiable:** All visual footage is originally AI-generated, with provenance and applicable commercial-use rights reviewed. No stock, webcam, scraped photos, unlicensed archival footage, existing films, or persistent “AI GENERATED” labels. Research references may be consulted without becoming footage. Six genuinely native-quality narrations, subtitles, titles, thumbnails, metadata packages, final videos, and QA reports.
+**Nonnegotiable:** All visual footage is originally AI-generated, with provenance and applicable commercial-use rights reviewed. No stock, webcam, scraped photos, unlicensed archival footage, existing films, or persistent “AI GENERATED” labels. Research references may be consulted without becoming footage. Four genuinely native-quality narrations, subtitles, titles, thumbnails, metadata packages, final videos, and QA reports.
 
 ## 1. CREATIVE MISSION
 Tell the architectural and human story of Sydney Opera House: an audacious competition-winning design, the engineering struggle to make its roof geometry buildable, the people and controversies behind construction, and its life as a performing-arts venue. Balance Jørn Utzon's essential creative contribution with engineering collaborators, builders, later architects, and the people who animate the building today. It must not be just a picturesque harbour montage.
@@ -343,7 +345,7 @@ Every entry specifies its narrative function, image prompt, animation, and audio
 
 **QA:** Check real roof groups, historical period where relevant, harbour geography, image provenance, absence of generated text, and frame-exact shot length.
 
-## 6. SIX COMPLETE NATIVE-LANGUAGE NARRATION DRAFTS
+## 6. FOUR COMPLETE NATIVE-LANGUAGE NARRATION DRAFTS
 These are editorial drafts, **not** guaranteed to fit exact act durations at normal speaking pace. Codex must generate test TTS, measure durations per act, edit language-specific scripts while preserving facts, and leave music-only breathing room at 00:18–00:25 and 02:04–02:16. Do not accelerate speech excessively. Pronounce Jørn Utzon, Bennelong Point, Gadigal, and Sydney accurately, with culturally respectful wording. Avoid claiming the building is literally made of sails. The story of Aboriginal connection to place must be reviewed against current authoritative local guidance.
 
 ### ENGLISH (EN)
@@ -424,58 +426,6 @@ Doch der Weg war schwierig. Die Kosten stiegen, Termine verschoben sich und die 
 
 Manche Gebäude prägen eine Skyline. Andere verändern unsere Vorstellung von Architektur. Das Opernhaus von Sydney hat beides geschafft. Sein Vermächtnis ist nicht nur seine Form, sondern auch der Mut, eine Vision zu verwirklichen.
 
-### LATIN AMERICAN SPANISH (ES-419)
-
-**Part 1 (00:00–00:03)**
-
-Estos techos parecen velas. Pero construirlos fue un desafío casi imposible.
-
-**Part 2 (00:03–00:18)**
-
-En el puerto de Sídney, un arquitecto danés imaginó un edificio diferente a todo lo conocido. Sus techos elevados prometían una nueva forma de entender la arquitectura. Pero convertir aquella visión en realidad exigiría años de ingeniería y provocaría intensas controversias.
-
-**Part 3 (00:18–01:10)**
-
-Esta es la Ópera de Sídney. En Bennelong Point, sus formas escultóricas se elevan sobre el agua como velas impulsadas por el viento. Pero no son velas de tela. Son estructuras de concreto cuidadosamente diseñadas, revestidas con azulejos de cerámica. El avance decisivo llegó cuando el equipo encontró una solución basada en segmentos derivados de la geometría de una esfera. Eso permitió fabricar componentes estructurales repetidos. Bajo los techos, una plataforma monumental conecta el edificio con el puerto. Y detrás de su famosa silueta hay espacios donde la música, el teatro y la danza dan vida a la arquitectura. Es una hazaña técnica y también un lugar de encuentro.
-
-**Part 4 (01:10–01:40)**
-
-La historia comenzó con un concurso internacional de arquitectura. El diseño de Jørn Utzon fue elegido en mil novecientos cincuenta y siete. La construcción empezó en mil novecientos cincuenta y nueve. Arquitectos, ingenieros y trabajadores enfrentaron enormes dificultades, especialmente con los techos. Pero el lugar tiene una historia mucho más antigua, vinculada con los pueblos aborígenes y su relación con el puerto.
-
-**Part 5 (01:40–02:45)**
-
-El camino no fue sencillo. Los costos aumentaron, los plazos se extendieron y los desacuerdos crecieron. En mil novecientos sesenta y seis, Utzon dejó el proyecto antes de que terminara. Otros arquitectos y equipos continuaron con los interiores y la construcción. Finalmente, la Ópera abrió en mil novecientos setenta y tres. Observa estos techos extraordinarios. Cada curva responde a una idea geométrica mayor. Cada nervadura representa años de diseño e ingeniería. Ahora sigamos la línea del techo hacia el cielo. La cerámica refleja la luz dorada del atardecer. La cámara asciende y, de pronto, el puerto se abre ante nosotros. El puente, el agua y la ciudad forman una panorámica inolvidable. Lo que parecía imposible se volvió inseparable de Sídney. Reconocida por la UNESCO en dos mil siete, la Ópera sigue siendo un espacio vivo de arte y creatividad.
-
-**Part 6 (02:45–02:59)**
-
-Algunos edificios forman parte del paisaje. Otros cambian lo que creemos posible en arquitectura. La Ópera de Sídney hizo ambas cosas. Su legado no es solo su forma, sino la ambición que la hizo realidad.
-
-### BRAZILIAN PORTUGUESE (PT-BR)
-
-**Part 1 (00:00–00:03)**
-
-Esses telhados parecem velas. Mas construí-los foi um desafio quase impossível.
-
-**Part 2 (00:03–00:18)**
-
-No porto de Sydney, um arquiteto dinamarquês imaginou um edifício diferente de tudo o que o mundo conhecia. Suas coberturas esculturais prometiam uma nova linguagem arquitetônica. Mas transformar a visão em realidade exigiria anos de engenharia e provocaria grandes controvérsias.
-
-**Part 3 (00:18–01:10)**
-
-Esta é a Ópera de Sydney. Em Bennelong Point, suas coberturas se erguem sobre a água como velas ao vento. Mas elas não são feitas de tecido. São estruturas de concreto cuidadosamente projetadas, revestidas com placas de cerâmica. Um avanço decisivo ocorreu quando a equipe encontrou uma solução baseada em segmentos derivados da geometria de uma esfera. Isso tornou possível repetir a fabricação de componentes estruturais. Sob as coberturas, uma base monumental conecta o edifício ao porto. Além da silhueta famosa, existem espaços onde música, teatro e dança dão vida à arquitetura. É uma conquista técnica e também um lugar de encontro.
-
-**Part 4 (01:10–01:40)**
-
-A história começou com um concurso internacional de arquitetura. O projeto de Jørn Utzon foi escolhido em mil novecentos e cinquenta e sete. A construção começou em mil novecentos e cinquenta e nove. Arquitetos, engenheiros e trabalhadores enfrentaram enormes desafios, principalmente na estrutura das coberturas. Mas esse lugar tem uma história muito mais antiga, ligada aos povos aborígenes e à sua relação com o porto.
-
-**Part 5 (01:40–02:45)**
-
-O caminho foi difícil. Os custos aumentaram, os prazos se estenderam e os conflitos cresceram. Em mil novecentos e sessenta e seis, Utzon deixou o projeto antes da conclusão. Outros arquitetos e equipes continuaram o trabalho nos interiores e na construção. A Ópera foi inaugurada em mil novecentos e setenta e três. Observe as coberturas extraordinárias. Cada curva faz parte de uma ideia geométrica maior. Cada nervura representa anos de projeto e engenharia. Agora acompanhe a linha do telhado em direção ao céu. A cerâmica reflete a luz dourada do fim da tarde. A câmera sobe e, de repente, o porto inteiro se revela. A ponte, a água e a cidade formam um panorama inesquecível. O que parecia impossível se tornou inseparável de Sydney. Reconhecida pela UNESCO em dois mil e sete, a Ópera continua sendo um espaço vivo de arte e criatividade.
-
-**Part 6 (02:45–02:59)**
-
-Alguns edifícios apenas compõem a paisagem. Outros transformam o que imaginamos ser possível na arquitetura. A Ópera de Sydney fez as duas coisas. Seu legado não é apenas a forma, mas a coragem de tornar uma visão realidade.
-
 ### RUSSIAN (RU-RU)
 
 **Part 1 (00:00–00:03)**
@@ -510,18 +460,16 @@ Keep visual master text-free; overlay typography per language after final TTS pa
 | EN | SYDNEY OPERA HOUSE | A DREAM MADE REAL |
 | ZH | 悉尼歌剧院 | 让梦想成为现实 |
 | DE | OPERNHAUS SYDNEY | EIN TRAUM WIRD WIRKLICHKEIT |
-| ES | ÓPERA DE SÍDNEY | UN SUEÑO HECHO REALIDAD |
-| PT | ÓPERA DE SYDNEY | UM SONHO QUE VIROU REALIDADE |
 | RU | СИДНЕЙСКИЙ ОПЕРНЫЙ ТЕАТР | МЕЧТА СТАЛА РЕАЛЬНОСТЬЮ |
 
 Optional mid-video overlays: `1957 — DESIGN SELECTED`, `1959 — CONSTRUCTION BEGINS`, `1973 — OPENING`, `2007 — UNESCO WORLD HERITAGE`, each localized and fact-checked. Avoid displaying every fact as text. Check Chinese/Cyrillic font coverage, accent marks, safe margins, subtitle collision, 9:16 legibility. Use only commercially licensed fonts.
 
-## 8. SIX LOCALIZED THUMBNAILS
-Generate at least three AI thumbnail master candidates; select one visually accurate master and create six independent localized variants. Master AI prompt: “Ultra-photorealistic premium vertical cinematic hero view of Sydney Opera House at sunrise on Bennelong Point, correctly arranged white and cream ceramic tiled roof shell groups, harbour water in foreground, Sydney Harbour Bridge geographically plausible in background, glowing warm sky, strong contrast, clean negative space for editorial title, no embedded text, no logos, 9:16.”
+## 8. FOUR LOCALIZED THUMBNAILS
+Generate at least three AI thumbnail master candidates; select one visually accurate master and create four independent localized variants. Master AI prompt: “Ultra-photorealistic premium vertical cinematic hero view of Sydney Opera House at sunrise on Bennelong Point, correctly arranged white and cream ceramic tiled roof shell groups, harbour water in foreground, Sydney Harbour Bridge geographically plausible in background, glowing warm sky, strong contrast, clean negative space for editorial title, no embedded text, no logos, 9:16.”
 
-Thumbnail text: EN `THE IMPOSSIBLE DREAM`; ZH `不可能的建筑梦想`; DE `DER UNMÖGLICHE TRAUM`; ES `EL SUEÑO IMPOSIBLE`; PT `O SONHO IMPOSSÍVEL`; RU `НЕВОЗМОЖНАЯ МЕЧТА`. Review translations and test legibility at phone size. Do not use famous performance branding, protected event projections, or unlicensed photography.
+Thumbnail text: EN `THE IMPOSSIBLE DREAM`; ZH `不可能的建筑梦想`; DE `DER UNMÖGLICHE TRAUM`; RU `НЕВОЗМОЖНАЯ МЕЧТА`. Review translations and test legibility at phone size. Do not use famous performance branding, protected event projections, or unlicensed photography.
 
-## 9. SIX COMPLETE YOUTUBE METADATA PACKAGES
+## 9. FOUR COMPLETE YOUTUBE METADATA PACKAGES
 Produce title, description, hashtags, tags, pinned comment, thumbnail filename, language/region, season/episode index, and appropriate synthetic-content disclosure for each language. Below are publish-ready editorial drafts; localize further as needed.
 
 ### EN — Metadata
@@ -557,28 +505,6 @@ Produce title, description, hashtags, tags, pinned comment, thumbnail filename, 
 
 **Additional deliverables:** Native-language tags (10–15), region-specific keyword review, thumbnail, description file, language setting, disclosure field, and upload-ready UTF-8 metadata. No invented filming claims.
 
-### ES — Metadata
-**Title:** Ópera de Sídney: El sueño imposible que se volvió realidad | Íconos de la Arquitectura #56
-
-**Description:** ¿Cómo se convirtió una visión arquitectónica casi imposible en uno de los símbolos más famosos de Australia? Descubre el diseño de Jørn Utzon, la extraordinaria geometría de sus techos, el trabajo de ingenieros y constructores y su vida como centro de artes escénicas. Temporada 6, episodio 56. Imágenes cinematográficas originales generadas con IA y recreaciones históricas artísticas.
-
-**Hashtags:** #OperaDeSidney #Sidney #Australia #Arquitectura #Ingenieria #Shorts
-
-**Pinned comment:** ¿Te imaginas Sídney sin su famosa Ópera?
-
-**Additional deliverables:** Native-language tags (10–15), region-specific keyword review, thumbnail, description file, language setting, disclosure field, and upload-ready UTF-8 metadata. No invented filming claims.
-
-### PT — Metadata
-**Title:** Ópera de Sydney: O sonho impossível que virou realidade | Ícones da Arquitetura #56
-
-**Description:** Como uma visão arquitetônica quase impossível se tornou um dos maiores símbolos da Austrália? Conheça o projeto de Jørn Utzon, a geometria inovadora das coberturas, o trabalho de engenheiros e construtores e a vida cultural da Ópera de Sydney. Temporada 6, episódio 56. Imagens cinematográficas originais geradas por IA e recriações históricas artísticas.
-
-**Hashtags:** #OperaDeSydney #Sydney #Australia #Arquitetura #Engenharia #Shorts
-
-**Pinned comment:** Você consegue imaginar Sydney sem a Ópera?
-
-**Additional deliverables:** Native-language tags (10–15), region-specific keyword review, thumbnail, description file, language setting, disclosure field, and upload-ready UTF-8 metadata. No invented filming claims.
-
 ### RU — Metadata
 **Title:** Сиднейский оперный театр: Невозможная мечта стала реальностью | Иконы архитектуры #56
 
@@ -593,8 +519,8 @@ Produce title, description, hashtags, tags, pinned comment, thumbnail filename, 
 ## 10. SOUNDTRACK AND SOUND DESIGN
 Original/licensed premium score with airy strings, piano, restrained brass, subtle percussion, and authentic harbour ambience. Opening (0–18s): mystery and tension. First reveal (18–25s): warm orchestral expansion. Geometry (25–70s): precise rhythmic motif, no overwhelming narration. Human story (70–100s): intimate piano and restrained construction ambience. Conflict (100–116s): thoughtful tension, no villain caricature. Climax build (116–124s): rising orchestral pulse. Second climax (124–136s): biggest original orchestral swell with brief narration breathing room. Legacy (136–165s): hopeful melodic release. Finale (165–179s): warm strings/piano and natural fade. Construction noises are designed reconstructions, not presented as authentic recordings. Verify music/SFX licenses, stems, voice rights and final mix.
 
-## 11. SIX VOICEOVER AND SRT WORKFLOW
-- Use distinct native-appropriate EN, ZH-CN, DE-DE, ES-419, PT-BR, RU-RU voices, with natural pronunciation and no robotic stress.
+## 11. FOUR VOICEOVER AND SRT WORKFLOW
+- Use distinct native-appropriate EN, ZH-CN, DE-DE, RU-RU voices, with natural pronunciation and no robotic stress.
 - Verify proper nouns, Jørn Utzon, Bennelong Point, Gadigal, UNESCO, spherical geometry. Do not invent an Indigenous pronunciation guide; check authoritative pronunciation sources.
 - First generate per-act voice tests; measure real duration and revise scripts for natural pacing. Preserve the six act boundaries and 26 shot grid. Never clip syllables or time-stretch unnaturally.
 - Build one accurately aligned UTF-8 SRT per language; readable two-line maximum where feasible, native punctuation, accurate diacritics/Cyrillic/Chinese, avoid collision with titles.
@@ -620,8 +546,6 @@ Season_6_Architectural_Icons/
       narration_en.md
       narration_zh.md
       narration_de.md
-      narration_es.md
-      narration_pt.md
       narration_ru.md
     visuals/
       geometry_bible/
@@ -633,8 +557,6 @@ Season_6_Architectural_Icons/
       narration_en/
       narration_zh/
       narration_de/
-      narration_es/
-      narration_pt/
       narration_ru/
       music/
       sound_effects/
@@ -669,7 +591,7 @@ Season_6_Architectural_Icons/
 For every AI image and animated clip record model/vendor, version, date, prompt, negative prompt, seed if supported, generated output hash, selection decision, motion model, license/commercial-use terms and provenance. Log soundtrack, SFX, fonts and voice permissions. Architectural image-rights and trademarks must be considered separately from ownership of generated pixels; original AI imagery is not a blanket guarantee of noninfringement. Do not use copyrighted stage productions, recognizable branded projections, logos or protected visual artwork without review. No webcam/stock/photo/film footage in final videos. Apply applicable YouTube altered/synthetic content disclosure in platform settings and metadata; no permanent on-video AI label.
 
 ## 14. FRAME-ACCURATE TECHNICAL QA
-Verify each of 26 clips has exactly the specified duration × 30 frames, and assembled timeline totals exactly 5,370 video frames. `ffprobe` each final file: 1080×1920, 30/1 CFR, H.264, yuv420p, AAC, 179.000s (allow only codec/container reporting tolerances without accepting extra/missing video frames). Confirm audio begins and ends cleanly, no black gaps, no missing shots, no duplicated frozen sequences, no subtitle overflow, no truncated narration, no frame rate drift, no illegal overlapping transitions. Inspect representative stills from every shot, especially 05/20/21/26. Confirm exact 02:04–02:16 second climax. Render and validate each of six languages independently.
+Verify each of 26 clips has exactly the specified duration × 30 frames, and assembled timeline totals exactly 5,370 video frames. `ffprobe` each final file: 1080×1920, 30/1 CFR, H.264, yuv420p, AAC, 179.000s (allow only codec/container reporting tolerances without accepting extra/missing video frames). Confirm audio begins and ends cleanly, no black gaps, no missing shots, no duplicated frozen sequences, no subtitle overflow, no truncated narration, no frame rate drift, no illegal overlapping transitions. Inspect representative stills from every shot, especially 05/20/21/26. Confirm exact 02:04–02:16 second climax. Render and validate each of four languages independently.
 
 ## 15. CULTURAL, HISTORICAL, ARCHITECTURAL QA
 - No invented facts or unsupported construction figures.
@@ -682,7 +604,7 @@ Verify each of 26 clips has exactly the specified duration × 30 frames, and ass
 - No fabricated First Nations rituals or culturally sensitive scenes without appropriate grounding.
 - No fabricated documentary archival imagery presented as real.
 - No persistent AI labels or watermarks.
-- Six language versions are independently edited and checked; no unreviewed mechanical translation claims.
+- Four language versions are independently edited and checked; no unreviewed mechanical translation claims.
 - Report any unavailable research, licensing, human review, generation or rendering capabilities honestly.
 
 ## 16. EXECUTION SEQUENCE
@@ -690,24 +612,24 @@ Verify each of 26 clips has exactly the specified duration × 30 frames, and ass
 2. Establish episode folder and reproducible shot manifest.
 3. Research official Sydney Opera House/UNESCO/NSW sources; record verified citations and unresolved questions.
 4. Build geometry bible and historical period reference sheets.
-5. Finalize fact-checked six scripts and 26-shot visual plan.
+5. Finalize fact-checked four scripts and 26-shot visual plan.
 6. Generate 2+ original image candidates per shot; 3+ for hero shots.
 7. Verify geometry and period accuracy; regenerate failures.
 8. Animate approved images with consistent motion and aspect ratio.
 9. Assemble 179-second/5,370-frame visual master.
 10. Compose/license music and design SFX; review rights.
-11. Generate native voice test renders for six languages.
+11. Generate native voice test renders for four languages.
 12. Measure act durations, edit scripts, regenerate until natural and aligned.
-13. Produce six synced UTF-8 SRTs and six typography layers.
-14. Produce six thumbnail variants and six complete metadata packages.
-15. Render six MP4s with independent audio/subtitles.
+13. Produce four synced UTF-8 SRTs and four typography layers.
+14. Produce four thumbnail variants and four complete metadata packages.
+15. Render four MP4s with independent audio/subtitles.
 16. Run architectural, historical, cultural, language, audio, visual, rights and FFprobe QA.
 17. Fix defects and rerender as needed.
 18. Write final manifest and completion report listing real file paths, hashes, duration/frame checks, blockers, and remaining review items.
 
 ## 17. ACCEPTANCE CHECKLIST
-- [ ] Six MP4s exist: EN, ZH, DE, ES, PT, RU.
-- [ ] All six exactly 5,370 frames, 30 fps, 1080×1920, 179s.
+- [ ] Four MP4s exist: EN, ZH, DE, RU.
+- [ ] All four exactly 5,370 frames, 30 fps, 1080×1920, 179s.
 - [ ] Exactly 26 distinct frame-locked cinematic shots.
 - [ ] Every shot uses newly generated AI imagery; provenance documented.
 - [ ] First reveal at 00:18–00:25; second climax 02:04–02:16.
@@ -716,13 +638,13 @@ Verify each of 26 clips has exactly the specified duration × 30 frames, and ass
 - [ ] Spherical geometry explained accurately, no fabric-sail misrepresentation.
 - [ ] Jørn Utzon, engineers, Peter Hall's later team and workers credited fairly.
 - [ ] First Nations heritage acknowledged accurately and respectfully.
-- [ ] Six independently paced, native-quality voiceovers and SRTs.
-- [ ] Six localized thumbnails and complete metadata packages.
+- [ ] Four independently paced, native-quality voiceovers and SRTs.
+- [ ] Four localized thumbnails and complete metadata packages.
 - [ ] Rights, music, fonts, voice, synthetic-content disclosures reviewed.
 - [ ] No stock footage, webcam, scraped photos or persistent AI labels.
 - [ ] Research, audio, video, language and technical QA reports complete.
 - [ ] Completion report reflects actual outputs, never imagined success.
 
 ## FINAL DIRECTIVE
-Create **Episode 56 — Sydney Opera House: The Impossible Dream That Became an Icon**, a six-language cinematic documentary premiere-quality installment of Season 6. Preserve exactly 179 seconds and 5,370 frames per language, use all 26 original AI-generated shots, build the emotional second climax from 02:04 to 02:16, and deliver the six validated MP4s plus complete production assets. This story is about architectural imagination made real through geometry, collaboration, persistence, and the performing arts. Begin production; if any capability is unavailable, identify it precisely rather than claiming completion.
+Create **Episode 56 — Sydney Opera House: The Impossible Dream That Became an Icon**, a four-language cinematic documentary premiere-quality installment of Season 6. Preserve exactly 179 seconds and 5,370 frames per language, use all 26 original AI-generated shots, build the emotional second climax from 02:04 to 02:16, and deliver the four validated MP4s plus complete production assets. This story is about architectural imagination made real through geometry, collaboration, persistence, and the performing arts. Begin production; if any capability is unavailable, identify it precisely rather than claiming completion.
 

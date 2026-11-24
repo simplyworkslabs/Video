@@ -1,18 +1,20 @@
 # EPISODE 67 — PERSEPOLIS: THE CEREMONIAL CAPITAL OF PERSIA
 
+**Mandatory locale allowlist:** EN (en-US), ZH-CN (ZH), DE-DE (DE), RU-RU (RU) only. This overrides inherited pipeline settings. Generate and validate exactly four localized deliverable sets; do not create other locales. Preserve existing files and published videos.
+
 ## Independent Codex master production prompt — Season 7, Lost Cities & Ancient Civilizations
 
-**Codex configuration:** GPT-6.2 Sol; High reasoning effort. **Objective:** Produce six independently localized, publish-ready, historically verified cinematic YouTube Shorts and all reproducible project assets. **Do not stop after writing scripts or storyboards; execute production using available tools and report any blocked capability truthfully.**
+**Codex configuration:** GPT-6.2 Sol; High reasoning effort. **Objective:** Produce four independently localized, publish-ready, historically verified cinematic YouTube Shorts and all reproducible project assets. **Do not stop after writing scripts or storyboards; execute production using available tools and report any blocked capability truthfully.**
 
 ## Locked deliverables and acceptance constraints
 
-- Six separate EN, ZH-CN, DE-DE, ES-419, PT-BR, RU-RU videos, each exactly 179.000 seconds, 1080×1920 portrait 9:16, 30 fps CFR, exactly 5,370 frames, H.264 MP4, 48 kHz stereo audio; preserve mezzanine masters.
+- Four separate EN, ZH-CN, DE-DE, RU-RU videos, each exactly 179.000 seconds, 1080×1920 portrait 9:16, 30 fps CFR, exactly 5,370 frames, H.264 MP4, 48 kHz stereo audio; preserve mezzanine masters.
 
 - Exactly 26 shots with frame-accurate boundaries below, six narrative acts, first reveal at 00:18–00:25 (shot 04), second climax at 02:04–02:16 (shots 20–21), shot 19 one second of silence, shot 26 fifteen seconds including end card.
 
 - 100% originally AI-generated production imagery and animation. Never incorporate webcam feeds, downloaded photography, documentary clips, stock footage, copyrighted image pixels, or reference-photo tracing. Generate all final visuals with documented tools and commercially permitted terms; do not promise zero copyright risk.
 
-- Six native-quality independently edited narrations, subtitles, titles, thumbnails, descriptions, tags, hashtags and pinned comments; do not translate literally if that breaks timing. Historical facts and tone must match across languages.
+- Four native-quality independently edited narrations, subtitles, titles, thumbnails, descriptions, tags, hashtags and pinned comments; do not translate literally if that breaks timing. Historical facts and tone must match across languages.
 
 - All historical reconstructions explicitly labeled on screen in each language. Reconstruction is interpretive, not footage from the ancient world. Never present uncertain roof shapes, colors, ceremonial practices, or ethnic identities as proven.
 
@@ -398,7 +400,7 @@ Look: premium documentary realism, warm sandstone and weathered limestone, deep 
 
 **Sound and evidence:** Original score and physically credible ambience; map visual and narration assertions to claims register, and obtain archaeological signoff before approving final. Use deliberate dynamic range; no music overpowering voice.
 
-## Six complete shot-aligned localized narration drafts
+## Four complete shot-aligned localized narration drafts
 
 The following are first-pass editorial drafts, NOT verified translations or timing-certified recordings. Native-language editors must check historical terminology, pronunciation, local idiom, speed, and syllable count, revise in place without changing shot timing or historical meaning, then sign off. Record individual lines with 0.15–0.30s breath handles; fit within the locked shot; do not time-stretch unnaturally. Silence shot 19.
 
@@ -564,114 +566,6 @@ The following are first-pass editorial drafts, NOT verified translations or timi
 
 26 | 02:44–02:59 | Reiche vergehen. Ihre Kunst spricht weiter. Als Nächstes: Groß-Simbabwe.
 
-### ES-419 — full 26-shot narration
-
-01 | 00:00–00:07 | Una escalera nos conduce a la historia antigua.
-
-02 | 00:07–00:13 | Cada piedra tallada revela una destreza extraordinaria.
-
-03 | 00:13–00:18 | Sobre la llanura aparece una terraza real.
-
-04 | 00:18–00:25 | Esto es Persépolis, un gran centro de la antigua Persia.
-
-05 | 00:25–00:32 | Darío primero inició su construcción hacia 518 antes de Cristo.
-
-06 | 00:32–00:39 | Su enorme terraza transformó el paisaje.
-
-07 | 00:39–00:46 | Los visitantes entraban por la Puerta de Todas las Naciones.
-
-08 | 00:46–00:53 | Jerjes continuó la obra de sus antecesores.
-
-09 | 00:53–01:00 | Guardianes monumentales marcaban el acceso real.
-
-10 | 01:00–01:07 | La Apadana era una magnífica sala de audiencias.
-
-11 | 01:07–01:14 | Sus altas columnas sostenían un techo inmenso.
-
-12 | 01:14–01:21 | Los capiteles esculpidos unían fuerza y arte.
-
-13 | 01:21–01:28 | Los relieves muestran delegaciones con ofrendas.
-
-14 | 01:28–01:35 | La ropa y los objetos revelan una gran diversidad.
-
-15 | 01:35–01:42 | El imperio conectaba territorios de tres continentes.
-
-16 | 01:42–01:49 | Artesanos expertos crearon esta visión monumental.
-
-17 | 01:49–01:56 | El palacio de Darío conserva finos relieves.
-
-18 | 01:56–02:03 | La arquitectura real unía poder y belleza.
-
-19 | 02:03–02:04 | [SILENCE]
-
-20 | 02:04–02:10 | Imaginemos la gran sala cuando aún tenía techo.
-
-21 | 02:10–02:16 | Hoy sus piedras conservadas cuentan esa historia.
-
-22 | 02:16–02:23 | En 330 antes de Cristo, la conquista trajo destrucción.
-
-23 | 02:23–02:30 | La causa del incendio sigue siendo debatida.
-
-24 | 02:30–02:37 | La arqueología nos ayuda a comprender las ruinas.
-
-25 | 02:37–02:44 | Hoy Persépolis es Patrimonio Mundial.
-
-26 | 02:44–02:59 | Los imperios pasan. Su arte permanece. Próximo: Gran Zimbabue.
-
-### PT-BR — full 26-shot narration
-
-01 | 00:00–00:07 | Uma escadaria nos leva à história antiga.
-
-02 | 00:07–00:13 | Cada pedra esculpida revela habilidade extraordinária.
-
-03 | 00:13–00:18 | Acima da planície surge um terraço real.
-
-04 | 00:18–00:25 | Esta é Persépolis, um grande centro da antiga Pérsia.
-
-05 | 00:25–00:32 | Dario Primeiro iniciou as obras por volta de 518 antes de Cristo.
-
-06 | 00:32–00:39 | O enorme terraço transformou a paisagem.
-
-07 | 00:39–00:46 | Visitantes passavam pelo Portão de Todas as Nações.
-
-08 | 00:46–00:53 | Xerxes deu continuidade à obra de seus antecessores.
-
-09 | 00:53–01:00 | Guardas monumentais marcavam a entrada real.
-
-10 | 01:00–01:07 | A Apadana era um magnífico salão de audiências.
-
-11 | 01:07–01:14 | Altas colunas sustentavam um imenso telhado.
-
-12 | 01:14–01:21 | Capitéis esculpidos uniam força e arte.
-
-13 | 01:21–01:28 | Os relevos mostram delegações levando presentes.
-
-14 | 01:28–01:35 | Roupas e objetos revelam diversidade cultural.
-
-15 | 01:35–01:42 | O império ligava territórios de três continentes.
-
-16 | 01:42–01:49 | Artesãos habilidosos criaram esse conjunto monumental.
-
-17 | 01:49–01:56 | O palácio de Dario conserva relevos delicados.
-
-18 | 01:56–02:03 | A arquitetura real unia poder e beleza.
-
-19 | 02:03–02:04 | [SILENCE]
-
-20 | 02:04–02:10 | Imagine o grande salão quando tinha seu telhado.
-
-21 | 02:10–02:16 | Hoje, as pedras preservadas contam essa história.
-
-22 | 02:16–02:23 | Em 330 antes de Cristo, a conquista trouxe destruição.
-
-23 | 02:23–02:30 | A causa do incêndio ainda é debatida.
-
-24 | 02:30–02:37 | A arqueologia nos ajuda a entender as ruínas.
-
-25 | 02:37–02:44 | Hoje, Persépolis é Patrimônio Mundial.
-
-26 | 02:44–02:59 | Impérios passam. Sua arte permanece. A seguir: Grande Zimbábue.
-
 ### RU-RU — full 26-shot narration
 
 01 | 00:00–00:07 | Лестница ведёт нас в глубину древней истории.
@@ -728,13 +622,13 @@ The following are first-pass editorial drafts, NOT verified translations or timi
 
 ## Localization, subtitles, accessibility and on-screen typography
 
-Produce independent native voiceovers with appropriate native accents: EN natural international English; ZH-CN standard Mandarin; DE-DE Germany standard German; ES-419 neutral Latin American Spanish; PT-BR Brazilian Portuguese; RU-RU standard Russian. Verify pronunciation of Persepolis, Darius, Xerxes, Apadana, Tachara, Achaemenid and 518/330 BCE by language. Avoid robotic or caricatured accents. Captions use native punctuation and line breaking, maximum two lines, high contrast, lower-safe placement without hiding architectural evidence; check glyph fallback for Chinese and Cyrillic. Subtitles in SRT, ASS and embedded video; separate clean masters. Translate reconstruction label, year captions, title card and end card. No subtitle collisions with platform UI. Do not fake historic original audio.
+Produce independent native voiceovers with appropriate native accents: EN natural international English; ZH-CN standard Mandarin; DE-DE Germany standard German; RU-RU standard Russian. Verify pronunciation of Persepolis, Darius, Xerxes, Apadana, Tachara, Achaemenid and 518/330 BCE by language. Avoid robotic or caricatured accents. Captions use native punctuation and line breaking, maximum two lines, high contrast, lower-safe placement without hiding architectural evidence; check glyph fallback for Chinese and Cyrillic. Subtitles in SRT, ASS and embedded video; separate clean masters. Translate reconstruction label, year captions, title card and end card. No subtitle collisions with platform UI. Do not fake historic original audio.
 
 ## Original score and sound design
 
 Compose an original restrained cinematic score: ancient-site ambience without claiming authentic Achaemenid music; strings, warm brass, restrained low percussion, airy textures; original stone footfalls and wind. Build at 00:18–00:25, gentle contemplative middle, cut near silence at 02:03–02:04, emotional restrained climax 02:04–02:16, reflective close. Target integrated loudness around -14 LUFS with true peak <= -1 dBTP unless platform requirement differs; maintain intelligibility and avoid clipping. All generated or licensed audio must have documented commercial rights. Avoid recognizable existing melodies.
 
-## Six distinct original AI thumbnail prompts
+## Four distinct original AI thumbnail prompts
 
 - **EN:** Generate an original vertical 1080×1920 thumbnail showing dramatic foreground Persepolis Apadana columns, a realistic terrace, deep gold sunset and accurately placed mountains; no stock/photo reuse, no fantasy architecture, high contrast. Add native text in compositing (not in image generator): **PERSEPOLIS** / **The Palace of an Empire**. Check safe margins, Unicode, native copy editing and mobile legibility. Save clean visual and text-composited versions.
 
@@ -742,13 +636,11 @@ Compose an original restrained cinematic score: ancient-site ambience without cl
 
 - **DE-DE:** Generate an original vertical 1080×1920 thumbnail showing dramatic foreground Persepolis Apadana columns, a realistic terrace, deep gold sunset and accurately placed mountains; no stock/photo reuse, no fantasy architecture, high contrast. Add native text in compositing (not in image generator): **PERSEPOLIS** / **Die Paläste eines Weltreichs**. Check safe margins, Unicode, native copy editing and mobile legibility. Save clean visual and text-composited versions.
 
-- **ES-419:** Generate an original vertical 1080×1920 thumbnail showing dramatic foreground Persepolis Apadana columns, a realistic terrace, deep gold sunset and accurately placed mountains; no stock/photo reuse, no fantasy architecture, high contrast. Add native text in compositing (not in image generator): **PERSÉPOLIS** / **Palacios de un imperio**. Check safe margins, Unicode, native copy editing and mobile legibility. Save clean visual and text-composited versions.
 
-- **PT-BR:** Generate an original vertical 1080×1920 thumbnail showing dramatic foreground Persepolis Apadana columns, a realistic terrace, deep gold sunset and accurately placed mountains; no stock/photo reuse, no fantasy architecture, high contrast. Add native text in compositing (not in image generator): **PERSÉPOLIS** / **Palácios de um império**. Check safe margins, Unicode, native copy editing and mobile legibility. Save clean visual and text-composited versions.
 
 - **RU-RU:** Generate an original vertical 1080×1920 thumbnail showing dramatic foreground Persepolis Apadana columns, a realistic terrace, deep gold sunset and accurately placed mountains; no stock/photo reuse, no fantasy architecture, high contrast. Add native text in compositing (not in image generator): **ПЕРСЕПОЛЬ** / **Дворцы великой державы**. Check safe margins, Unicode, native copy editing and mobile legibility. Save clean visual and text-composited versions.
 
-## Six localized YouTube publishing kits — editable drafts
+## Four localized YouTube publishing kits — editable drafts
 
 ### EN publishing kit
 
@@ -786,30 +678,6 @@ Compose an original restrained cinematic score: ancient-site ambience without cl
 
 **Pinned comment:** Welches Bauwerk in Persepolis fasziniert dich am meisten?
 
-### ES-419 publishing kit
-
-**Title:** Persépolis: Los palacios de un imperio | Historia #Shorts
-
-**Description:** Explora Persépolis y descubre la Puerta de Todas las Naciones, la Apadana y sus relieves monumentales. Las reconstrucciones históricas son interpretativas. New episode in Season 7, Lost Cities & Ancient Civilizations. All visuals are originally AI-generated and historically interpreted.
-
-**Tags:** Persépolis,Persia antigua,aqueménidas,Darío,Apadana,arqueología
-
-**Hashtags:** #Persépolis #PersiaAntigua #Historia
-
-**Pinned comment:** ¿Qué detalle de Persépolis te gustaría conocer mejor?
-
-### PT-BR publishing kit
-
-**Title:** Persépolis: Os palácios de um império | História #Shorts
-
-**Description:** Conheça Persépolis, o grande complexo dos reis aquemênidas. Descubra o Portão de Todas as Nações, a Apadana e os relevos esculpidos. Reconstruções históricas são interpretativas. New episode in Season 7, Lost Cities & Ancient Civilizations. All visuals are originally AI-generated and historically interpreted.
-
-**Tags:** Persépolis,Pérsia antiga,aquemênidas,Dario,Apadana,arqueologia
-
-**Hashtags:** #Persépolis #PérsiaAntiga #História
-
-**Pinned comment:** Qual detalhe de Persépolis você gostaria de conhecer melhor?
-
 ### RU-RU publishing kit
 
 **Title:** Персеполь: Дворцы великой державы | История #Shorts
@@ -824,13 +692,13 @@ Compose an original restrained cinematic score: ancient-site ambience without cl
 
 ## Project tree, execution and deliverables
 
-Create `/Episode_67_Persepolis/` with `research/claims.csv`, `research/sources.md`, `scripts/{lang}.md`, `scripts/{lang}.srt`, `storyboard/shotlist.csv`, `assets/shot_01..shot_26/{prompts,source,animated}`, `audio/{lang}/`, `thumbnails/{lang}/`, `renders/{lang}/`, `publishing/{lang}/`, `provenance/manifest.json`, `qa/{lang}.json`, `qa/final_report.md`. Store all render commands, dependency versions and model settings. Validate every source claim, approve visual storyboard, generate original assets, create animation and voiceovers, align subtitles, render six separate localized videos, inspect each with ffprobe and frame counts, and package six thumbnails and publishing kits. If any tool is unavailable, output an honest blocker report, not a fabricated completed video.
+Create `/Episode_67_Persepolis/` with `research/claims.csv`, `research/sources.md`, `scripts/{lang}.md`, `scripts/{lang}.srt`, `storyboard/shotlist.csv`, `assets/shot_01..shot_26/{prompts,source,animated}`, `audio/{lang}/`, `thumbnails/{lang}/`, `renders/{lang}/`, `publishing/{lang}/`, `provenance/manifest.json`, `qa/{lang}.json`, `qa/final_report.md`. Store all render commands, dependency versions and model settings. Validate every source claim, approve visual storyboard, generate original assets, create animation and voiceovers, align subtitles, render four separate localized videos, inspect each with ffprobe and frame counts, and package four thumbnails and publishing kits. If any tool is unavailable, output an honest blocker report, not a fabricated completed video.
 
 ## Provenance, rights and ethics
 
 Each image and audio asset: filename, content hash, generation tool/model/version, prompt, seed, date, original-source status, license/terms, permitted commercial use, human reviewer, revision chain, attribution requirement, and use in specific shots. Keep external reference imagery strictly research-only and out of final pixel pipeline. Original generation does not eliminate all IP risk: check model terms, trademarks, architecture-specific representations, and similarity to protected artworks. Do not invent real archaeological findings or misleadingly present reconstructions as archival footage. Respect Iranian cultural heritage and modern communities.
 
-## Automated technical QA — must pass for all six
+## Automated technical QA — must pass for all four
 
 - `ffprobe`: duration exactly 179.000s within codec tolerance, 5370 decoded frames, 30/1 fps CFR, 1080×1920 portrait, H.264, 48kHz stereo audio.
 
@@ -844,10 +712,10 @@ Each image and audio asset: filename, content hash, generation tool/model/versio
 
 - Audio QC: no clipping, no existing copyrighted music resemblance, intelligible speech, safe loudness, full credits and rights evidence.
 
-- Publishing QC: six distinct native metadata kits and thumbnails; correct language codes, episode number 67, next episode 68 Great Zimbabwe.
+- Publishing QC: four distinct native metadata kits and thumbnails; correct language codes, episode number 67, next episode 68 Great Zimbabwe.
 
 - Delivery QC: SHA256 hashes for all outputs; full provenance, claim review, exceptions list, and final human acceptance checklist.
 
 ## Final acceptance checklist and instruction to Codex
 
-Do not mark production complete until six playable MP4 files exist and independently pass automated checks, six native reviewers approve language, an archaeological reviewer signs off factual claims, every historical reconstruction is labeled, all visuals and audio have rights documentation, and the final package contains project source, thumbnails, publishing kits, and evidence logs. Provide paths, checksums, measured durations/frame counts, unresolved issues and actual completed/blocked status. **Begin with source verification and the 26-shot storyboard; proceed through asset generation, localization, rendering, and QA.**
+Do not mark production complete until four playable MP4 files exist and independently pass automated checks, four native reviewers approve language, an archaeological reviewer signs off factual claims, every historical reconstruction is labeled, all visuals and audio have rights documentation, and the final package contains project source, thumbnails, publishing kits, and evidence logs. Provide paths, checksums, measured durations/frame counts, unresolved issues and actual completed/blocked status. **Begin with source verification and the 26-shot storyboard; proceed through asset generation, localization, rendering, and QA.**

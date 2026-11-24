@@ -1,18 +1,20 @@
 # CODEX MASTER PRODUCTION PROMPT
+
+**Authoritative locale allowlist (revised):** EN (English), ZH (Simplified Chinese, zh-CN), DE (German, de-DE), RU (Russian, ru-RU). Use existing filename conventions for these four locales only. This overrides inherited pipeline locale defaults. Generate exactly four localized deliverable sets; do not create additional locales. Preserve existing historical outputs and published videos; do not delete them. Validate the locale set before generation and again in the final delivery manifest. The original six-act structure and episode-specific 26-shot timeline remain unchanged.
 # SEASON 6 — ARCHITECTURAL ICONS OF THE WORLD
 ## EPISODE 55 — STONEHENGE, WILTSHIRE, UNITED KINGDOM
 ### THE ANCIENT MONUMENT THAT STILL HOLDS MYSTERIES
 ### 巨石阵：跨越五千年的史前谜团
 
-> **Instructions for Codex (GPT-6.2 Sol, High reasoning effort).** Produce a complete six-language cinematic documentary package, not just a concept. Use the established working Season 5/6 pipeline. All final visual assets must be originally AI-generated. Never use downloaded photos, webcams, stock, movie clips or copyrighted documentary footage as final visuals. Do not claim deliverables exist unless validated on disk.
+> **Instructions for Codex (GPT-6.2 Sol, High reasoning effort).** Produce a complete four-language cinematic documentary package, not just a concept. Use the established working Season 5/6 pipeline. All final visual assets must be originally AI-generated. Never use downloaded photos, webcams, stock, movie clips or copyrighted documentary footage as final visuals. Do not claim deliverables exist unless validated on disk.
 
 ## 1. Creative brief
 
 Stonehenge is an evolving prehistoric monument within a wider landscape, not a magical circle built overnight. Build the narrative around **human ingenuity, deep time, solar alignment, and evidence-based uncertainty**. Start with a gripping question; reveal authentic standing stones at sunrise; explore stone sourcing and prehistoric craftsmanship; introduce the people behind the monument; culminate in a carefully verified solstice alignment; close with humility about unanswered questions. The tone is mysterious but never pseudoscientific. No aliens, levitation, invented druids, or false certainty about its function.
 
-**Six independent versions:** English (EN), Simplified Chinese (ZH-CN), German (DE-DE), Latin American Spanish (ES-419), Brazilian Portuguese (PT-BR), Russian (RU-RU). Shared approved visual master; independently native-refined narration, TTS, captions, graphics, thumbnail, metadata, mix and MP4.
+**Four independent versions:** English (EN), Simplified Chinese (ZH-CN), German (DE-DE), Russian (RU-RU). Shared approved visual master; independently native-refined narration, TTS, captions, graphics, thumbnail, metadata, mix and MP4.
 
-**Exact technical delivery:** 179.000 seconds; 5,370 frames; constant 30 fps; 1080×1920; 9:16; H.264 yuv420p MP4 with AAC audio. Six language-specific final files. Keep all 26 shot intervals frame-accurate. Do not assume the drafts below fit their windows until measured.
+**Exact technical delivery:** 179.000 seconds; 5,370 frames; constant 30 fps; 1080×1920; 9:16; H.264 yuv420p MP4 with AAC audio. Four language-specific final files. Keep all 26 shot intervals frame-accurate. Do not assume the drafts below fit their windows until measured.
 
 ## 2. Narrative architecture
 
@@ -372,7 +374,7 @@ Each timestamp below is fixed and must translate to exactly the indicated frame 
 **QA:** Cross-check monument configuration and period; no morphing, duplicated stones, invented archaeological details, wrong solar azimuth or contemporary artifacts in ancient scenes.
 
 
-## 7. Complete six-language editorial narration drafts
+## 7. Complete four-language editorial narration drafts
 
 **Important timing rule:** The following are original language-specific editorial drafts divided into five speech segments mapped to the six-act structure: segment 1 contains the hook plus curiosity gap (Acts 1–2; divide after the first question), then segments 2–5 correspond to Acts 3–6. The drafts are NOT guaranteed to fit the allocated seconds. Perform native editorial tightening and measured TTS timing; preserve meaning and 179-second runtime. If needed shorten content, never speed up voices unnaturally or cut words. For every language create a final six-act script with the opening hook separated into its own 3-second act. Review the exact pronunciation of Stonehenge, Salisbury Plain, sarsen, bluestones, trilithon and geographic names.
 
@@ -461,62 +463,6 @@ Sehen wir uns die großen Trilithen an: zwei aufrechte Steine tragen einen Decks
 Seit Jahrtausenden erleben diese Steine den Wechsel der Jahreszeiten. Ihre Erbauer sind längst verschwunden, doch ihr Werk bleibt. Stonehenge lädt uns ein, zum Himmel zu blicken – und in die ferne Vergangenheit.
 
 
-### ES — complete draft
-
-
-**ACTS 1–2 — 00:00–00:18 (split after first question)**
-
-('¿Qué significaban estas piedras para quienes las levantaron?', 'En la llanura de Salisbury, en Inglaterra, se encuentra un monumento construido a lo largo de muchas generaciones. Sus enormes piedras se relacionan con el movimiento del Sol. Pero ¿quién las levantó y para qué?')
-
-
-**ACT 3 — 00:18–01:10**
-
-Stonehenge no se construyó de una sola vez. Hace unos cinco mil años comenzaron los primeros trabajos de tierra. Después, otras comunidades levantaron enormes piedras sarsen y bloques más pequeños conocidos como piedras azules. Los grandes pilares y dinteles forman impresionantes puertas de piedra. Sus constructores utilizaron uniones talladas con precisión, similares a las de la carpintería. Los grandes bloques sarsen procedían de la región de Marlborough Downs. Muchas piedras azules tienen su origen geológico en el oeste de Gales, aunque los detalles de su traslado siguen investigándose. Transportarlas y levantarlas exigió organización y un esfuerzo extraordinario. Alrededor del círculo hay túmulos funerarios, avenidas y otros monumentos antiguos. Stonehenge forma parte de un paisaje prehistórico mucho mayor.
-
-
-**ACT 4 — 01:10–01:40**
-
-Imaginemos a las personas que trabajaron aquí. Cortaban madera, tallaban piedra, preparaban alimentos y se reunían a lo largo de generaciones. La arqueología revela vínculos entre comunidades, pero no conservamos sus relatos escritos. No debemos inventar sus creencias. El monumento fue construido, modificado y visitado durante un periodo muy largo.
-
-
-**ACT 5 — 01:40–02:45**
-
-Observa los grandes trilitos: dos piedras verticales sostienen un dintel. Sus uniones talladas demuestran una habilidad técnica sorprendente. El círculo actual no está completamente intacto: algunas piedras cayeron y otras fueron levantadas de nuevo en tiempos modernos. Sigamos el eje principal hacia el noreste. Cerca del solsticio de verano, se alinea con la salida del Sol; en el solsticio de invierno, con la puesta del Sol en la dirección opuesta. Esta relación es significativa, pero no demuestra un único propósito. Las ceremonias, las reuniones y la memoria de los antepasados siguen siendo temas de interpretación arqueológica. Desde el aire, el círculo se integra en un paisaje mucho más amplio. Su grandeza no depende de una respuesta sencilla, sino de lo que lograron sus constructores.
-
-
-**ACT 6 — 02:45–02:59**
-
-Durante miles de años, estas piedras han presenciado el paso de las estaciones. Sus constructores desaparecieron, pero su obra permanece. Stonehenge nos invita a mirar al cielo y a recordar a las personas de un pasado lejano.
-
-
-### PT — complete draft
-
-
-**ACTS 1–2 — 00:00–00:18 (split after first question)**
-
-('O que essas pedras significavam para seus construtores?', 'Na planície de Salisbury, na Inglaterra, existe um monumento construído ao longo de muitas gerações. Suas pedras gigantescas têm uma relação especial com o movimento do Sol. Mas quem as ergueu? E por quê?')
-
-
-**ACT 3 — 00:18–01:10**
-
-Stonehenge não foi construído de uma só vez. Há cerca de cinco mil anos, começaram as primeiras obras de terra. Mais tarde, outras comunidades ergueram enormes blocos de arenito sarsen e pedras menores conhecidas como bluestones. Pilares e lintéis formam impressionantes portais de pedra. Os construtores usaram encaixes cuidadosamente talhados, semelhantes aos da carpintaria. Os grandes blocos sarsen vieram principalmente da região de Marlborough Downs. Muitas bluestones têm origem geológica no oeste do País de Gales, embora a história de cada pedra ainda seja pesquisada. Transportar e erguer tudo isso exigiu organização e esforço extraordinários. Ao redor do círculo existem túmulos, caminhos e outros monumentos antigos. Stonehenge faz parte de uma paisagem pré-histórica muito maior.
-
-
-**ACT 4 — 01:10–01:40**
-
-Imagine as pessoas que trabalharam aqui. Elas cortavam madeira, moldavam pedras, preparavam alimentos e se reuniam ao longo de gerações. A arqueologia revela conexões entre comunidades, mas não temos relatos escritos dessas pessoas. Por isso, não devemos inventar suas crenças. O monumento foi construído, modificado e frequentado durante muito tempo.
-
-
-**ACT 5 — 01:40–02:45**
-
-Observe os grandes trilitos: duas pedras verticais sustentam um lintel. Seus encaixes mostram uma habilidade técnica surpreendente. O círculo atual não está completamente intacto: algumas pedras caíram, e outras foram reerguidas na era moderna. Siga o eixo principal em direção ao nordeste. Perto do solstício de verão, ele se relaciona com o nascer do Sol; no solstício de inverno, com o pôr do Sol na direção oposta. Essa relação é importante, mas não comprova uma finalidade única. Cerimônias, encontros e homenagens aos ancestrais continuam sendo hipóteses estudadas pela arqueologia. Visto de cima, o círculo se conecta a uma paisagem muito mais ampla. Sua força não está em uma resposta simples, mas na realização extraordinária de seus construtores.
-
-
-**ACT 6 — 02:45–02:59**
-
-Por milhares de anos, essas pedras acompanharam a passagem das estações. Seus construtores se foram, mas sua obra permanece. Stonehenge nos convida a olhar para o céu e para as pessoas de um passado distante.
-
-
 ### RU — complete draft
 
 
@@ -547,7 +493,7 @@ Por milhares de anos, essas pedras acompanharam a passagem das estações. Seus 
 
 ## 8. Voice, localization and pacing
 
-Create six independent natural documentary performances: EN reflective and warm; ZH-CN clear Standard Mandarin with natural phrasing; DE-DE measured, precise; ES-419 neutral Latin American Spanish; PT-BR fluent Brazilian Portuguese; RU-RU fluent Russian with correct stress. Each must be reviewed for natural rhythm, idiom, scientific terms, names and grammatical accuracy. Use a voice with documented commercial-use permissions. Generate provisional TTS, measure actual duration per act, rewrite for timing, regenerate, and inspect word endings, breaths and transitions. Narration must never drown out the 02:04–02:16 climax. Document if qualified human review was unavailable.
+Create four independent natural documentary performances: EN reflective and warm; ZH-CN clear Standard Mandarin with natural phrasing; DE-DE measured, precise; RU-RU fluent Russian with correct stress. Each must be reviewed for natural rhythm, idiom, scientific terms, names and grammatical accuracy. Use a voice with documented commercial-use permissions. Generate provisional TTS, measure actual duration per act, rewrite for timing, regenerate, and inspect word endings, breaths and transitions. Narration must never drown out the 02:04–02:16 climax. Document if qualified human review was unavailable.
 
 ## 9. Localized typography
 
@@ -558,8 +504,6 @@ Use restrained title cards, not text covering the stones. No text baked into mas
 | EN | WHO BUILT THIS? | STONEHENGE | THE STONES REMAIN |
 | ZH | 谁建造了巨石阵？ | 巨石阵 | 巨石依然矗立 |
 | DE | WER HAT DAS ERBAUT? | STONEHENGE | DIE STEINE BLEIBEN |
-| ES | ¿QUIÉN LO CONSTRUYÓ? | STONEHENGE | LAS PIEDRAS PERMANECEN |
-| PT | QUEM CONSTRUIU ISSO? | STONEHENGE | AS PEDRAS PERMANECEM |
 | RU | КТО ЭТО ПОСТРОИЛ? | СТОУНХЕНДЖ | КАМНИ ОСТАЮТСЯ |
 
 Check Unicode, Cyrillic, Simplified Chinese, line wraps, diacritics, subtitle-safe zones and 9:16 mobile legibility. Do not imply exact ancient dates without context.
@@ -568,20 +512,18 @@ Check Unicode, Cyrillic, Simplified Chinese, line wraps, diacritics, subtitle-sa
 
 Create original or properly licensed score. Structure: 00:00 impact and near-silence; 00:03 low drone and soft winds; 00:18 first warm orchestral reveal; 00:25–01:10 tactile stone and craftsmanship with subtle percussion; 01:10–01:40 human warmth, sparse strings; 01:40–02:04 slowly rising tension; 02:04–02:16 strongest emotional swell and wind; 02:16–02:45 reflective unresolved wonder; 02:45–02:59 quiet closing piano/strings. Sound effects may include wind, footsteps on grass, stone shaping, wood movement and communal work, but any prehistoric sounds are reconstructed, never described as authentic recordings. No imitation of copyrighted soundtracks. Mix dialogue intelligibly with headroom and true-peak management.
 
-## 11. Six localized thumbnail prompts
+## 11. Four localized thumbnail prompts
 
 **Shared original AI thumbnail master:** "Stonehenge, Wiltshire England, accurate present-day surviving stone circle with correct trilithons and missing blocks, golden solstice sunrise and light mist, dramatic but physically plausible low sun position, premium cinematic photorealistic vertical 9:16, spacious composition for title, realistic chalk grassland, no fantasy symbols, no baked words, no watermark." Generate 3+ distinct candidates, check geometry, select best, then overlay native text with licensed fonts.
 
 - EN: **STONEHENGE'S MYSTERY**
 - ZH: **巨石阵之谜**
 - DE: **DAS RÄTSEL VON STONEHENGE**
-- ES: **EL MISTERIO DE STONEHENGE**
-- PT: **O MISTÉRIO DE STONEHENGE**
 - RU: **ТАЙНА СТОУНХЕНДЖА**
 
-Export six PNGs, consistent brand system, mobile-safe title, no false imagery implying supernatural origins.
+Export four PNGs, consistent brand system, mobile-safe title, no false imagery implying supernatural origins.
 
-## 12. Six complete localized YouTube metadata packages
+## 12. Four complete localized YouTube metadata packages
 
 Each locale must receive `title`, 2-paragraph native `description`, 6–8 `hashtags`, 12 `tags`, 1 `pinned_comment`, `thumbnail_text`, `episode_number`, `language_code`, `synthetic_content_disclosure`, and fact-check notes. Below are approved initial titles and descriptions; refine for native naturalness and character limits.
 
@@ -612,24 +554,6 @@ Each locale must receive `title`, 2-paragraph native `description`, 6–8 `hasht
 
 **Pinned comment:** Welches Rätsel von Stonehenge würdest du am liebsten gelöst sehen?
 
-### ES-419
-**Title:** Stonehenge: El monumento prehistórico lleno de misterios | Íconos de la Arquitectura #55
-
-**Description:** Descubre Stonehenge, en la llanura de Salisbury, Inglaterra. Este monumento prehistórico fue construido y transformado durante muchas generaciones. Explora sus enormes piedras, las sorprendentes técnicas de unión y su relación con los solsticios. ¿Qué sabemos realmente sobre sus constructores? Temporada 6, episodio 55. Imágenes cinematográficas originales generadas con IA y reconstrucciones artísticas basadas en investigación.
-
-**Hashtags:** #Stonehenge #Inglaterra #Arqueologia #Prehistoria #Arquitectura #Solsticio #Shorts
-
-**Pinned comment:** ¿Qué misterio de Stonehenge te gustaría que la arqueología resolviera?
-
-### PT-BR
-**Title:** Stonehenge: O monumento pré-histórico cheio de mistérios | Ícones da Arquitetura #55
-
-**Description:** Conheça Stonehenge, na planície de Salisbury, Inglaterra. Construído e transformado ao longo de muitas gerações, o monumento revela enormes blocos de pedra, encaixes surpreendentes e uma relação especial com os solstícios. O que realmente sabemos sobre seus construtores? Sexta temporada, episódio 55. Imagens cinematográficas originais geradas por IA e reconstruções artísticas fundamentadas em pesquisas.
-
-**Hashtags:** #Stonehenge #Inglaterra #Arqueologia #PreHistoria #Arquitetura #Solsticio #Shorts
-
-**Pinned comment:** Qual mistério de Stonehenge você mais gostaria de ver resolvido?
-
 ### RU-RU
 **Title:** Стоунхендж: Древний памятник, полный загадок | Иконы архитектуры #55
 
@@ -641,7 +565,7 @@ Each locale must receive `title`, 2-paragraph native `description`, 6–8 `hasht
 
 ## 13. Subtitles and localization QA
 
-Create `Episode_55_Stonehenge_{EN,ZH,DE,ES,PT,RU}.srt`, each from final voice timing rather than copied English timestamps. Use UTF-8, correct punctuation, 1–2 readable lines where possible, safe-zone placement, no clipped endings or overlap with title cards. Preserve native scripts and transliteration decisions. Confirm localized metadata describes AI reconstructions honestly without persistent visual watermarks.
+Create `Episode_55_Stonehenge_{EN,ZH,DE,RU}.srt`, each from final voice timing rather than copied English timestamps. Use UTF-8, correct punctuation, 1–2 readable lines where possible, safe-zone placement, no clipped endings or overlap with title cards. Preserve native scripts and transliteration decisions. Confirm localized metadata describes AI reconstructions honestly without persistent visual watermarks.
 
 ## 14. Output directory
 
@@ -661,8 +585,6 @@ Season_6_Architectural_Icons/
     │   ├── narration_en.md
     │   ├── narration_zh.md
     │   ├── narration_de.md
-    │   ├── narration_es.md
-    │   ├── narration_pt.md
     │   ├── narration_ru.md
     │   └── storyboard.json
     ├── visuals/
@@ -675,8 +597,6 @@ Season_6_Architectural_Icons/
     │   ├── narration_en/
     │   ├── narration_zh/
     │   ├── narration_de/
-    │   ├── narration_es/
-    │   ├── narration_pt/
     │   ├── narration_ru/
     │   ├── music/
     │   └── sfx/
@@ -719,8 +639,8 @@ Use exclusively original AI-generated images and animations for final visuals; n
 - Verify ancient reconstruction uncertainty is documented; no aliens, druids-as-builders, or fictional certainty.
 - Check sun azimuth and season with an astronomical calculation and documented assumptions.
 - Verify provenance of stone claims, especially recent Altar Stone research.
-- Confirm all six scripts have natural localized narration and no unverified claims.
-- Confirm six audio tracks, subtitles, thumbnails and metadata packages exist.
+- Confirm all four scripts have natural localized narration and no unverified claims.
+- Confirm four audio tracks, subtitles, thumbnails and metadata packages exist.
 - Confirm exact 179.000 seconds, 5,370 frames, 30 fps constant, 1080×1920, H.264 yuv420p, AAC audio with FFprobe.
 - Review black frames, frozen footage, morphing stone, visual artifacts, audio clipping, text clipping and subtitle alignment.
 - Produce QA reports with pass/fail and evidence; do not mark untested items as passed.
@@ -735,16 +655,16 @@ Use exclusively original AI-generated images and animations for final visuals; n
 6. Generate original AI still candidates for all 26 shots; regenerate inaccuracies.
 7. Animate selected shots; reject morphing, anachronisms and impossible camera moves.
 8. Build frame-accurate 5,370-frame visual master.
-9. Refine all six scripts for natural speech and research accuracy.
-10. Generate and time all six narration tracks; iterate until act timing is correct.
+9. Refine all four scripts for natural speech and research accuracy.
+10. Generate and time all four narration tracks; iterate until act timing is correct.
 11. Create original/licensed music and reconstructed sound effects.
-12. Create six localized typography overlays and six native SRT files.
-13. Generate six localized thumbnails and full metadata packages.
-14. Mix, encode and render all six independent final MP4s.
+12. Create four localized typography overlays and four native SRT files.
+13. Generate four localized thumbnails and full metadata packages.
+14. Mix, encode and render all four independent final MP4s.
 15. Run archaeological, astronomical, visual, rights, localization and technical QA.
 16. Fix failures and rerender until all acceptance criteria pass.
 17. Produce final `EPISODE_55_COMPLETION_REPORT.md` listing every output path, actual probe data, licenses, and outstanding issues.
 
 ## 18. Final directive
 
-Create **Episode 55 — Stonehenge, United Kingdom** as six original, independently localized premium cinematic YouTube Shorts. The visual master must consist of 26 originally AI-generated shots totaling **exactly 179.000 seconds and 5,370 frames**. Treat the builders as real prehistoric communities, not fantasy characters. Present solstice alignments accurately, distinguish evidence from interpretation, and preserve the monument's authentic surviving geometry. The emotional conclusion is **human ingenuity across deep time, not a supernatural answer to a mystery**. Complete the full six-language production package, validate the actual outputs, and report any genuine blockers without claiming completion prematurely.
+Create **Episode 55 — Stonehenge, United Kingdom** as four original, independently localized premium cinematic YouTube Shorts. The visual master must consist of 26 originally AI-generated shots totaling **exactly 179.000 seconds and 5,370 frames**. Treat the builders as real prehistoric communities, not fantasy characters. Present solstice alignments accurately, distinguish evidence from interpretation, and preserve the monument's authentic surviving geometry. The emotional conclusion is **human ingenuity across deep time, not a supernatural answer to a mystery**. Complete the full four-language production package, validate the actual outputs, and report any genuine blockers without claiming completion prematurely.

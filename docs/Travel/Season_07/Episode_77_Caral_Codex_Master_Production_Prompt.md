@@ -1,12 +1,14 @@
 # EPISODE 77 — CARAL: ONE OF THE AMERICAS’ EARLIEST CITIES
 
+**Mandatory locale allowlist:** EN (en-US), ZH-CN (ZH), DE-DE (DE), RU-RU (RU) only. This overrides inherited pipeline settings. Generate and validate exactly four localized deliverable sets; do not create other locales. Preserve existing files and published videos.
+
 ## Complete independent Codex master production prompt · Season 7 · Lost Cities & Ancient Civilizations
 
-**Codex:** GPT-6.2 Sol / High reasoning effort. **Task:** Execute complete six-language cinematic YouTube Shorts production, not just write a concept. This document supplies production-ready first-pass creative instructions; all historical, cultural, linguistic and licensing claims require verification before publishing. Never claim generated or rendered files exist unless verified.
+**Codex:** GPT-6.2 Sol / High reasoning effort. **Task:** Execute complete four-language cinematic YouTube Shorts production, not just write a concept. This document supplies production-ready first-pass creative instructions; all historical, cultural, linguistic and licensing claims require verification before publishing. Never claim generated or rendered files exist unless verified.
 
 ## Non-negotiable production contract
 
-- Produce six separate native-language videos: EN, ZH-CN, DE-DE, ES-419, PT-BR, RU-RU; six separate subtitle files, clean masters, thumbnail designs, publishing kits and QA reports.
+- Produce four separate native-language videos: EN, ZH-CN, DE-DE, RU-RU; four separate subtitle files, clean masters, thumbnail designs, publishing kits and QA reports.
 
 - Each video exactly 179.000 seconds, 1080×1920, 9:16, 30 fps CFR, 5,370 frames, H.264 MP4, 48kHz stereo audio; editable project and mezzanine masters.
 
@@ -14,7 +16,7 @@
 
 - All production visual assets must be originally generated with AI; do not insert photos, webcams, documentary clips, downloaded stock, website pixels, or trace existing copyrighted photographs. Reference research can inform factual accuracy without pixel copying. Document model, license and commercial terms; never guarantee zero legal risk.
 
-- Historically uncertain scenes visibly labeled as interpretive reconstruction in each of the six languages; use a consistent verified site plan. Do not depict an invented royal dynasty, known language, script, priestly hierarchy, military conquest or human sacrifice as established.
+- Historically uncertain scenes visibly labeled as interpretive reconstruction in each of the four languages; use a consistent verified site plan. Do not depict an invented royal dynasty, known language, script, priestly hierarchy, military conquest or human sacrifice as established.
 
 - Native-language editorial signoff, archaeological source gate, factual claims register, visual provenance register, music/SFX rights audit, caption QC, technical ffprobe and 5,370-frame validation required before release.
 
@@ -294,7 +296,7 @@ Visual style: premium cinematic archaeological documentary, tactile desert sands
 
 **EN narration draft:** Five thousand years later, Caral still inspires us. Next: Babylon.. **Sound:** Original restrained orchestral underscore, natural desert wind and physically credible footsteps as appropriate; duck music for intelligibility.
 
-## Full six-language, shot-aligned narration scripts — 156 segments
+## Full four-language, shot-aligned narration scripts — 104 segments
 
 These are editable first-pass drafts, not certified translations or timed voice performances. Native editors must correct idiom, pronunciation, rhythm and any factual wording, record independently, fit each locked shot without unnatural stretching, and sign off. Shot 19 is silent in every language. Use separate voice tracks and independent native subtitle layouts.
 
@@ -460,114 +462,6 @@ These are editable first-pass drafts, not certified translations or timed voice 
 
 26 | 02:44–02:59 | Auch nach fünftausend Jahren beeindruckt Caral. Als Nächstes: Babylon.
 
-### ES-419 — 26 shots
-
-01 | 00:00–00:07 | En un valle desértico del Perú comienza una historia antigua.
-
-02 | 00:07–00:13 | Estas piedras conservan huellas de grandes constructores.
-
-03 | 00:13–00:18 | La vida se reunió en el valle de Supe.
-
-04 | 00:18–00:25 | Esta es Caral, uno de los centros urbanos más antiguos de América.
-
-05 | 00:25–00:32 | Sus monumentos tienen unos cinco mil años de historia.
-
-06 | 00:32–00:39 | La Pirámide Mayor domina el asentamiento.
-
-07 | 00:39–00:46 | Sus constructores levantaron grandes plataformas.
-
-08 | 00:46–00:53 | Las plazas circulares hundidas distinguen a Caral.
-
-09 | 00:53–01:00 | Su geometría demuestra una planificación cuidadosa.
-
-10 | 01:00–01:07 | Los edificios formaban un centro urbano organizado.
-
-11 | 01:07–01:14 | Utilizaron materiales locales y trabajo coordinado.
-
-12 | 01:14–01:21 | Estas obras exigieron destreza y colaboración.
-
-13 | 01:21–01:28 | Había viviendas cerca de los grandes monumentos.
-
-14 | 01:28–01:35 | La vida cotidiana también daba forma a la ciudad.
-
-15 | 01:35–01:42 | La costa y el interior intercambiaban recursos.
-
-16 | 01:42–01:49 | La agricultura y el mar sostenían esas conexiones.
-
-17 | 01:49–01:56 | Los hallazgos también sugieren tradiciones musicales.
-
-18 | 01:56–02:03 | Pero muchas preguntas sobre Caral siguen abiertas.
-
-19 | 02:03–02:04 | [SILENCE]
-
-20 | 02:04–02:10 | Imaginemos la ciudad cuando sus monumentos eran nuevos.
-
-21 | 02:10–02:16 | Hoy sus ruinas revelan un pasado extraordinario.
-
-22 | 02:16–02:23 | Caral existió milenios antes del Imperio inca.
-
-23 | 02:23–02:30 | La arqueología sigue revelando su historia.
-
-24 | 02:30–02:37 | Caral es Patrimonio Mundial desde 2009.
-
-25 | 02:37–02:44 | Sus constructores transformaron un valle desértico.
-
-26 | 02:44–02:59 | Cinco mil años después, Caral asombra. Próximo: Babilonia.
-
-### PT-BR — 26 shots
-
-01 | 00:00–00:07 | Num vale desértico do Peru começa uma história antiga.
-
-02 | 00:07–00:13 | Essas pedras guardam marcas de grandes construtores.
-
-03 | 00:13–00:18 | A vida se reuniu no vale de Supe.
-
-04 | 00:18–00:25 | Esta é Caral, um dos primeiros centros urbanos das Américas.
-
-05 | 00:25–00:32 | Seus monumentos remontam a cerca de cinco mil anos.
-
-06 | 00:32–00:39 | A Grande Pirâmide se destaca na antiga cidade.
-
-07 | 00:39–00:46 | Construtores ergueram enormes plataformas.
-
-08 | 00:46–00:53 | Praças circulares rebaixadas marcam Caral.
-
-09 | 00:53–01:00 | Sua geometria revela planejamento cuidadoso.
-
-10 | 01:00–01:07 | Os edifícios formavam um centro urbano organizado.
-
-11 | 01:07–01:14 | Materiais locais e trabalho coletivo permitiram as obras.
-
-12 | 01:14–01:21 | Esses projetos exigiram habilidade e cooperação.
-
-13 | 01:21–01:28 | Áreas residenciais cercavam os monumentos.
-
-14 | 01:28–01:35 | A cidade também era feita de vida cotidiana.
-
-15 | 01:35–01:42 | Comunidades do litoral e do interior trocavam recursos.
-
-16 | 01:42–01:49 | Agricultura e recursos marinhos sustentavam essas redes.
-
-17 | 01:49–01:56 | Achados arqueológicos sugerem tradições musicais.
-
-18 | 01:56–02:03 | Mas muitas questões sobre Caral seguem abertas.
-
-19 | 02:03–02:04 | [SILENCE]
-
-20 | 02:04–02:10 | Imagine a cidade quando seus monumentos eram novos.
-
-21 | 02:10–02:16 | Hoje as ruínas revelam um passado extraordinário.
-
-22 | 02:16–02:23 | Caral floresceu milênios antes do Império Inca.
-
-23 | 02:23–02:30 | A arqueologia continua revelando sua história.
-
-24 | 02:30–02:37 | Caral virou Patrimônio Mundial em 2009.
-
-25 | 02:37–02:44 | Seus construtores transformaram um vale desértico.
-
-26 | 02:44–02:59 | Cinco mil anos depois, Caral impressiona. A seguir: Babilônia.
-
 ### RU-RU — 26 shots
 
 01 | 00:00–00:07 | В пустынной долине Перу начинается древняя история.
@@ -624,13 +518,13 @@ These are editable first-pass drafts, not certified translations or timed voice 
 
 ## Narration performance, subtitles and accessibility
 
-EN: fluent neutral documentary English. ZH-CN: standard Mandarin with proper Caral/Caral-Supe terminology. DE-DE: native German. ES-419: neutral Latin American Spanish with Peruvian place-name care. PT-BR: Brazilian Portuguese. RU-RU: native Russian. Verify Supe, Caral, Pirámide Mayor, Norte Chico, BCE and UNESCO pronunciation; use natural slightly energetic delivery, not caricatured or robotic accents. Each language has its own recorded VO, SRT, ASS, burned-in caption master and clean master. Caption maximum two lines, large high-contrast type, platform UI safe margins, no obstruction of archaeological evidence. Chinese and Cyrillic font glyph validation; avoid sharing font files. Label every reconstruction with a short native equivalent of “Interpretive historical reconstruction”.
+EN: fluent neutral documentary English. ZH-CN: standard Mandarin with proper Caral/Caral-Supe terminology. DE-DE: native German. RU-RU: native Russian. Verify Supe, Caral, Pirámide Mayor, Norte Chico, BCE and UNESCO pronunciation; use natural slightly energetic delivery, not caricatured or robotic accents. Each language has its own recorded VO, SRT, ASS, burned-in caption master and clean master. Caption maximum two lines, large high-contrast type, platform UI safe margins, no obstruction of archaeological evidence. Chinese and Cyrillic font glyph validation; avoid sharing font files. Label every reconstruction with a short native equivalent of “Interpretive historical reconstruction”.
 
 ## Original music and sound design
 
 Compose entirely original, commercially permitted score: quiet atmospheric desert ambience, delicate strings, low sustained tones, restrained hand percussion without pretending to reconstruct Caral-era music. At 00:18 first orchestral reveal, 02:03 one-second silence, 02:04–02:16 emotional Then & Now swell, final contemplative resolve. If instruments are depicted, show only archaeologically attested shapes and NEVER assert what exact ancient melody sounded like. Original licensed foley for gravel, stone, wind. Audio targets approximately -14 LUFS integrated, true peak <= -1 dBTP unless current platform guidance requires otherwise. Archive score stems, rights, and mixing reports.
 
-## Six distinct localized thumbnail briefs
+## Four distinct localized thumbnail briefs
 
 **EN:** Generate original 1080×1920 vertical thumbnail plate of a dramatic, archaeologically plausible Caral platform mound and circular sunken plaza in golden Supe Valley light, with clear site-scale composition and text-safe space. Add composited headline “CARAL” and secondary text “A City 5,000 Years Old”; do not bake text in image generator. Native proofread, verify mobile legibility and no falsely reconstructed architectural features.
 
@@ -638,13 +532,11 @@ Compose entirely original, commercially permitted score: quiet atmospheric deser
 
 **DE-DE:** Generate original 1080×1920 vertical thumbnail plate of a dramatic, archaeologically plausible Caral platform mound and circular sunken plaza in golden Supe Valley light, with clear site-scale composition and text-safe space. Add composited headline “CARAL” and secondary text “Eine Stadt vor 5.000 Jahren”; do not bake text in image generator. Native proofread, verify mobile legibility and no falsely reconstructed architectural features.
 
-**ES-419:** Generate original 1080×1920 vertical thumbnail plate of a dramatic, archaeologically plausible Caral platform mound and circular sunken plaza in golden Supe Valley light, with clear site-scale composition and text-safe space. Add composited headline “CARAL” and secondary text “Una ciudad de hace 5,000 años”; do not bake text in image generator. Native proofread, verify mobile legibility and no falsely reconstructed architectural features.
 
-**PT-BR:** Generate original 1080×1920 vertical thumbnail plate of a dramatic, archaeologically plausible Caral platform mound and circular sunken plaza in golden Supe Valley light, with clear site-scale composition and text-safe space. Add composited headline “CARAL” and secondary text “Uma cidade de 5 mil anos”; do not bake text in image generator. Native proofread, verify mobile legibility and no falsely reconstructed architectural features.
 
 **RU-RU:** Generate original 1080×1920 vertical thumbnail plate of a dramatic, archaeologically plausible Caral platform mound and circular sunken plaza in golden Supe Valley light, with clear site-scale composition and text-safe space. Add composited headline “КАРАЛЬ” and secondary text “Город возрастом 5 тысяч лет”; do not bake text in image generator. Native proofread, verify mobile legibility and no falsely reconstructed architectural features.
 
-## Six complete localized YouTube publishing kits
+## Four complete localized YouTube publishing kits
 
 ### EN publishing kit
 **Title:** Caral: A City 5,000 Years Old | Ancient Peru #Shorts
@@ -679,28 +571,6 @@ Compose entirely original, commercially permitted score: quiet atmospheric deser
 
 **Pinned comment:** Welche Entdeckung in Caral fasziniert dich besonders?
 
-### ES-419 publishing kit
-**Title:** Caral: una ciudad de hace 5,000 años | Perú antiguo #Shorts
-
-**Description:** Explora Caral en el valle de Supe, Perú, uno de los centros urbanos más antiguos conocidos de América. Descubre sus plataformas monumentales y plazas circulares. Las reconstrucciones históricas son interpretativas. Season 7, Episode 77. All visuals are originally AI-generated, with interpretive reconstruction labeled.
-
-**Tags:** Caral,Caral Supe,Perú antiguo,Norte Chico,arqueología,ciudades antiguas
-
-**Hashtags:** #Caral #PerúAntiguo #Historia
-
-**Pinned comment:** ¿Qué descubrimiento de Caral te sorprende más?
-
-### PT-BR publishing kit
-**Title:** Caral: Uma cidade de 5 mil anos | Peru antigo #Shorts
-
-**Description:** Conheça Caral, no vale de Supe, Peru, um dos primeiros centros urbanos conhecidos das Américas. Descubra plataformas monumentais e praças circulares. Reconstruções históricas são interpretativas. Season 7, Episode 77. All visuals are originally AI-generated, with interpretive reconstruction labeled.
-
-**Tags:** Caral,Peru antigo,Norte Chico,arqueologia,cidades antigas,Supe
-
-**Hashtags:** #Caral #PeruAntigo #História
-
-**Pinned comment:** Qual descoberta de Caral mais surpreende você?
-
 ### RU-RU publishing kit
 **Title:** Караль: город возрастом 5 тысяч лет | История #Shorts
 
@@ -720,8 +590,8 @@ Episode_77_Caral/
   creative/shot_grid.csv storyboard.md visual_bible.md
   prompts/shot_01.md ... shot_26.md thumbnails/
   assets/ai_original/shot_01/ ... shot_26/
-  audio/original_music/stems/ audio/foley/ audio/voice/{EN,ZH-CN,DE-DE,ES-419,PT-BR,RU-RU}/
-  localization/{EN,ZH-CN,DE-DE,ES-419,PT-BR,RU-RU}/scripts/ subtitles/ metadata/ thumbnails/
+  audio/original_music/stems/ audio/foley/ audio/voice/{EN,ZH-CN,DE-DE,RU-RU}/
+  localization/{EN,ZH-CN,DE-DE,RU-RU}/scripts/ subtitles/ metadata/ thumbnails/
   edits/timelines/ exports/clean/ exports/subtitled/ exports/thumbnails/
   provenance/asset_manifest.csv rights_manifest.csv generation_log.json
   qa/ffprobe/ qa/frame_checks/ qa/audio/ qa/cultural_review/ qa/final_report.md
@@ -731,17 +601,17 @@ Episode_77_Caral/
 
 1. Research and fact-check all 26 beats and all visual assertions against authoritative sources. Prepare dated evidence register and reviewed site map. Resolve uncertainties by modifying the script, never by inventing certainty.
 
-2. Native edit all six 26-line narration scripts, subtitle phrasing, labels, thumbnails and metadata. Check timing at actual speaking speed. Secure written review approvals.
+2. Native edit all four 26-line narration scripts, subtitle phrasing, labels, thumbnails and metadata. Check timing at actual speaking speed. Secure written review approvals.
 
 3. Generate three original visual candidates for each shot, choose the best factually sound candidate, retain seeds/prompts/model versions and rejected-candidate rationale. No image from search, web, webcam or stock enters the render.
 
 4. Create depth-consistent shot motion with temporal stabilization, 30fps CFR and exact per-shot frame counts. The camera-registered Then & Now transition must not change site geometry or imply interpretive details are proven.
 
-5. Compose original music and foley; generate/record six native voice tracks. Edit voice and score to fixed frame grid. Respect shot 19 silence.
+5. Compose original music and foley; generate/record four native voice tracks. Edit voice and score to fixed frame grid. Respect shot 19 silence.
 
-6. Composite localized reconstruction labels, title cards and captions independently. Make six original thumbnails, localized metadata and captions.
+6. Composite localized reconstruction labels, title cards and captions independently. Make four original thumbnails, localized metadata and captions.
 
-7. Render six videos; export project files, subtitle files, clean masters, social masters and asset provenance; run technical and editorial QA.
+7. Render four videos; export project files, subtitle files, clean masters, social masters and asset provenance; run technical and editorial QA.
 
 8. Fix failures and re-render; deliver only files that exist. Clearly list anything blocked by missing tools or access.
 
@@ -801,21 +671,21 @@ For every language, verify with ffprobe: width=1080, height=1920, avg_frame_rate
 
 - Shot 26: 02:44–02:59, 15 seconds, inclusive frames 4920–5369 (450 frames).
 
-Check first reveal only at shot 04; climax across shots 20–21; exact one-second silent shot 19; 15-second shot 26; no extra frames in transitions. Validate all six subtitle tracks against voice onset, no missing glyphs or line overlaps, audio loudness and true peaks, thumbnails safe zones, titles under platform length limits, no embedded unlicensed image/audio, no unsupported fact. Record checksum SHA-256 for each final deliverable. Ensure the six versions are truly separately localized, not the same video with renamed files.
+Check first reveal only at shot 04; climax across shots 20–21; exact one-second silent shot 19; 15-second shot 26; no extra frames in transitions. Validate all four subtitle tracks against voice onset, no missing glyphs or line overlaps, audio loudness and true peaks, thumbnails safe zones, titles under platform length limits, no embedded unlicensed image/audio, no unsupported fact. Record checksum SHA-256 for each final deliverable. Ensure the four versions are truly separately localized, not the same video with renamed files.
 
 ## Release gate and signoff checklist
 
 - [ ] Historical claims source-linked and checked; UNESCO dates and chronology verified.
 - [ ] All 26 visual prompts approved against Caral-Supe archaeological plan.
-- [ ] Reconstruction labels and cultural accuracy checked in six languages.
-- [ ] All 156 narration segments native-edited and timed; shot 19 silent.
+- [ ] Reconstruction labels and cultural accuracy checked in four languages.
+- [ ] All 104 narration segments native-edited and timed; shot 19 silent.
 - [ ] All visual pixels original AI outputs, rights and provenance documented.
 - [ ] Original soundtrack and SFX commercial rights recorded.
-- [ ] All six videos are exactly 5,370 frames and 179 seconds.
-- [ ] All six thumbnails, subtitles and YouTube metadata approved.
+- [ ] All four videos are exactly 5,370 frames and 179 seconds.
+- [ ] All four thumbnails, subtitles and YouTube metadata approved.
 - [ ] ffprobe, subtitle, audio, rights, source and final human review reports pass.
 - [ ] Season 7 continuity retained; final tease is Episode 78 Babylon, Iraq.
 
 ## Final creative principle
 
-Tell the story of Caral as an early American urban achievement, not a supernatural enigma. The archaeological remains are extraordinary enough. Build wonder through evidence, careful visual storytelling, and a moving Then & Now sequence. The production is not complete until all six independently localized videos and associated deliverables pass documented QA.
+Tell the story of Caral as an early American urban achievement, not a supernatural enigma. The archaeological remains are extraordinary enough. Build wonder through evidence, careful visual storytelling, and a moving Then & Now sequence. The production is not complete until all four independently localized videos and associated deliverables pass documented QA.

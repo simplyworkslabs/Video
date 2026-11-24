@@ -1,18 +1,20 @@
 # EPISODE 75 — NAN MADOL: THE STONE CITY BUILT ON WATER
 
+**Mandatory locale allowlist:** EN (en-US), ZH-CN (ZH), DE-DE (DE), RU-RU (RU) only. This overrides inherited pipeline settings. Generate and validate exactly four localized deliverable sets; do not create other locales. Preserve existing files and published videos.
+
 ## Complete Codex master production prompt | Season 7: Lost Cities & Ancient Civilizations
 
-**Codex: GPT-6.2 Sol, High reasoning.** Execute research, six-language scripts, 26 original AI shot assets, animation, original music, voiceover, thumbnails, publishing kits, six videos, and verifiable QA. Never report a file or finished video as created unless it actually exists. Do not stop at planning if the necessary tools are available.
+**Codex: GPT-6.2 Sol, High reasoning.** Execute research, four-language scripts, 26 original AI shot assets, animation, original music, voiceover, thumbnails, publishing kits, four videos, and verifiable QA. Never report a file or finished video as created unless it actually exists. Do not stop at planning if the necessary tools are available.
 
 ## Non-negotiable deliverables
 
-- Six separately localized publish-ready videos EN, ZH-CN, DE-DE, ES-419, PT-BR, RU-RU. Each exactly 179.000 seconds, 1080×1920, 9:16, 30fps CFR, 5,370 decoded frames, H.264 MP4, 48kHz stereo.
+- Four separately localized publish-ready videos EN, ZH-CN, DE-DE, RU-RU. Each exactly 179.000 seconds, 1080×1920, 9:16, 30fps CFR, 5,370 decoded frames, H.264 MP4, 48kHz stereo.
 
 - Exactly 26 locked shots, six acts. First reveal shot 04 at 00:18–00:25. Second Then & Now climax shots 20–21 at 02:04–02:16. Shot 19 02:03–02:04 silent beat. Shot 26 is a 15-second reflection and end card.
 
 - 100% originally AI-generated production pixels and motion. No webcams, downloaded photographs, stock imagery, documentary clips, unlicensed archival visuals, or copied online assets. External references may inform research but never enter the final pixels.
 
-- Six fully native edited scripts and voiceovers, caption files, six unique thumbnails and localized YouTube metadata; original commercially cleared score and sound effects.
+- Four fully native edited scripts and voiceovers, caption files, four unique thumbnails and localized YouTube metadata; original commercially cleared score and sound effects.
 
 - All ancient reconstructions clearly labeled interpretive in the correct language. No fabricated sacred ceremonies, oral traditions, exact royal portraits, magical explanations or unsubstantiated transport engineering.
 
@@ -398,7 +400,7 @@ Photoreal premium vertical documentary; authentic coastal Pohnpei terrain, basal
 
 **Audio and factual review:** Site-consistent water and wind ambience; original score only; label reconstructed shots. Use appropriate sound dynamics, native language voice timing, and cite historical visual assertions in claims register.
 
-## Six full 26-shot narration drafts — native signoff required
+## Four full 26-shot narration drafts — native signoff required
 
 These are editorial first-pass drafts, not certified translations or measured TTS timing. Native speakers must revise idiom, pronunciation, factual precision and pace independently; do not time-stretch unnaturally. Maintain 26 segments and exact frame boundaries. Shots 19 must remain silent. Captions and narration must use matching final revisions.
 
@@ -564,114 +566,6 @@ These are editorial first-pass drafts, not certified translations or measured TT
 
 26 | 02:44–02:59 | Stein und Wasser bewahren ein großes Erbe. Als Nächstes: Cahokia.
 
-### ES-419 | full narration
-
-01 | 00:00–00:07 | El océano esconde una historia extraordinaria.
-
-02 | 00:07–00:13 | Aquí, la piedra se encuentra con las mareas.
-
-03 | 00:13–00:18 | Tras los manglares aparecen muros antiguos.
-
-04 | 00:18–00:25 | Esto es Nan Madol, una ciudad monumental de piedra y agua.
-
-05 | 00:25–00:32 | Se encuentra junto a Pohnpei, en el Pacífico.
-
-06 | 00:32–00:39 | Sus constructores crearon islotes artificiales.
-
-07 | 00:39–00:46 | Los canales separaban y conectaban los islotes.
-
-08 | 00:46–00:53 | Trabajaron con enormes columnas naturales de basalto.
-
-09 | 00:53–01:00 | Piedra a piedra levantaron muros extraordinarios.
-
-10 | 01:00–01:07 | Algunos recintos alcanzaron alturas imponentes.
-
-11 | 01:07–01:14 | Nandauwas es uno de los más impresionantes.
-
-12 | 01:14–01:21 | Está vinculado con tradiciones funerarias de élite.
-
-13 | 01:21–01:28 | Nan Madol se relaciona con la época Saudeleur.
-
-14 | 01:28–01:35 | Fue un centro de poder y ceremonias.
-
-15 | 01:35–01:42 | La tradición oral de Pohnpei conserva historias valiosas.
-
-16 | 01:42–01:49 | Construirlo exigió una organización notable.
-
-17 | 01:49–01:56 | Las mareas cambiantes moldearon este paisaje.
-
-18 | 01:56–02:03 | Este patrimonio sigue siendo importante en Pohnpei.
-
-19 | 02:03–02:04 | [SILENCE]
-
-20 | 02:04–02:10 | Imaginemos estos canales durante su apogeo.
-
-21 | 02:10–02:16 | Hoy, sus piedras conservan esa historia.
-
-22 | 02:16–02:23 | El complejo cambió a lo largo de los siglos.
-
-23 | 02:23–02:30 | La investigación sigue explorando su edad y función.
-
-24 | 02:30–02:37 | Sus estructuras frágiles enfrentan grandes desafíos.
-
-25 | 02:37–02:44 | Nan Madol fue declarado Patrimonio Mundial en 2016.
-
-26 | 02:44–02:59 | Piedra y agua conservan un legado. Próximo: Cahokia.
-
-### PT-BR | full narration
-
-01 | 00:00–00:07 | O oceano esconde uma história extraordinária.
-
-02 | 00:07–00:13 | Aqui, a pedra encontra as marés.
-
-03 | 00:13–00:18 | Além dos manguezais, surgem muros antigos.
-
-04 | 00:18–00:25 | Esta é Nan Madol, uma cidade monumental de pedra e água.
-
-05 | 00:25–00:32 | Ela fica perto de Pohnpei, no Pacífico.
-
-06 | 00:32–00:39 | Seus construtores criaram ilhotas artificiais.
-
-07 | 00:39–00:46 | Canais separavam e conectavam as ilhotas.
-
-08 | 00:46–00:53 | Eles usaram enormes colunas naturais de basalto.
-
-09 | 00:53–01:00 | Pedra por pedra, ergueram muros extraordinários.
-
-10 | 01:00–01:07 | Alguns recintos alcançaram alturas impressionantes.
-
-11 | 01:07–01:14 | Nandauwas é um dos mais monumentais.
-
-12 | 01:14–01:21 | Ele está ligado a tradições funerárias da elite.
-
-13 | 01:21–01:28 | Nan Madol está associada à era Saudeleur.
-
-14 | 01:28–01:35 | O complexo foi um centro de poder e cerimônias.
-
-15 | 01:35–01:42 | Tradições orais de Pohnpei preservam histórias importantes.
-
-16 | 01:42–01:49 | A construção exigiu organização extraordinária.
-
-17 | 01:49–01:56 | As marés moldaram esta paisagem.
-
-18 | 01:56–02:03 | Esse patrimônio segue importante para Pohnpei.
-
-19 | 02:03–02:04 | [SILENCE]
-
-20 | 02:04–02:10 | Imagine os canais no auge desse complexo.
-
-21 | 02:10–02:16 | Hoje, as pedras preservam essa história.
-
-22 | 02:16–02:23 | Ao longo dos séculos, o complexo mudou.
-
-23 | 02:23–02:30 | Pesquisadores ainda estudam sua cronologia e função.
-
-24 | 02:30–02:37 | Suas estruturas frágeis enfrentam grandes desafios.
-
-25 | 02:37–02:44 | Nan Madol tornou-se Patrimônio Mundial em 2016.
-
-26 | 02:44–02:59 | Pedra e água guardam um legado. A seguir: Cahokia.
-
 ### RU-RU | full narration
 
 01 | 00:00–00:07 | Океан скрывает удивительную историю.
@@ -728,13 +622,13 @@ These are editorial first-pass drafts, not certified translations or measured TT
 
 ## Localized visual typography, accessibility, voice direction
 
-Record independent native-quality voiceover: EN international English; ZH-CN Mandarin; DE-DE German; ES-419 Latin American Spanish; PT-BR Brazilian Portuguese; RU-RU Russian. Confirm local pronunciation of Nan Madol, Pohnpei, Temwen, Nandauwas, Saudeleur, basalt and Micronesia with qualified linguistic or cultural references. Narration natural, clear, subtly energetic yet respectful. Produce SRT and ASS, two-line maximum readable subtitles, Unicode-safe font fallback, clean and burned-in masters, avoid Shorts UI safe zones. Localize "interpretive historical reconstruction", UNESCO captions and all cards. No fake native-language claims or invented historic speech.
+Record independent native-quality voiceover: EN international English; ZH-CN Mandarin; DE-DE German; RU-RU Russian. Confirm local pronunciation of Nan Madol, Pohnpei, Temwen, Nandauwas, Saudeleur, basalt and Micronesia with qualified linguistic or cultural references. Narration natural, clear, subtly energetic yet respectful. Produce SRT and ASS, two-line maximum readable subtitles, Unicode-safe font fallback, clean and burned-in masters, avoid Shorts UI safe zones. Localize "interpretive historical reconstruction", UNESCO captions and all cards. No fake native-language claims or invented historic speech.
 
 ## Original score, ambience and audio QC
 
 Create original contemplative score using cinematic strings, soft low percussion and gentle airy textures; use water, wind and vegetation sound designed originally. No claimed recreation of ancient Pohnpeian music or unauthorized cultural chants. Reveal swell 00:18–00:25; one-second near-silence at 02:03–02:04; crescendo 02:04–02:16; reflective last 15s. Target ~-14 LUFS integrated, <= -1 dBTP, 48kHz stereo, speech clearly intelligible. Keep all commercial music rights and model provenance in audio manifest.
 
-## Six distinct AI thumbnail concepts and overlays
+## Four distinct AI thumbnail concepts and overlays
 
 **EN:** Generate an independent original vertical thumbnail of Nan Madol basalt enclosure walls reflected in a teal tidal canal, dense Pohnpei forest, cinematic dawn backlight, realistic islet topology; clean negative space for typography. Composite readable native overlay **NAN MADOL** / **The Stone City on Water** after generation, do not bake text into generated pixels. Save text-free and composited versions, check mobile legibility and safe margins.
 
@@ -742,13 +636,11 @@ Create original contemplative score using cinematic strings, soft low percussion
 
 **DE-DE:** Generate an independent original vertical thumbnail of Nan Madol basalt enclosure walls reflected in a teal tidal canal, dense Pohnpei forest, cinematic dawn backlight, realistic islet topology; clean negative space for typography. Composite readable native overlay **NAN MADOL** / **Die Stadt aus Stein und Wasser** after generation, do not bake text into generated pixels. Save text-free and composited versions, check mobile legibility and safe margins.
 
-**ES-419:** Generate an independent original vertical thumbnail of Nan Madol basalt enclosure walls reflected in a teal tidal canal, dense Pohnpei forest, cinematic dawn backlight, realistic islet topology; clean negative space for typography. Composite readable native overlay **NAN MADOL** / **La ciudad de piedra sobre el agua** after generation, do not bake text into generated pixels. Save text-free and composited versions, check mobile legibility and safe margins.
 
-**PT-BR:** Generate an independent original vertical thumbnail of Nan Madol basalt enclosure walls reflected in a teal tidal canal, dense Pohnpei forest, cinematic dawn backlight, realistic islet topology; clean negative space for typography. Composite readable native overlay **NAN MADOL** / **A cidade de pedra sobre a água** after generation, do not bake text into generated pixels. Save text-free and composited versions, check mobile legibility and safe margins.
 
 **RU-RU:** Generate an independent original vertical thumbnail of Nan Madol basalt enclosure walls reflected in a teal tidal canal, dense Pohnpei forest, cinematic dawn backlight, realistic islet topology; clean negative space for typography. Composite readable native overlay **НАН-МАДОЛ** / **Каменный город на воде** after generation, do not bake text into generated pixels. Save text-free and composited versions, check mobile legibility and safe margins.
 
-## Six fully localized YouTube publishing packages — drafts
+## Four fully localized YouTube publishing packages — drafts
 
 ### EN publishing kit
 
@@ -786,30 +678,6 @@ Create original contemplative score using cinematic strings, soft low percussion
 
 **Pinned comment:** Was fasziniert dich an Nan Madol am meisten?
 
-### ES-419 publishing kit
-
-**Title:** Nan Madol: La ciudad de piedra sobre el agua | Historia #Shorts
-
-**Description:** Descubre Nan Madol, sus islotes artificiales, canales y grandes muros de basalto junto a Pohnpei. Las reconstrucciones históricas son interpretativas. Episode 75, Season 7. All final visual assets are originally AI-generated; reconstruction is interpretive.
-
-**Tags:** Nan Madol,Pohnpei,Micronesia,Saudeleur,basalto,arqueología
-
-**Hashtags:** #NanMadol #Micronesia #Historia
-
-**Pinned comment:** ¿Qué te gustaría descubrir sobre Nan Madol?
-
-### PT-BR publishing kit
-
-**Title:** Nan Madol: A cidade de pedra sobre a água | História #Shorts
-
-**Description:** Conheça Nan Madol, suas ilhotas artificiais, canais e grandes muralhas de basalto perto de Pohnpei. Reconstruções históricas são interpretativas. Episode 75, Season 7. All final visual assets are originally AI-generated; reconstruction is interpretive.
-
-**Tags:** Nan Madol,Pohnpei,Micronésia,Saudeleur,basalto,arqueologia
-
-**Hashtags:** #NanMadol #Micronésia #História
-
-**Pinned comment:** O que mais desperta sua curiosidade em Nan Madol?
-
 ### RU-RU publishing kit
 
 **Title:** Нан-Мадол: Каменный город на воде | История #Shorts
@@ -824,7 +692,7 @@ Create original contemplative score using cinematic strings, soft low percussion
 
 ## Project structure and exact execution order
 
-Create `Episode_75_Nan_Madol/` with `research/{sources.md,claims.csv,cultural_review.md}`, `scripts/{EN,ZH-CN,DE-DE,ES-419,PT-BR,RU-RU}/{narration.md,captions.srt,captions.ass}`, `storyboard/26_shots.csv`, `assets/shot_01..shot_26/{prompts,candidates,approved,depth,animation}`, `audio/{lang}/`, `thumbnails/{lang}/`, `publishing/{lang}/`, `renders/{lang}/`, `provenance/{visual_manifest.json,audio_manifest.json,rights_review.md}`, `qa/{lang}.json`, `qa/final_report.md`. Execution: source research and cultural review -> claim lock -> spatially coherent storyboard -> original asset generation -> animation -> six native narrations -> original score -> localization and captions -> six renders -> frame/audio checks -> thumbnail and publishing package -> final reviewer signoff. Provide actual file paths, checksums and blockers.
+Create `Episode_75_Nan_Madol/` with `research/{sources.md,claims.csv,cultural_review.md}`, `scripts/{EN,ZH-CN,DE-DE,RU-RU}/{narration.md,captions.srt,captions.ass}`, `storyboard/26_shots.csv`, `assets/shot_01..shot_26/{prompts,candidates,approved,depth,animation}`, `audio/{lang}/`, `thumbnails/{lang}/`, `publishing/{lang}/`, `renders/{lang}/`, `provenance/{visual_manifest.json,audio_manifest.json,rights_review.md}`, `qa/{lang}.json`, `qa/final_report.md`. Execution: source research and cultural review -> claim lock -> spatially coherent storyboard -> original asset generation -> animation -> four native narrations -> original score -> localization and captions -> four renders -> frame/audio checks -> thumbnail and publishing package -> final reviewer signoff. Provide actual file paths, checksums and blockers.
 
 ## Rights and provenance protocol
 
@@ -832,7 +700,7 @@ For each visual and audio element record SHA256, tool/model/version, generation 
 
 ## Automated frame and content acceptance
 
-- ffprobe verifies six distinct MP4s, 179.000-second timeline, 5,370 decoded frames, 30/1 CFR, 1080×1920 H.264 and 48kHz stereo.
+- ffprobe verifies four distinct MP4s, 179.000-second timeline, 5,370 decoded frames, 30/1 CFR, 1080×1920 H.264 and 48kHz stereo.
 
 - Shot boundaries must equal the frame indices above; first reveal 540–749, one-second silent shot 3690–3719, second climax 3720–4079, end-card shot 4920–5369.
 
@@ -846,7 +714,7 @@ For each visual and audio element record SHA256, tool/model/version, generation 
 
 - Historical and cultural review: claim ledger complete; UNESCO 2016 facts checked; oral traditions distinguished from archaeological claims; Pohnpeian community perspectives respected.
 
-- Packaging: six original thumbnails, six localized publishing kits, clean masters, project sources, model manifests, QA results, SHA256 file hashes, unresolved issues.
+- Packaging: four original thumbnails, four localized publishing kits, clean masters, project sources, model manifests, QA results, SHA256 file hashes, unresolved issues.
 
 ## Codex completion directive
 

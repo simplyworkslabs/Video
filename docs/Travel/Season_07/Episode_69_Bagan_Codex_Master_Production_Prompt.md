@@ -1,5 +1,7 @@
 # CODEX MASTER PRODUCTION PROMPT — EPISODE 69
 
+**Mandatory locale allowlist:** EN (en-US), ZH-CN (ZH), DE-DE (DE), RU-RU (RU) only. This overrides inherited pipeline settings. Generate and validate exactly four localized deliverable sets; do not create other locales. Preserve existing files and published videos.
+
 **Series:** Season 7 — Lost Cities & Ancient Civilizations / 第七季：失落之城与古代文明
 **Episode:** 69 — Bagan: The Plain of a Thousand Temples / 蒲甘：千寺之城的古老辉煌
 **Destination:** Bagan Archaeological Zone, Mandalay Region, Myanmar
@@ -7,7 +9,7 @@
 
 ## 0. Non-negotiable production contract
 
-- Deliver SIX separately localized 179.000-second YouTube Shorts: EN, ZH-CN, DE-DE, ES-419, PT-BR, RU-RU; independent language-specific narration, captions, title cards, graphics, thumbnail, and metadata.
+- Deliver FOUR separately localized 179.000-second YouTube Shorts: EN, ZH-CN, DE-DE, RU-RU; independent language-specific narration, captions, title cards, graphics, thumbnail, and metadata.
 - 1080 × 1920 pixels, vertical 9:16, constant 30 fps, EXACTLY 5,370 video frames per localized output; 26 shots and six narrative parts.
 - First signature reveal: 00:18–00:25. Second signature climax: EXACTLY 02:04–02:16 (124–136 s) across shots 19–20; shots begin at 123 and 130 seconds, so sub-shot keyframes are mandatory.
 - ALL visuals must be newly AI-generated for this production. No stock, webcam footage, scraped photographs, web images, existing paintings, copyrighted clips, or reused visuals. Research sources are for factual verification only.
@@ -37,37 +39,37 @@ Maintain consistent actual temple geometries, footprints, relative locations and
 
 Shots 1–3: 6 seconds each. Shots 4–26: 7 seconds each. Total 18 + 23×7 = 179 seconds. Frames 0–5369 inclusive. Every shot must be generated as a new original image/video sequence, with controlled camera animation, reference-free visual originality, 9:16 composition, safe text area, physically plausible lighting and temporal consistency.
 
-### SHOT 01 — Dawn over the Ayeyarwady · 00:00–00:06 · frames 0–179
+### SHOT 01 — Dawn over the Ayeyarwady · 00:00–00:06 · frames 0000–0179
 **Original AI visual prompt:** Aerial dawn landscape of central Myanmar, broad Ayeyarwady river in distance, dry-zone vegetation, no fantastical jungle. Documentary-grade physically plausible Bagan geography and era-specific architectural detail; vertical 9:16, realistic lens and depth, subtle atmosphere, no embedded text, no watermarks, no existing photographic image sources.
 **Motion / edit:** Generate coherent 30 fps video with smooth controlled camera movement and verified monument continuity; no morphing bricks, impossible rooflines, inconsistent sun direction or camera teleportation. Match adjacent shots via coherent light, visual scale and transitions.
 **English narration anchor:** Bagan grew beside the Ayeyarwady River in central Myanmar.
 **Audio / graphics:** Original restrained orchestral underscore and scene-appropriate generated ambience; localized lower-third captions. If historical scene, label as interpretive reconstruction. Do not present synthetic voices or sound as historical recordings.
 
-### SHOT 02 — The brick remembers · 00:06–00:12 · frames 180–359
+### SHOT 02 — The brick remembers · 00:06–00:12 · frames 0180–0359
 **Original AI visual prompt:** Macro detail of weathered historic brick masonry, authentic joints and age, no invented carvings. Documentary-grade physically plausible Bagan geography and era-specific architectural detail; vertical 9:16, realistic lens and depth, subtle atmosphere, no embedded text, no watermarks, no existing photographic image sources.
 **Motion / edit:** Generate coherent 30 fps video with smooth controlled camera movement and verified monument continuity; no morphing bricks, impossible rooflines, inconsistent sun direction or camera teleportation. Match adjacent shots via coherent light, visual scale and transitions.
 **English narration anchor:** Here, brick and devotion shaped an extraordinary landscape.
 **Audio / graphics:** Original restrained orchestral underscore and scene-appropriate generated ambience; localized lower-third captions. If historical scene, label as interpretive reconstruction. Do not present synthetic voices or sound as historical recordings.
 
-### SHOT 03 — Before the panorama · 00:12–00:18 · frames 360–539
+### SHOT 03 — Before the panorama · 00:12–00:18 · frames 0360–0539
 **Original AI visual prompt:** Low respectful tracking view between surviving Bagan brick monuments with mist thinning. Documentary-grade physically plausible Bagan geography and era-specific architectural detail; vertical 9:16, realistic lens and depth, subtle atmosphere, no embedded text, no watermarks, no existing photographic image sources.
 **Motion / edit:** Generate coherent 30 fps video with smooth controlled camera movement and verified monument continuity; no morphing bricks, impossible rooflines, inconsistent sun direction or camera teleportation. Match adjacent shots via coherent light, visual scale and transitions.
 **English narration anchor:** For centuries, patrons commissioned sacred buildings across the plain.
 **Audio / graphics:** Original restrained orchestral underscore and scene-appropriate generated ambience; localized lower-third captions. If historical scene, label as interpretive reconstruction. Do not present synthetic voices or sound as historical recordings.
 
-### SHOT 04 — FIRST REVEAL: temples at dawn · 00:18–00:25 · frames 540–749
+### SHOT 04 — FIRST REVEAL: temples at dawn · 00:18–00:25 · frames 0540–0749
 **Original AI visual prompt:** Single physically plausible crane rise above authentic temple roof revealing wide Bagan plain with numerous varied temples in golden dawn haze. Documentary-grade physically plausible Bagan geography and era-specific architectural detail; vertical 9:16, realistic lens and depth, subtle atmosphere, no embedded text, no watermarks, no existing photographic image sources.
 **Motion / edit:** Generate coherent 30 fps video with smooth controlled camera movement and verified monument continuity; no morphing bricks, impossible rooflines, inconsistent sun direction or camera teleportation. Match adjacent shots via coherent light, visual scale and transitions.
 **English narration anchor:** At sunrise, the scale of Bagan becomes breathtaking.
 **Audio / graphics:** Original restrained orchestral underscore and scene-appropriate generated ambience; localized lower-third captions. If historical scene, label as interpretive reconstruction. Do not present synthetic voices or sound as historical recordings.
 
-### SHOT 05 — A city and a sacred landscape · 00:25–00:32 · frames 750–959
+### SHOT 05 — A city and a sacred landscape · 00:25–00:32 · frames 0750–0959
 **Original AI visual prompt:** Wide aerial with distinct temple clusters and open spaces, do not invent dense continuous monumental city. Documentary-grade physically plausible Bagan geography and era-specific architectural detail; vertical 9:16, realistic lens and depth, subtle atmosphere, no embedded text, no watermarks, no existing photographic image sources.
 **Motion / edit:** Generate coherent 30 fps video with smooth controlled camera movement and verified monument continuity; no morphing bricks, impossible rooflines, inconsistent sun direction or camera teleportation. Match adjacent shots via coherent light, visual scale and transitions.
 **English narration anchor:** These monuments belonged to a much larger inhabited landscape.
 **Audio / graphics:** Original restrained orchestral underscore and scene-appropriate generated ambience; localized lower-third captions. If historical scene, label as interpretive reconstruction. Do not present synthetic voices or sound as historical recordings.
 
-### SHOT 06 — Early kingdom context · 00:32–00:39 · frames 960–1169
+### SHOT 06 — Early kingdom context · 00:32–00:39 · frames 0960–1169
 **Original AI visual prompt:** Interpretive reconstruction of 11th century settlement near documented temple footprint, modest homes and pathways, explicitly reconstructed. Documentary-grade physically plausible Bagan geography and era-specific architectural detail; vertical 9:16, realistic lens and depth, subtle atmosphere, no embedded text, no watermarks, no existing photographic image sources.
 **Motion / edit:** Generate coherent 30 fps video with smooth controlled camera movement and verified monument continuity; no morphing bricks, impossible rooflines, inconsistent sun direction or camera teleportation. Match adjacent shots via coherent light, visual scale and transitions.
 **English narration anchor:** The Bagan kingdom rose to prominence in the eleventh century.
@@ -284,64 +286,6 @@ These are editorial FIRST DRAFTS, not verified final scripts. Fact-check and nat
 25. Tausende Bauwerke erzählen von Können und Hingabe.
 26. Bagan zeigt: Geschichte lebt nicht nur in Ruinen, sondern auch in Erinnerung.
 
-### ES-419 — complete 26-segment voiceover
-
-01. Bagan creció junto al río Ayeyarwady, en el centro de Myanmar.
-02. Aquí, el ladrillo y la devoción formaron un paisaje extraordinario.
-03. Durante siglos se levantaron santuarios por toda la llanura.
-04. Al amanecer, la inmensidad de Bagan se vuelve visible.
-05. Estos monumentos formaban parte de un paisaje habitado mucho mayor.
-06. El reino de Bagan cobró importancia en el siglo once.
-07. Reyes y otros benefactores impulsaron la construcción de templos.
-08. El templo Ananda destaca por su arquitectura equilibrada.
-09. Sus espacios guiaban el recorrido de los devotos.
-10. Las imágenes sagradas siguen siendo fundamentales para el templo.
-11. Dhammayangyi muestra la enorme escala de la construcción en ladrillo.
-12. Su gran volumen sobresale entre los templos que perduran.
-13. Shwezigon sigue siendo un importante lugar de devoción budista.
-14. Bagan no es solo un mundo desaparecido: la fe continúa.
-15. Sulamani refleja la sofisticación de la arquitectura posterior.
-16. En algunos templos, los murales conservan relatos religiosos.
-17. Los espacios entre monumentos también formaban parte del paisaje.
-18. La arqueología revela mucho, pero no todos los detalles.
-19. Ahora viajemos por siglos de transformaciones.
-20. Imaginemos la llanura en su gran época de construcción.
-21. El reino cambió, pero el paisaje sagrado perduró.
-22. A fines del siglo trece cambió el papel político de Bagan.
-23. Los terremotos y las restauraciones también dejaron su huella.
-24. Las comunidades actuales siguen cuidando este patrimonio.
-25. Miles de monumentos hablan de habilidad y devoción.
-26. Bagan recuerda que la historia vive en ruinas y memorias.
-
-### PT-BR — complete 26-segment voiceover
-
-01. Bagan cresceu às margens do rio Ayeyarwady, no centro de Mianmar.
-02. Aqui, tijolos e devoção moldaram uma paisagem extraordinária.
-03. Durante séculos, templos sagrados surgiram pela planície.
-04. Ao amanhecer, a grandiosidade de Bagan se revela.
-05. Esses monumentos faziam parte de uma paisagem habitada muito maior.
-06. O reino de Bagan ganhou destaque no século onze.
-07. Reis e outros patronos apoiaram gerações de construtores.
-08. O templo Ananda é famoso por sua arquitetura equilibrada.
-09. Seus espaços orientavam o caminho dos fiéis.
-10. Imagens sagradas ainda são centrais para o templo.
-11. Dhammayangyi revela a escala impressionante da construção em tijolos.
-12. Sua enorme estrutura se destaca entre os templos preservados.
-13. Shwezigon continua sendo um importante local de devoção budista.
-14. Bagan não é apenas um mundo desaparecido: a fé permanece.
-15. Sulamani revela o refinamento da arquitetura posterior.
-16. Em alguns templos, murais preservam histórias religiosas.
-17. Os espaços entre os monumentos também faziam parte da cidade.
-18. A arqueologia revela muito, mas nem todos os detalhes.
-19. Agora, vamos olhar para séculos de transformação.
-20. Imagine a planície no auge da construção dos templos.
-21. O reino mudou, mas a paisagem sagrada permaneceu.
-22. No fim do século treze, o papel político de Bagan mudou.
-23. Terremotos e restaurações também moldaram o que vemos hoje.
-24. Comunidades vivas continuam preservando esse patrimônio.
-25. Milhares de monumentos contam histórias de habilidade e devoção.
-26. Bagan mostra que a história vive nas ruínas e na memória.
-
 ### RU-RU — complete 26-segment voiceover
 
 01. Баган вырос у реки Иравади в центральной Мьянме.
@@ -371,7 +315,7 @@ These are editorial FIRST DRAFTS, not verified final scripts. Fact-check and nat
 25. Тысячи памятников хранят память о мастерстве и вере.
 26. Баган напоминает: история живёт не только в руинах, но и в памяти.
 
-## 5. Six distinct localized title cards and thumbnails
+## 5. Four distinct localized title cards and thumbnails
 
 For EACH locale generate a newly AI-created thumbnail (1080×1920 master plus optional 1280×720 platform crop) using an accurate Bagan dawn panorama with identifiable Ananda and/or Dhammayangyi where geographically plausible. Maintain central safe-zone. Do not copy existing photos. Produce original localized typography as editable overlays, not baked into the AI image. Avoid exaggerated fabricated “lost” claims.
 
@@ -380,15 +324,13 @@ For EACH locale generate a newly AI-created thumbnail (1080×1920 master plus op
 | EN | Bagan — The Plain of a Thousand Temples | THOUSANDS OF TEMPLES | Historical reconstruction |
 | ZH-CN | 蒲甘：千寺之城的古老辉煌 | 千寺之城 | 历史复原示意 |
 | DE-DE | Bagan – Die Ebene der tausend Tempel | TAUSENDE TEMPEL | Historische Rekonstruktion |
-| ES-419 | Bagan: la llanura de los mil templos | MILES DE TEMPLOS | Reconstrucción histórica |
-| PT-BR | Bagan: a planície dos mil templos | MILHARES DE TEMPLOS | Reconstrução histórica |
 | RU-RU | Баган — равнина тысячи храмов | ТЫСЯЧИ ХРАМОВ | Историческая реконструкция |
 
-Thumbnail design: two composition variants per locale (aerial panorama and temple foreground), unique licensed/original font choices, strong contrast, no sensational disaster or fake historic photograph. Export six final thumbnails and twelve A/B candidates.
+Thumbnail design: two composition variants per locale (aerial panorama and temple foreground), unique licensed/original font choices, strong contrast, no sensational disaster or fake historic photograph. Export four final thumbnails and twelve A/B candidates.
 
 ## 6. Localized YouTube publishing kits
 
-Generate **six complete separate metadata files**, one per language. Each must include (a) title ≤100 Unicode characters, (b) 2–3 paragraph original localized description, (c) 8–12 accurate searchable tags, (d) 3–5 localized hashtags, (e) original localized pinned comment with thoughtful question, (f) source and reconstruction disclosure in local language, (g) chapterless Shorts-friendly hook and CTA. Do not use unsupported numbers of temples or invented historical claims. Include language-specific SEO review and editorial sign-off.
+Generate **four complete separate metadata files**, one per language. Each must include (a) title ≤100 Unicode characters, (b) 2–3 paragraph original localized description, (c) 8–12 accurate searchable tags, (d) 3–5 localized hashtags, (e) original localized pinned comment with thoughtful question, (f) source and reconstruction disclosure in local language, (g) chapterless Shorts-friendly hook and CTA. Do not use unsupported numbers of temples or invented historical claims. Include language-specific SEO review and editorial sign-off.
 
 ### EN metadata seed
 **Title:** Bagan: The Plain of a Thousand Temples | Lost Cities Ep. 69
@@ -411,20 +353,6 @@ Generate **six complete separate metadata files**, one per language. Each must i
 **Hashtags:** #Bagan #Myanmar #Geschichte #Architektur #Shorts
 **Pinned comment:** Was fasziniert euch mehr: die Tempelarchitektur, die Malereien oder das lebendige Erbe?
 
-### ES-419 metadata seed
-**Title:** Bagan: la llanura de los mil templos | Episodio 69
-**Description:** Al amanecer, los templos de Bagan emergen de la neblina en Myanmar. Conoce Ananda, Dhammayangyi, Shwezigon y Sulamani, y la historia de su construcción. Las escenas históricas son reconstrucciones originales creadas con IA, no imágenes de archivo.
-**Tags:** Bagan, Myanmar, templos, Ananda, Dhammayangyi, Shwezigon, Sulamani, budismo, arqueología, historia, arquitectura, documental
-**Hashtags:** #Bagan #Myanmar #Historia #Arquitectura #Shorts
-**Pinned comment:** ¿Qué te impresionó más: la arquitectura, el arte o la tradición religiosa que continúa hoy?
-
-### PT-BR metadata seed
-**Title:** Bagan: a planície dos mil templos | Episódio 69
-**Description:** Ao amanhecer, templos de Bagan surgem da névoa em Mianmar. Conheça Ananda, Dhammayangyi, Shwezigon e Sulamani e a história de suas construções. As cenas históricas são reconstruções originais feitas com IA, não imagens de arquivo.
-**Tags:** Bagan, Mianmar, templos, Ananda, Dhammayangyi, Shwezigon, Sulamani, budismo, arqueologia, história, arquitetura, documentário
-**Hashtags:** #Bagan #Mianmar #Historia #Arquitetura #Shorts
-**Pinned comment:** O que mais impressiona você: os templos, a arte ou o patrimônio religioso ainda vivo?
-
 ### RU-RU metadata seed
 **Title:** Баган: равнина тысячи храмов | Эпизод 69
 **Description:** На рассвете храмы Багана поднимаются над туманной равниной Мьянмы. Узнайте об Ананде, Дхаммаянджи, Швезигоне и Суламани и истории их строительства. Исторические сцены — оригинальные реконструкции, созданные ИИ, а не архивные кадры.
@@ -434,32 +362,32 @@ Generate **six complete separate metadata files**, one per language. Each must i
 
 ## 7. Audio and narration production
 
-Produce six independent native-sounding narration tracks with neutral, clear, slightly energetic delivery, appropriate local accent and culturally respectful pronunciations. Use licensed voices or documented voice rights. Avoid machine-gun narration: target around 1.7–2.4 English words per second where possible, adjust language-specific line length to fit individual shot windows. Each of 26 shot segments must be timed to its allocated 6/7 seconds, with a natural pause and sound bed. Dialogue should not run into scene cuts unless designed and documented. Mix dialogue intelligibly above original score; control true peak and integrated loudness per platform guidance; no clipping.
+Produce four independent native-sounding narration tracks with neutral, clear, slightly energetic delivery, appropriate local accent and culturally respectful pronunciations. Use licensed voices or documented voice rights. Avoid machine-gun narration: target around 1.7–2.4 English words per second where possible, adjust language-specific line length to fit individual shot windows. Each of 26 shot segments must be timed to its allocated 6/7 seconds, with a natural pause and sound bed. Dialogue should not run into scene cuts unless designed and documented. Mix dialogue intelligibly above original score; control true peak and integrated loudness per platform guidance; no clipping.
 
 Music cues: 00–18 intimate dawn; 18–25 broad emotional reveal; 25–95 discovery and human context; 95–123 gentle reflection; 124–136 restrained time-shift climax; 136–179 warm, meaningful close. Sound cues: wind, distant birds, restrained footfall, soft temple ambience only where credible; never fabricate sacred chanting as documentary evidence.
 
 ## 8. Typography, captions and graphics
 
-Editable overlay typography in all six languages, robust Unicode shaping for Burmese place names and Chinese characters, font licenses logged. Never burn text into AI imagery. Captions: shot-aligned, 1–2 lines maximum, accessible contrast, avoid bottom platform UI and keep inside 80% width. Language-specific line breaks, punctuation, spelling and reading speed. Historical reconstruction labels persistent while reconstruction appears; no unlabelled transition frames. Use accurate location lower third “Bagan, Myanmar” localized.
+Editable overlay typography in all four languages, robust Unicode shaping for Burmese place names and Chinese characters, font licenses logged. Never burn text into AI imagery. Captions: shot-aligned, 1–2 lines maximum, accessible contrast, avoid bottom platform UI and keep inside 80% width. Language-specific line breaks, punctuation, spelling and reading speed. Historical reconstruction labels persistent while reconstruction appears; no unlabelled transition frames. Use accurate location lower third “Bagan, Myanmar” localized.
 
 ## 9. Deliverable folder layout
 
-Episode_69_Bagan/ with /research (sources.csv, claim_matrix.md, uncertainty_log.md); /visual_prompts (shot_01..26.md, thumbnails); /assets_original (26 scene renders, generator provenance); /audio (six VO tracks, music stems, SFX, licenses); /locales/{EN,ZH-CN,DE-DE,ES-419,PT-BR,RU-RU}/ (script, subtitles.srt, captions.ass, title_cards, metadata.md, thumbnail.png, final.mp4); /qa (frame_counts.csv, timecodes.csv, visual_checks.md, language_reviews.md, rights_manifest.csv, final_report.md).
+Episode_69_Bagan/ with /research (sources.csv, claim_matrix.md, uncertainty_log.md); /visual_prompts (shot_01..26.md, thumbnails); /assets_original (26 scene renders, generator provenance); /audio (four VO tracks, music stems, SFX, licenses); /locales/{EN,ZH-CN,DE-DE,RU-RU}/ (script, subtitles.srt, captions.ass, title_cards, metadata.md, thumbnail.png, final.mp4); /qa (frame_counts.csv, timecodes.csv, visual_checks.md, language_reviews.md, rights_manifest.csv, final_report.md).
 
 ## 10. Rendering and automated QA acceptance tests
 
 For each locale: assert 1080×1920; 30/1 fps constant; exactly 5,370 decoded frames; exactly 179.000 s video; H.264 MP4 with broadly compatible audio; no black frames, freezes, flicker, image warping, audio clipping, unintended silence, caption collisions or missing glyphs. Verify all 26 cuts at specified frame boundaries. Signature reveal precisely frames 540–749; second climax frames 3720–4079 (124–136 s), crossing shot 19 and shot 20; assert the transformation starts and ends exactly at these frames. Check first and last frame.
 
-QA each monument against documented site plans and trustworthy sources; check Shwezigon is not substituted for Ananda, no invented spires, no misleading restorations; confirm 26 prompts produced new original assets. Inspect rights and provenance for every image, music and voice. Six native-language editorial reviews for history, pronunciation, subtitles and metadata. Confirm explicit historical-reconstruction labels. Generate contact sheet, per-language playback report, sha256 checksums and final pass/fail matrix. Do not deliver as complete if any hard gate fails.
+QA each monument against documented site plans and trustworthy sources; check Shwezigon is not substituted for Ananda, no invented spires, no misleading restorations; confirm 26 prompts produced new original assets. Inspect rights and provenance for every image, music and voice. Four native-language editorial reviews for history, pronunciation, subtitles and metadata. Confirm explicit historical-reconstruction labels. Generate contact sheet, per-language playback report, sha256 checksums and final pass/fail matrix. Do not deliver as complete if any hard gate fails.
 
 ## 11. Codex execution order
 
 1. Research authoritative Bagan sources and prepare claim matrix; flag uncertainties.
-2. Refine all six narration drafts and secure native-language approval; retain 26-segment alignment.
+2. Refine all four narration drafts and secure native-language approval; retain 26-segment alignment.
 3. Generate 26 original scene assets and localized original thumbnails; verify architectural fidelity and provenance.
-4. Record six narrations and create original/licensed music and ambience.
-5. Assemble six independently localized 5,370-frame edits with shot-accurate transitions, titles and captions.
+4. Record four narrations and create original/licensed music and ambience.
+5. Assemble four independently localized 5,370-frame edits with shot-accurate transitions, titles and captions.
 6. Render and run automatic + manual historical, technical, accessibility, language and rights QA.
-7. Deliver six final MP4s, six thumbnails, six metadata kits, complete source files, manifest and QA report.
+7. Deliver four final MP4s, four thumbnails, four metadata kits, complete source files, manifest and QA report.
 
 **Final instruction:** Do not return only a written plan. Execute as far as tooling and rights permit, report any blockers honestly, and never substitute copyrighted web images or inaccurate historical inventions to make the episode appear finished.

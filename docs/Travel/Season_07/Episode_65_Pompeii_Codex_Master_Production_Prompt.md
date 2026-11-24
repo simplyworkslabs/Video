@@ -1,9 +1,11 @@
 # CODEX MASTER PRODUCTION PROMPT — EPISODE 65: POMPEII
 
+**Mandatory locale allowlist:** EN (en-US), ZH-CN (ZH), DE-DE (DE), RU-RU (RU) only. This overrides inherited pipeline settings. Generate and validate exactly four localized deliverable sets; do not create other locales. Preserve existing files and published videos.
+
 **Execution target:** GPT-6.2 Sol, High reasoning effort. **Production status:** instruction document, not a claim that videos have been rendered.
 
 ## Mission and hard constraints
-Produce six **separate**, fully localized, commercial-ready documentary YouTube Shorts: English (EN), Simplified Chinese (ZH-CN), German (DE-DE), Latin American Spanish (ES-419), Brazilian Portuguese (PT-BR), Russian (RU-RU). Each output must be exactly **179.000 seconds**, **1080×1920**, progressive **30/1 fps**, **5,370 frames**, with 26 fixed editorial shots and six narrative acts. Keep the first cinematic reveal **00:18–00:25** and the second climax **02:04–02:16**. Produce original AI visuals only: do not use stock, documentary clips, webcams, downloaded photos, screenshots, or traced copyrighted art. Reference research materials only to check facts; create new imagery. Do not reproduce a real person's identifiable likeness without authorization. Every image/animation must be freshly generated and provenance logged.
+Produce four **separate**, fully localized, commercial-ready documentary YouTube Shorts: English (EN), Simplified Chinese (ZH-CN), German (DE-DE), Russian (RU-RU). Each output must be exactly **179.000 seconds**, **1080×1920**, progressive **30/1 fps**, **5,370 frames**, with 26 fixed editorial shots and six narrative acts. Keep the first cinematic reveal **00:18–00:25** and the second climax **02:04–02:16**. Produce original AI visuals only: do not use stock, documentary clips, webcams, downloaded photos, screenshots, or traced copyrighted art. Reference research materials only to check facts; create new imagery. Do not reproduce a real person's identifiable likeness without authorization. Every image/animation must be freshly generated and provenance logged.
 
 **Critical honesty rule:** historical reconstructions are interpretive; visually label them `HISTORICAL RECONSTRUCTION` in each language. Distinguish surviving archaeology from speculative visual detail. Do not present the pre-eruption skyline or individual people as definitively documented. The exact calendar day of the eruption is debated; say AD 79 only. No cinematic lava rivers running through Pompeii. Volcanic hazards include pumice/ash fall and later pyroclastic density currents; consult volcanology sources. Do not claim every resident died, that Pompeii was discovered once on a single date, or that Roman society was uniformly prosperous.
 
@@ -104,8 +106,8 @@ Each numbered brief is a standalone image/video-generation instruction; do not s
 ### Shot 26 | 02:44–02:59 | 15 seconds | Frames 4920–5369
 **Narrative purpose:** Final reflection and end card. **Original AI visual-generation prompt:** Slow aerial retreat from actual-site-inspired archaeological layout, twilight; clean title and season branding last 4s, no modern tourist faces. Render as vertical 9:16 premium documentary cinematography, historically defensible Roman-era materials and spatial scale where relevant, physically coherent motion, realistic atmospheric depth, subtle filmic grain, no third-party visual assets, no logos or text baked into picture. **Camera:** slow, stabilized move tailored to the action; hold a readable focal subject and reserve center-lower subtitle-safe area. **Negative prompt:** fantasy architecture, modern vehicles, electric lights in ancient scenes, inaccurate Roman costume, modern tourists in reconstruction, watermarks, gibberish inscriptions, duplicate limbs, texture drift, invented violence, cartoon volcano. **Audio:** custom foley/ambience supporting this shot, with the two reveal cues and one-second breath preserved. **English narration anchor:** Pompeii reminds us that history is not only emperors and battles. It is bread, streets, homes, and the people who made a city alive.
 
-## Narration and subtitle master: six complete shot-aligned drafts
-**Instructions:** Each line corresponds exactly to the numbered shot above; these are complete narrative drafts for each language, not automatic captions generated from English audio. Have native-language editors check grammar, natural pace, pronunciation, emphasis and cultural register. Record clean isolated VO tracks; deliver line-based SRT/VTT with frame-snapped in/out and no subtitle overrun. Shot 19 intentionally silent in all languages. The VO should be restrained, warm, compelling and non-sensational. Provide separate subtitle text without excessive punctuation, generally max 2 lines, safe from mobile UI; keep the six languages separate, never burn multiple languages onto one video.
+## Narration and subtitle master: four complete shot-aligned drafts
+**Instructions:** Each line corresponds exactly to the numbered shot above; these are complete narrative drafts for each language, not automatic captions generated from English audio. Have native-language editors check grammar, natural pace, pronunciation, emphasis and cultural register. Record clean isolated VO tracks; deliver line-based SRT/VTT with frame-snapped in/out and no subtitle overrun. Shot 19 intentionally silent in all languages. The VO should be restrained, warm, compelling and non-sensational. Provide separate subtitle text without excessive punctuation, generally max 2 lines, safe from mobile UI; keep the four languages separate, never burn multiple languages onto one video.
 
 ### EN — full narration draft
 
@@ -194,64 +196,6 @@ Each numbered brief is a standalone image/video-generation instruction; do not s
 25. **02:37–02:44** — Die Katastrophe kostete unzählige Leben und hinterließ zugleich seltene Zeugnisse.
 26. **02:44–02:59** — Pompeji erinnert uns: Geschichte handelt nicht nur von Kaisern und Kriegen. Sondern auch von Brot, Straßen, Häusern und den Menschen, die eine Stadt lebendig machten.
 
-### ES-419 — full narration draft
-
-01. **00:00–00:07** — ¿Cómo puede una calle recordar a quienes caminaron por ella?
-02. **00:07–00:13** — En el sur de Italia, una ciudad antigua conserva una respuesta extraordinaria.
-03. **00:13–00:18** — Se llama Pompeya. Y su historia comienza con la vida.
-04. **00:18–00:25** — Antes del desastre, Pompeya era una activa ciudad romana.
-05. **00:25–00:32** — Sus calles conectaban casas, tiendas, santuarios y espacios públicos.
-06. **00:32–00:39** — En el foro, los asuntos cívicos y los rituales religiosos marcaban la vida pública.
-07. **00:39–00:46** — Las fuentes y los sistemas de agua sostenían las rutinas diarias.
-08. **00:46–00:53** — En las panaderías, molinos de piedra y hornos alimentaban a la ciudad.
-09. **00:53–01:00** — Algunas casas ricas tenían jardines, pinturas murales y espacios cuidadosamente diseñados.
-10. **01:00–01:07** — Sus pinturas conservadas revelan gustos, estatus e imaginación.
-11. **01:07–01:14** — Los baños públicos también eran lugares de conversación y encuentro.
-12. **01:14–01:21** — Pero la sociedad romana era desigual; su prosperidad dependía de muchos tipos de trabajo.
-13. **01:21–01:28** — Sobre la ciudad se alzaba el Vesubio, un volcán con un futuro violento.
-14. **01:28–01:35** — En el año setenta y nueve, una erupción lanzó ceniza y piedra pómez al cielo.
-15. **01:35–01:42** — El material volcánico se acumuló, dañó techos y bloqueó rutas de escape.
-16. **01:42–01:49** — Los habitantes enfrentaron condiciones cada vez más peligrosas e inciertas.
-17. **01:49–01:56** — Después, corrientes piroclásticas mortales atravesaron la región.
-18. **01:56–02:03** — La ciudad quedó sepultada, pero no desapareció por completo.
-19. **02:03–02:04** — [SILENCE — sound design only]
-20. **02:04–02:10** — Casi dos mil años después, sus calles volverían a contar historias.
-21. **02:10–02:16** — No por leyendas, sino gracias a la arqueología y la evidencia material.
-22. **02:16–02:23** — Las excavaciones revelaron viviendas, talleres, inscripciones y objetos cotidianos.
-23. **02:23–02:30** — Cada hallazgo ayuda a comprender vidas comunes y complejas.
-24. **02:30–02:37** — Conservar Pompeya sigue siendo una responsabilidad permanente.
-25. **02:37–02:44** — La tragedia acabó con innumerables vidas, pero dejó un testimonio excepcional.
-26. **02:44–02:59** — Pompeya nos recuerda que la historia no es solo de emperadores y guerras. También es de pan, calles, hogares y personas que dieron vida a una ciudad.
-
-### PT-BR — full narration draft
-
-01. **00:00–00:07** — Como uma rua pode se lembrar das pessoas que passaram por ela?
-02. **00:07–00:13** — No sul da Itália, uma cidade antiga guarda uma resposta extraordinária.
-03. **00:13–00:18** — Seu nome é Pompeia. E sua história começa com a vida.
-04. **00:18–00:25** — Antes do desastre, Pompeia era uma cidade romana vibrante.
-05. **00:25–00:32** — Suas ruas ligavam casas, lojas, santuários e espaços públicos.
-06. **00:32–00:39** — No fórum, assuntos cívicos e rituais religiosos moldavam a vida pública.
-07. **00:39–00:46** — Fontes e sistemas de água sustentavam a rotina cotidiana.
-08. **00:46–00:53** — Nas padarias, moinhos de pedra e fornos ajudavam a alimentar a cidade.
-09. **00:53–01:00** — Algumas casas ricas tinham jardins, pinturas murais e ambientes planejados.
-10. **01:00–01:07** — As pinturas preservadas revelam gostos, posição social e imaginação.
-11. **01:07–01:14** — Os banhos públicos também eram espaços de conversa e convivência.
-12. **01:14–01:21** — Mas a sociedade romana era desigual; sua prosperidade dependia de muitos tipos de trabalho.
-13. **01:21–01:28** — Acima da cidade erguia-se o Vesúvio, um vulcão com um futuro violento.
-14. **01:28–01:35** — No ano setenta e nove, uma erupção lançou cinzas e pedra-pomes ao céu.
-15. **01:35–01:42** — O material vulcânico se acumulou, danificou telhados e bloqueou saídas.
-16. **01:42–01:49** — Os moradores enfrentaram condições cada vez mais perigosas e incertas.
-17. **01:49–01:56** — Depois, correntes piroclásticas mortais atingiram a região.
-18. **01:56–02:03** — A cidade foi soterrada, mas não desapareceu completamente.
-19. **02:03–02:04** — [SILENCE — sound design only]
-20. **02:04–02:10** — Quase dois mil anos depois, suas ruas voltariam a contar histórias.
-21. **02:10–02:16** — Não por lendas, mas pela arqueologia e pelas evidências materiais.
-22. **02:16–02:23** — Escavações revelaram casas, oficinas, inscrições e objetos do cotidiano.
-23. **02:23–02:30** — Cada descoberta ajuda a compreender vidas comuns e complexas.
-24. **02:30–02:37** — Preservar Pompeia continua sendo uma responsabilidade permanente.
-25. **02:37–02:44** — O desastre tirou inúmeras vidas, mas deixou registros raros de seu mundo.
-26. **02:44–02:59** — Pompeia nos lembra: a história não é só de imperadores e guerras. É também de pão, ruas, lares e pessoas que deram vida a uma cidade.
-
 ### RU-RU — full narration draft
 
 01. **00:00–00:07** — Как улица может помнить людей, которые когда-то по ней ходили?
@@ -282,18 +226,16 @@ Each numbered brief is a standalone image/video-generation instruction; do not s
 26. **02:44–02:59** — Помпеи напоминают: история — это не только императоры и войны. Это ещё хлеб, улицы, дома и люди, благодаря которым жил город.
 
 ## Localization, typography, and subtitles
-Use EN-US narration for EN; Mandarin Putonghua for ZH-CN with simplified Hanzi; Standard German for DE-DE; neutral Latin American Spanish (no Spain-only vocabulary) for ES-419; native Brazilian Portuguese for PT-BR; natural standard Russian for RU-RU. Localize `Pompeii` appropriately (Pompeii / 庞贝 / Pompeji / Pompeya / Pompeia / Помпеи). Pronounce Vesuvius in each language naturally. Use professional native review and a second QA pass. Subtitle source is the approved native script; deliver `subtitles/<locale>.srt` and `.vtt`, with reading-speed QA and timestamp checks. Use font families with commercial licenses and full glyph support; test Chinese and Cyrillic. Type: restrained off-white with subtle shadow, no huge all-caps walls; safe areas top >= 220 px and bottom >= 320 px; keep subtitles inside x=90..990. Reconstruction label must be translated and visible on all historically reconstructed scenes; labels should be tasteful and never obstruct the subject. Use separate language-specific text overlays, not baked into original imagery.
+Use EN-US narration for EN; Mandarin Putonghua for ZH-CN with simplified Hanzi; Standard German for DE-DE; natural standard Russian for RU-RU. Localize `Pompeii` appropriately (Pompeii / 庞贝 / Pompeji / Помпеи). Pronounce Vesuvius in each language naturally. Use professional native review and a second QA pass. Subtitle source is the approved native script; deliver `subtitles/<locale>.srt` and `.vtt`, with reading-speed QA and timestamp checks. Use font families with commercial licenses and full glyph support; test Chinese and Cyrillic. Type: restrained off-white with subtle shadow, no huge all-caps walls; safe areas top >= 220 px and bottom >= 320 px; keep subtitles inside x=90..990. Reconstruction label must be translated and visible on all historically reconstructed scenes; labels should be tasteful and never obstruct the subject. Use separate language-specific text overlays, not baked into original imagery.
 
 ## Sound and music design
 Commission/generate **original** music or use tracks with independently verified licenses for commercial YouTube distribution and derivative synchronization, including monetization and all territories. Keep composer/model provenance, agreements, license PDFs, and stems. No unlicensed famous film score, sampled soundtrack, or borrowed audio from online clips. Sonic arc: shots 1–3 stone footsteps, wind and an emerging town; shot 4 first reveal original orchestral swell; shots 5–12 restrained human ambience (non-linguistic crowd murmur, millstone, water, bath); shots 13–18 increasing low-frequency tension and credible eruption ambience, no screams as spectacle; shot 19 one-second near-silence; shots 20–21 second climax with evolving harmonic lift; shots 22–26 reflective closing motif. Dialogue always intelligible. Mix to sensible web loudness, true peak <= -1 dBTP; avoid pumping, harsh transient peaks and music overpowering VO. Record each locale independently, with no cross-language phoneme reuse.
 
-## Thumbnail prompts — six independent localized versions
-Create six original 1080×1920 thumbnails with one shared visual concept: **a diagonal visual split between a living reconstructed Roman street and the excavated street today, Vesuvius faintly on the horizon, warm terracotta to cool ash palette, natural scale, no graphic disaster**. Do not use stock or a photo as a base. Maintain 9:16 subject legibility on a phone and no tiny unreadable text. Overlay one localized headline (typeset separately, not AI-generated in the pixels):
+## Thumbnail prompts — four independent localized versions
+Create four original 1080×1920 thumbnails with one shared visual concept: **a diagonal visual split between a living reconstructed Roman street and the excavated street today, Vesuvius faintly on the horizon, warm terracotta to cool ash palette, natural scale, no graphic disaster**. Do not use stock or a photo as a base. Maintain 9:16 subject legibility on a phone and no tiny unreadable text. Overlay one localized headline (typeset separately, not AI-generated in the pixels):
 - EN: `POMPEII: BEFORE THE ASH`
 - ZH-CN: `庞贝：火山灰降临之前`
 - DE-DE: `POMPEJI: VOR DER ASCHE`
-- ES-419: `POMPEYA: ANTES DE LA CENIZA`
-- PT-BR: `POMPEIA: ANTES DAS CINZAS`
 - RU-RU: `ПОМПЕИ: ДО ПЕПЛА`
 For each locale generate 2 visual variations, test 160px-wide legibility, inspect characters manually, and retain original editable typography layers.
 
@@ -321,20 +263,6 @@ Tags: `Pompeji, Vesuv, Römer, Archäologie, antike Stadt, Italien, Geschichte, 
 Hashtags: `#Pompeji #Archäologie #AntikesRom #Geschichte`
 Pinned: `Welches Detail des Alltags in Pompeji hat dich am meisten überrascht? Unsere Rekonstruktionen bleiben Interpretationen.`
 
-**ES-419**
-Title: `Pompeya: La ciudad detenida en el tiempo | Ciudades perdidas Ep. 65`
-Description: `Recorre la antigua Pompeya antes de la erupción del Vesubio en el año 79. Descubre su foro, panaderías, casas pintadas y las huellas arqueológicas que aún se conservan. Las escenas históricas son reconstrucciones originales con IA, no imágenes documentales reales. Consulta las fuentes y los créditos abajo.`
-Tags: `Pompeya, Vesubio, Roma antigua, arqueología, ciudades antiguas, Italia, historia, documental corto`
-Hashtags: `#Pompeya #Arqueología #RomaAntigua #Historia`
-Pinned: `¿Qué detalle de la vida cotidiana en Pompeya te sorprendió más? Las reconstrucciones históricas son interpretaciones.`
-
-**PT-BR**
-Title: `Pompeia: A cidade congelada no tempo | Cidades Perdidas Ep. 65`
-Description: `Explore a antiga Pompeia antes da erupção do Vesúvio no ano 79. Conheça o fórum, as padarias, as casas decoradas e os vestígios arqueológicos preservados. As cenas históricas são reconstruções originais com IA, não imagens documentais reais. Fontes e créditos estão abaixo.`
-Tags: `Pompeia, Vesúvio, Roma Antiga, arqueologia, cidades antigas, Itália, história, documentário curto`
-Hashtags: `#Pompeia #Arqueologia #RomaAntiga #História`
-Pinned: `Qual detalhe do cotidiano em Pompeia mais surpreendeu você? As reconstruções são interpretações baseadas em evidências.`
-
 **RU-RU**
 Title: `Помпеи: Город, остановленный временем | Затерянные города, эп. 65`
 Description: `Пройдите по улицам древних Помпей до извержения Везувия в 79 году. Узнайте о форуме, пекарнях, расписных домах и сохранившихся археологических свидетельствах. Исторические сцены — оригинальные реконструкции с помощью ИИ, а не подлинная кинохроника. Источники и титры указаны ниже.`
@@ -347,7 +275,7 @@ Repository layout:
 ```
 Episode_65_Pompeii/
   research/claim_register.csv
-  scripts/{EN,ZH-CN,DE-DE,ES-419,PT-BR,RU-RU}.md
+  scripts/{EN,ZH-CN,DE-DE,RU-RU}.md
   visual_prompts/shot_01.md ... shot_26.md
   assets/ai_stills/shot_XX/ ; assets/ai_motion/shot_XX/
   assets/audio/music/ ; assets/audio/foley/ ; assets/audio/voice/<locale>/
@@ -358,22 +286,22 @@ Episode_65_Pompeii/
   exports/E65_Pompeii_<locale>_179s_1080x1920_30fps.mp4
   qa/technical.json ; qa/historical_review.md ; qa/localization_review.md
 ```
-Generate all six exports independently (no English voice plus foreign captions). Suggested FFmpeg output: H.264 high profile, yuv420p, 1080×1920, CFR 30, AAC 48kHz stereo, +faststart, 179s exactly; validate decoded frames = 5370, stream duration and container duration = 179.000 (allow only encoding time-base rounding, not extra frames). Audio sample target 8,592,000 at 48kHz. No black tail, freeze tail, missing frames, duplicated transitions, text clipping, drifting lip-sync, or malformed Unicode. For each shot use frame-accurate edit points `start_frame=seconds*30` and `end_frame_exclusive=seconds*30` from grid. Verify with ffprobe and a decoded-frame count, not metadata alone.
+Generate all four exports independently (no English voice plus foreign captions). Suggested FFmpeg output: H.264 high profile, yuv420p, 1080×1920, CFR 30, AAC 48kHz stereo, +faststart, 179s exactly; validate decoded frames = 5370, stream duration and container duration = 179.000 (allow only encoding time-base rounding, not extra frames). Audio sample target 8,592,000 at 48kHz. No black tail, freeze tail, missing frames, duplicated transitions, text clipping, drifting lip-sync, or malformed Unicode. For each shot use frame-accurate edit points `start_frame=seconds*30` and `end_frame_exclusive=seconds*30` from grid. Verify with ffprobe and a decoded-frame count, not metadata alone.
 
 ## Provenance and rights
 Log for **every** still, motion clip, music cue, foley effect, font, and VO: creator/model/service, version, prompt or source description, generation date, asset hash, rights/license basis, modifications, approval, and final file paths. Confirm service terms permit intended commercial YouTube use; AI generation alone does not guarantee freedom from infringement or other rights issues. Do not ingest protected photos as reference inputs unless authorized; use textual architecture research and factual site plans instead. Human editors must reject outputs closely imitating protected artwork or contemporary photos. No stock, webcam, photo download, archival documentary footage, or copyrighted clip may enter exports.
 
 ## Acceptance criteria and mandatory blockers
-1. Six unique localized video files exist; all have 179s / 5370 decoded frames / 1080×1920 / CFR 30fps.
+1. Four unique localized video files exist; all have 179s / 5370 decoded frames / 1080×1920 / CFR 30fps.
 2. Every export uses exactly 26 shots, exact in/out frame indices, first reveal at 540–749, second climax at 3720–4079.
-3. Six VO performances reviewed by native speakers; language-specific SRT/VTT checked for timing, readability and typography; one-second silence preserved at 02:03–02:04.
+3. Four VO performances reviewed by native speakers; language-specific SRT/VTT checked for timing, readability and typography; one-second silence preserved at 02:03–02:04.
 4. All visuals originally AI-generated; provenance manifests complete and commercial-use rights checked.
 5. Historic city, period dress, architectural details, eruption hazards and present-day ruins approved by historian/archaeology reviewer. Explicitly mark reconstructions and do not imply certainty where evidence is limited.
-6. All six thumbnail files and six localized metadata packages exist and have been copyedited.
+6. All four thumbnail files and four localized metadata packages exist and have been copyedited.
 7. Original/licensed music and SFX, no unauthorized audio or visual sources; licenses recorded.
 8. No graphic suffering, misleading spectacle, unsupported factual claims, or modern elements in ancient scenes.
 9. Final visual/audio review on phone-sized playback; subtitles, color, compression, frame continuity, and music/VO balance pass.
 10. Deliver a QA report with pass/fail evidence per locale, hashes, and a final manifest. **If any hard criterion fails, do not claim production complete.**
 
 ## Execute autonomously
-First research and fact-check; then finalize shot prompts and native-language scripts; generate and approve original imagery; animate; record/edit VO; compose/license music and foley; create localizations; render six exports; run automated and human QA; deliver the project and final evidence. Where tools or services are unavailable, report the exact blocker rather than inventing outputs. Maintain the established documentary polish, with empathy and historical rigor. This premiere sets the visual and ethical standard for Season 7.
+First research and fact-check; then finalize shot prompts and native-language scripts; generate and approve original imagery; animate; record/edit VO; compose/license music and foley; create localizations; render four exports; run automated and human QA; deliver the project and final evidence. Where tools or services are unavailable, report the exact blocker rather than inventing outputs. Maintain the established documentary polish, with empathy and historical rigor. This premiere sets the visual and ethical standard for Season 7.

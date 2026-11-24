@@ -1,16 +1,18 @@
 # Episode 72 — Mohenjo-daro: The Ancient City of Ingenious Urban Planning
 
+**Mandatory locale allowlist:** EN (en-US), ZH-CN (ZH), DE-DE (DE), RU-RU (RU) only. This overrides inherited pipeline settings. Generate and validate exactly four localized deliverable sets; do not create other locales. Preserve existing files and published videos.
+
 ## Complete detailed Codex master production prompt | Season 7 — Lost Cities & Ancient Civilizations
 
 **Chinese title:** 摩亨佐-达罗：印度河文明的城市奇迹  
 **Location:** Archaeological Ruins at Moenjodaro, Sindh, Pakistan  
 **Codex:** GPT-6.2 Sol, High reasoning  
-**Output:** Six separately localized original AI-generated YouTube Shorts: EN, ZH-CN, DE-DE, ES-419, PT-BR, RU-RU.  
+**Output:** Four separately localized original AI-generated YouTube Shorts: EN, ZH-CN, DE-DE, RU-RU.  
 **Status:** Creative production blueprint; historical claims and language drafts require source/native-speaker review before release.
 
 ## 1. Absolute production contract
 
-- Produce SIX separately rendered and separately narrated videos, not a multilingual compilation.
+- Produce FOUR separately rendered and separately narrated videos, not a multilingual compilation.
 
 - Each is exactly 179.000 seconds, 1080×1920, constant 30 fps, exactly 5,370 decoded video frames; deliver MP4 H.264 and AAC 48 kHz.
 
@@ -28,7 +30,7 @@
 
 - No generic exoticizing music or invented authentic Indus language. Treat living South Asian communities respectfully.
 
-- Deliver six voiceover files, subtitle sets, six thumbnails, six localized metadata kits, 26 source prompts, provenance, archaeological claim ledger, final QA and render logs.
+- Deliver four voiceover files, subtitle sets, four thumbnails, four localized metadata kits, 26 source prompts, provenance, archaeological claim ledger, final QA and render logs.
 
 ## 2. Mandatory research, archaeological uncertainty and source protocol
 
@@ -465,7 +467,7 @@
 
 ## 7. Complete five additional localized narration drafts
 
-All six scripts are first-pass creative drafts; native-language reviewers must refine grammar, pronunciation, factual nuance and delivery within exact shot windows. Do not slow or time-stretch unnaturally.
+All four scripts are first-pass creative drafts; native-language reviewers must refine grammar, pronunciation, factual nuance and delivery within exact shot windows. Do not slow or time-stretch unnaturally.
 
 ### ZH-CN — all 26 narration segments
 
@@ -575,114 +577,6 @@ All six scripts are first-pass creative drafts; native-language reviewers must r
 
 **26 [02:52–02:59]:** Mohenjo-Daro zeigt, wie Erfindungsgeist Worte überdauern kann.
 
-### ES-419 — all 26 narration segments
-
-**01 [00:00–00:06]:** En las llanuras de Sind, antiguos ladrillos conservan una historia extraordinaria.
-
-**02 [00:06–00:12]:** Hace más de cuatro mil años floreció aquí una gran ciudad.
-
-**03 [00:12–00:18]:** Sus calles y desagües revelan una notable planificación urbana.
-
-**04 [00:18–00:25]:** Imaginemos Mohenjo-daro lleno de patios, pozos y callejones.
-
-**05 [00:25–00:32]:** Pertenecía a la extensa civilización del Indo.
-
-**06 [00:32–00:39]:** Su apogeo ocurrió aproximadamente entre 2600 y 1900 antes de nuestra era.
-
-**07 [00:39–00:46]:** Sus constructores utilizaron ladrillos cocidos de medidas consistentes.
-
-**08 [00:46–00:53]:** Los barrios seguían calles y pasajes cuidadosamente organizados.
-
-**09 [00:53–01:00]:** Las viviendas y los patios formaban la vida cotidiana.
-
-**10 [01:00–01:07]:** El Gran Baño es uno de sus vestigios más extraordinarios.
-
-**11 [01:07–01:14]:** Su construcción demuestra una ingeniería hidráulica avanzada.
-
-**12 [01:14–01:21]:** Pero su función exacta sigue siendo debatida.
-
-**13 [01:21–01:28]:** Los pozos abastecían de agua a parte de la ciudad.
-
-**14 [01:28–01:35]:** Los desagües cubiertos conducían aguas residuales por sus calles.
-
-**15 [01:35–01:42]:** Muchos edificios tenían instalaciones para lavarse.
-
-**16 [01:42–01:49]:** Los artesanos elaboraban cuentas, cerámica y otros objetos.
-
-**17 [01:49–01:56]:** Pesas y hallazgos revelan conexiones comerciales lejanas.
-
-**18 [01:56–02:03]:** Pequeños sellos conservan signos de una escritura aún sin descifrar.
-
-**19 [02:03–02:10]:** Los ladrillos sobrevivientes nos invitan a imaginar su esplendor.
-
-**20 [02:10–02:17]:** Cuatro mil años pasan y la ciudad cambia ante nosotros.
-
-**21 [02:17–02:24]:** Todavía desconocemos cómo se gobernaba exactamente.
-
-**22 [02:24–02:31]:** Su declive ocurrió entre cambios complejos en la región.
-
-**23 [02:31–02:38]:** La arqueología sigue descubriendo detalles de esta ciudad.
-
-**24 [02:38–02:45]:** Proteger sus frágiles ladrillos es una tarea urgente.
-
-**25 [02:45–02:52]:** Detrás de su ingeniería hubo familias y trabajadores.
-
-**26 [02:52–02:59]:** Mohenjo-daro demuestra que la innovación puede sobrevivir a las palabras.
-
-### PT-BR — all 26 narration segments
-
-**01 [00:00–00:06]:** Nas planícies de Sindh, tijolos antigos preservam uma história extraordinária.
-
-**02 [00:06–00:12]:** Há mais de quatro mil anos, uma grande cidade prosperava aqui.
-
-**03 [00:12–00:18]:** Ruas e canais de drenagem revelam um planejamento surpreendente.
-
-**04 [00:18–00:25]:** Imagine Mohenjo-daro com pátios, poços e ruas cheias de vida.
-
-**05 [00:25–00:32]:** A cidade fazia parte da vasta civilização do Indo.
-
-**06 [00:32–00:39]:** Seu auge ocorreu aproximadamente entre 2600 e 1900 antes da era comum.
-
-**07 [00:39–00:46]:** Os construtores usavam tijolos cozidos de dimensões consistentes.
-
-**08 [00:46–00:53]:** Os bairros seguiam ruas e vielas cuidadosamente organizadas.
-
-**09 [00:53–01:00]:** Casas e pátios formavam os espaços da vida cotidiana.
-
-**10 [01:00–01:07]:** O Grande Banho está entre os vestígios mais impressionantes.
-
-**11 [01:07–01:14]:** Sua construção revela engenharia hidráulica sofisticada.
-
-**12 [01:14–01:21]:** Mas sua função exata ainda é debatida.
-
-**13 [01:21–01:28]:** Poços forneciam água a partes do assentamento.
-
-**14 [01:28–01:35]:** Drenos cobertos conduziam águas usadas pelas ruas.
-
-**15 [01:35–01:42]:** Muitos edifícios possuíam espaços para lavagem.
-
-**16 [01:42–01:49]:** Artesãos produziam contas, cerâmicas e outros objetos.
-
-**17 [01:49–01:56]:** Pesos e artefatos revelam contatos comerciais distantes.
-
-**18 [01:56–02:03]:** Pequenos selos preservam sinais de uma escrita ainda não decifrada.
-
-**19 [02:03–02:10]:** Os tijolos remanescentes convidam a imaginar a cidade antiga.
-
-**20 [02:10–02:17]:** Quatro mil anos passam, e a cidade se transforma diante de nós.
-
-**21 [02:17–02:24]:** Ainda não sabemos exatamente como ela era governada.
-
-**22 [02:24–02:31]:** Seu declínio envolveu mudanças complexas na região.
-
-**23 [02:31–02:38]:** A arqueologia continua revelando novos detalhes.
-
-**24 [02:38–02:45]:** Proteger os frágeis vestígios de tijolos é urgente.
-
-**25 [02:45–02:52]:** Por trás da engenharia havia famílias e trabalhadores.
-
-**26 [02:52–02:59]:** Mohenjo-daro mostra que a inovação pode sobreviver às palavras.
-
 ### RU-RU — all 26 narration segments
 
 **01 [00:00–00:06]:** На равнинах Синда древние кирпичи хранят удивительную историю.
@@ -745,13 +639,11 @@ All six scripts are first-pass creative drafts; native-language reviewers must r
 
 - DE-DE mandatory historical reconstruction label: **Historische Rekonstruktion**. Display on every speculative past view, particularly 00:18–00:25 and 02:04–02:16.
 
-- ES-419 mandatory historical reconstruction label: **Reconstrucción histórica**. Display on every speculative past view, particularly 00:18–00:25 and 02:04–02:16.
 
-- PT-BR mandatory historical reconstruction label: **Reconstrução histórica**. Display on every speculative past view, particularly 00:18–00:25 and 02:04–02:16.
 
 - RU-RU mandatory historical reconstruction label: **Историческая реконструкция**. Display on every speculative past view, particularly 00:18–00:25 and 02:04–02:16.
 
-- Record six independent native-language VO tracks in WAV 48 kHz, separate SRT and ASS files; align subtitles to actual native speech, no English carryover.
+- Record four independent native-language VO tracks in WAV 48 kHz, separate SRT and ASS files; align subtitles to actual native speech, no English carryover.
 
 - Use fonts with rights clearance and glyph coverage: Noto Sans CJK SC for Chinese, Cyrillic-capable fonts for Russian; do not redistribute font files.
 
@@ -761,7 +653,7 @@ All six scripts are first-pass creative drafts; native-language reviewers must r
 
 - For historical scenes add visible interpretive labels; distinguish source-backed archaeological diagrams from artistic speculation.
 
-## 9. Six distinct localized YouTube publishing kits and thumbnail briefs
+## 9. Four distinct localized YouTube publishing kits and thumbnail briefs
 
 ### EN — localized thumbnail and publishing package
 
@@ -814,40 +706,6 @@ All six scripts are first-pass creative drafts; native-language reviewers must r
 **Pinned comment:** Welche technische Leistung beeindruckt dich am meisten?
 
 
-### ES-419 — localized thumbnail and publishing package
-
-**Thumbnail headline:** MOHENJO-DARO — HACE 4.000 AÑOS
-
-**Unique original AI thumbnail prompt:** Generate an original vertical 9:16 cinematic hero view of the Great Bath with accurate brick geometry and steps, a separate carefully labeled interpretive Bronze Age city backdrop if used; rich warm light, high-contrast readable text-safe space. Do not copy photographs or show the later Buddhist stupa as Bronze Age. Composite native-language headline afterward, no baked-in text.
-
-**YouTube title:** Mohenjo-daro: La increíble ciudad de hace 4.000 años | Ep. 72
-
-**Description:** Explora el Gran Baño, sus calles, pozos y sistemas de drenaje. Las reconstrucciones históricas están identificadas. Season 7 · Episode 72 · Original AI-generated visuals; archaeology and interpretive reconstructions are distinguished.
-
-**Hashtags:** #MohenjoDaro #IndusCivilization #AncientCities #Archaeology #HistoryShorts
-
-**Tags:** Mohenjo-daro, Moenjodaro, Indus civilization, Great Bath, ancient drainage, Harappan, Bronze Age, archaeology, Pakistan, ancient urban planning; adapt native-language search terms.
-
-**Pinned comment:** ¿Qué logro de ingeniería antigua te sorprende más?
-
-
-### PT-BR — localized thumbnail and publishing package
-
-**Thumbnail headline:** MOHENJO-DARO — HÁ 4 MIL ANOS
-
-**Unique original AI thumbnail prompt:** Generate an original vertical 9:16 cinematic hero view of the Great Bath with accurate brick geometry and steps, a separate carefully labeled interpretive Bronze Age city backdrop if used; rich warm light, high-contrast readable text-safe space. Do not copy photographs or show the later Buddhist stupa as Bronze Age. Composite native-language headline afterward, no baked-in text.
-
-**YouTube title:** Mohenjo-daro: A cidade genial de 4 mil anos | Ep. 72
-
-**Description:** Conheça o Grande Banho, ruas, poços e drenagem da civilização do Indo. Reconstruções históricas estão identificadas. Season 7 · Episode 72 · Original AI-generated visuals; archaeology and interpretive reconstructions are distinguished.
-
-**Hashtags:** #MohenjoDaro #IndusCivilization #AncientCities #Archaeology #HistoryShorts
-
-**Tags:** Mohenjo-daro, Moenjodaro, Indus civilization, Great Bath, ancient drainage, Harappan, Bronze Age, archaeology, Pakistan, ancient urban planning; adapt native-language search terms.
-
-**Pinned comment:** Qual solução de engenharia antiga mais surpreendeu você?
-
-
 ### RU-RU — localized thumbnail and publishing package
 
 **Thumbnail headline:** МОХЕНДЖО-ДАРО — 4 000 ЛЕТ НАЗАД
@@ -874,7 +732,7 @@ Episode_72_Mohenjo_daro/
   prompts/shot_01.md ... shot_26.md
   assets/shot_01/ ... shot_26/
   audio/original_score.wav, music_rights.md, sfx_rights.csv
-  locales/EN/ ZH-CN/ DE-DE/ ES-419/ PT-BR/ RU-RU/
+  locales/EN/ ZH-CN/ DE-DE/ RU-RU/
     narration_script.md, narration.wav, subtitles.srt, captions.ass
     thumbnail.png, publishing_kit.md, pinned_comment.txt
     Episode_72_Mohenjo_daro_<LOCALE>_179s_1080x1920.mp4
@@ -893,17 +751,17 @@ Episode_72_Mohenjo_daro/
 
 - **Gate C: generate 26 independent original AI visual sets, with rigorous site, brick, waterworks, chronology and stupa-exclusion QA.**
 
-- **Gate D: six native-language script reviews, six voice recordings, subtitle timing and cultural/technical checks.**
+- **Gate D: four native-language script reviews, four voice recordings, subtitle timing and cultural/technical checks.**
 
 - **Gate E: compose or license original score and SFX, mix each language separately and composite reconstruction labels.**
 
-- **Gate F: render six independent MP4 files 1080×1920, 30 fps, exactly 5,370 frames and 179.000 seconds.**
+- **Gate F: render four independent MP4 files 1080×1920, 30 fps, exactly 5,370 frames and 179.000 seconds.**
 
 - **Gate G: ffprobe and manual QA; verify every historical label, language, thumbnail, rights manifest, audio tail and file deliverable.**
 
 ## 12. Strict acceptance tests and red flags
 
-- Exactly six final videos, six narration WAVs, six SRT/ASS sets, six thumbnails, six publishing kits, all 26 original AI shot sets and complete rights/source records.
+- Exactly four final videos, four narration WAVs, four SRT/ASS sets, four thumbnails, four publishing kits, all 26 original AI shot sets and complete rights/source records.
 
 - Exactly 5,370 decoded frames per video, 30fps CFR, 1080×1920, 179-second timeline, no freeze, glitch or black frame tail.
 
@@ -917,7 +775,7 @@ Episode_72_Mohenjo_daro/
 
 - Drainage and water diagrams based on site-specific archaeology, not modern pipes or impossible hydraulics.
 
-- All historic recreations visibly labeled in the correct local language; all six scripts approved by native editors.
+- All historic recreations visibly labeled in the correct local language; all four scripts approved by native editors.
 
 - No stock footage, scraped images, real-photo reuse, copyrighted footage, unlicensed music, fonts or missing provenance.
 
@@ -925,4 +783,4 @@ Episode_72_Mohenjo_daro/
 
 ## 13. Final Codex instruction
 
-Execute the complete workflow, not merely an outline. Produce six fully independent native-language 179-second videos with all original AI-generated visuals and a full audit trail. Before release, verify every archaeological assertion and reconstruct only defensible details; clearly label uncertainty. If a required capability is unavailable, explain exact blockers and provide complete verified preparatory artifacts instead of falsely claiming completion. Return final paths, ffprobe frame counts, language sign-offs, research citations and rights records. Next episode: Episode 73 — Hampi, India.
+Execute the complete workflow, not merely an outline. Produce four fully independent native-language 179-second videos with all original AI-generated visuals and a full audit trail. Before release, verify every archaeological assertion and reconstruct only defensible details; clearly label uncertainty. If a required capability is unavailable, explain exact blockers and provide complete verified preparatory artifacts instead of falsely claiming completion. Return final paths, ffprobe frame counts, language sign-offs, research citations and rights records. Next episode: Episode 73 — Hampi, India.

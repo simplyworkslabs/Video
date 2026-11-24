@@ -1,12 +1,14 @@
 # CODEX MASTER PRODUCTION PROMPT — EPISODE 54
+
+**Authoritative locale allowlist (revised):** EN (English), ZH (Simplified Chinese, zh-CN), DE (German, de-DE), RU (Russian, ru-RU). Use existing filename conventions for these four locales only. This overrides inherited pipeline locale defaults. Generate exactly four localized deliverable sets; do not create additional locales. Preserve existing historical outputs and published videos; do not delete them. Validate the locale set before generation and again in the final delivery manifest. The original six-act structure and episode-specific 26-shot timeline remain unchanged.
 ## Season 6 — Architectural Icons of the World
 ### Alhambra, Granada, Spain | The Palace Where Geometry Becomes Poetry
 ### 阿尔罕布拉宫：当几何化为诗篇
 
-**ROLE:** You are the lead researcher, documentary writer, historical architectural art director, AI image-generation supervisor, animation editor, six-language localization producer, sound designer, rights reviewer, and QA engineer. Execute the production using the existing project pipeline. Do not pretend unavailable capabilities or completed renders. **Codex target:** GPT-6.2 Sol, High reasoning effort.
+**ROLE:** You are the lead researcher, documentary writer, historical architectural art director, AI image-generation supervisor, animation editor, four-language localization producer, sound designer, rights reviewer, and QA engineer. Execute the production using the existing project pipeline. Do not pretend unavailable capabilities or completed renders. **Codex target:** GPT-6.2 Sol, High reasoning effort.
 
 ## 1. Mission and non-negotiable output
-Produce SIX independent native-quality YouTube Shorts: EN, ZH-CN, DE-DE, ES-419, PT-BR, RU-RU. Every video **179.000 seconds**, **1080×1920 vertical**, **constant 30 fps**, **exactly 5,370 frames**, H.264/yuv420p/AAC MP4. One shared, originally AI-generated 26-shot visual master; independent native narration, SRT, on-screen text, thumbnail, metadata and audio mix for each language. No stock, webcams, downloaded photographs, film clips, or copied archival images as final visuals. No persistent AI labels or watermarks. Follow platform synthetic-content disclosure policies and verify commercial-use rights. All claims and historical reconstructions require research review.
+Produce FOUR independent native-quality YouTube Shorts: EN, ZH-CN, DE-DE, RU-RU. Every video **179.000 seconds**, **1080×1920 vertical**, **constant 30 fps**, **exactly 5,370 frames**, H.264/yuv420p/AAC MP4. One shared, originally AI-generated 26-shot visual master; independent native narration, SRT, on-screen text, thumbnail, metadata and audio mix for each language. No stock, webcams, downloaded photographs, film clips, or copied archival images as final visuals. No persistent AI labels or watermarks. Follow platform synthetic-content disclosure policies and verify commercial-use rights. All claims and historical reconstructions require research review.
 
 **Narrative question:** How did the Nasrid rulers and generations of artisans turn a fortified hilltop into an architectural world of geometry, poetry, and flowing water?
 
@@ -181,7 +183,7 @@ Every prompt below is a starting prompt to be adapted to the approved architectu
 **Motion:** Very slow retreat and hold. Maintain structural stability, no object morphing. **Narrative purpose:** Emotional conclusion.
 **Audio:** Natural water/wind/footsteps or subtle score as context allows; no fabricated archival sound claims. **QA:** Confirm geometry, chronology, continuity and rights before acceptance.
 
-## 6. Six full narration drafts (native editorial drafts, NOT timing-certified)
+## 6. Four full narration drafts (native editorial drafts, NOT timing-certified)
 These scripts are substantive complete drafts across all six acts. They MUST be independently edited, fact-checked, recorded and measured against their act windows. If a script runs long, cut text instead of speeding TTS or clipping speech. Preserve breathing room for the first and second reveals. Do not assert native human review unless it occurred. Use punctuation and natural phrasing appropriate to each language.
 
 ### EN — complete six-part draft
@@ -280,70 +282,6 @@ Die Alhambra blieb von der Geschichte nicht unberührt. Im Jahr 1492 wechselte d
 Jahrhunderte sind vergangen, und Granada hat sich verändert. Doch die Alhambra lädt uns noch immer ein, innezuhalten und genauer hinzusehen. Ihr Wunder liegt nicht nur in mächtigen Mauern, sondern auch im kleinsten Detail – und im leisen Klang des Wassers.
 
 
-### ES — complete six-part draft
-
-**Part 1 (00:00–00:03)**
-
-¿Puede un palacio convertir la geometría en poesía?
-
-
-**Part 2 (00:03–00:18)**
-
-Sobre Granada, una fortaleza esconde un mundo extraordinario. Detrás de sus murallas hay patios con agua, delicados relieves y una artesanía sorprendente. Esta es la Alhambra. ¿Cómo se convirtió una colina fortificada en uno de los lugares más poéticos de la arquitectura?
-
-
-**Part 3 (00:18–01:10)**
-
-La Alhambra no es un solo palacio. Es un conjunto de fortificaciones, residencias reales y jardines que evolucionó durante siglos. Sus palacios más célebres florecieron bajo la dinastía nazarí, en la Granada medieval. En el Patio de los Arrayanes, un estanque tranquilo refleja las arcadas y la Torre de Comares. En el interior, el yeso tallado, los azulejos geométricos y los techos de madera convierten las superficies en patrones de gran precisión. El Salón de Embajadores muestra la ambición de la arquitectura palaciega. El agua recorre canales y patios, ayuda a refrescar los espacios y transforma la luz. En cada rincón, la arquitectura nos invita a mirar con más atención.
-
-
-**Part 4 (01:10–01:40)**
-
-Estos espacios fueron creados por personas de enorme habilidad. Diseñadores, artesanos del yeso, ceramistas, carpinteros y constructores transformaron medidas precisas en belleza. Las inscripciones árabes y los motivos ornamentales tenían significado; no eran solo decoración. Los jardines y sistemas de agua también exigían conocimiento, mantenimiento y cuidados a lo largo de generaciones. La Alhambra fue un centro de poder, pero también un lugar habitado.
-
-
-**Part 5 (01:40–02:45)**
-
-La Alhambra nunca estuvo fuera de la historia. En 1492 cambió el poder en Granada, y los gobernantes posteriores modificaron partes del conjunto. La conservación también ha influido en lo que vemos hoy. Sin embargo, muchos espacios nazaríes conservan una visión arquitectónica extraordinaria. Mira hacia las bóvedas de mocárabes: innumerables formas pequeñas crean un patrón tridimensional lleno de luz. Ahora atravesemos la columnata. Ante nosotros aparece el Patio de los Leones. Doce leones de mármol sostienen la fuente central, rodeada de columnas esbeltas. Geometría, agua, sombra y artesanía se encuentran en un solo espacio inolvidable. Más allá, los jardines del Generalife ofrecen otro ritmo de canales, plantas y luz. Aquí, la arquitectura dialoga con la naturaleza.
-
-
-**Part 6 (02:45–02:59)**
-
-Han pasado siglos, y Granada ha cambiado. Pero la Alhambra todavía nos invita a detenernos y observar. Su maravilla no está solo en sus grandes murallas, sino también en los detalles más pequeños y en el sonido tranquilo del agua.
-
-
-### PT — complete six-part draft
-
-**Part 1 (00:00–00:03)**
-
-Um palácio pode transformar geometria em poesia?
-
-
-**Part 2 (00:03–00:18)**
-
-No alto de Granada, uma fortaleza esconde um mundo extraordinário. Atrás das muralhas, há pátios com água, entalhes delicados e um trabalho artesanal impressionante. Esta é a Alhambra. Como uma colina fortificada se tornou um dos lugares mais poéticos da arquitetura?
-
-
-**Part 3 (00:18–01:10)**
-
-A Alhambra não é um único palácio. É um conjunto de fortificações, residências reais e jardins que se desenvolveu ao longo de séculos. Seus palácios mais famosos floresceram sob os governantes nasridas da Granada medieval. No Pátio das Murtas, um espelho d’água reflete as arcadas e a Torre de Comares. Dentro dos palácios, estuques esculpidos, azulejos geométricos e tetos de madeira transformam superfícies em padrões de grande precisão. O Salão dos Embaixadores revela a ambição da arquitetura da corte. A água percorre canais e pátios, ajuda a refrescar os espaços e modifica a experiência da luz. Cada detalhe convida a olhar com atenção.
-
-
-**Part 4 (01:10–01:40)**
-
-Esses espaços nasceram do trabalho de pessoas habilidosas. Projetistas, artesãos do estuque, ceramistas, carpinteiros e construtores transformaram medidas cuidadosas em beleza. Inscrições árabes e padrões ornamentais carregavam significados; não eram apenas decoração. Jardins e sistemas hidráulicos também exigiam conhecimento, manutenção e cuidado por gerações. A Alhambra foi um centro de poder e um lugar de vida cotidiana.
-
-
-**Part 5 (01:40–02:45)**
-
-A Alhambra nunca esteve fora da história. Em 1492, o poder em Granada mudou de mãos, e governantes posteriores alteraram partes do conjunto. A conservação também influencia o que vemos hoje. Ainda assim, muitos espaços nasridas preservam uma visão arquitetônica extraordinária. Olhe para as abóbadas de muqarnas: inúmeras pequenas formas criam um padrão tridimensional iluminado. Agora atravesse a colunata. O Pátio dos Leões se revela. Doze leões de mármore sustentam a fonte central, cercada por colunas delicadas. Geometria, água, sombra e artesanato se encontram em um espaço inesquecível. Além dos palácios, os jardins do Generalife oferecem outro ritmo de canais, plantas e luz. Aqui, a arquitetura trabalha em harmonia com a natureza.
-
-
-**Part 6 (02:45–02:59)**
-
-Séculos se passaram, e Granada mudou. Mas a Alhambra ainda nos convida a desacelerar e observar. Sua beleza duradoura não está apenas nas grandes muralhas, mas nos menores detalhes e no som suave da água.
-
-
 ### RU — complete six-part draft
 
 **Part 1 (00:00–00:03)**
@@ -376,7 +314,7 @@ Séculos se passaram, e Granada mudou. Mas a Alhambra ainda nos convida a desace
 Прошли столетия, и Гранада изменилась. Но Альгамбра по-прежнему приглашает нас замедлиться и всмотреться. Её чудо не только в мощных стенах, но и в мельчайших деталях — и в тихом звуке воды.
 
 ## 7. Localization and narration execution
-For each language, do native editorial pass; verify transliteration and pronunciation of Alhambra, Nasrid, Granada, Comares, Generalife, Alcazaba, muqarnas, Court of the Lions, Court of the Myrtles. Measure synthesized narration by segment; rewrite to fit exact segment windows with pauses. Keep music prominent during shots 05, 20, 21, 26. Provide a per-language timing report with actual measured durations, not estimated word counts. No artificial speedup or cutting words. Generate voiceovers independently; subtitles from the final recorded speech, not preliminary scripts. Check Chinese punctuation, German compounds, Spanish regional neutrality, Brazilian Portuguese, Russian stress and all diacritics.
+For each language, do native editorial pass; verify transliteration and pronunciation of Alhambra, Nasrid, Granada, Comares, Generalife, Alcazaba, muqarnas, Court of the Lions, Court of the Myrtles. Measure synthesized narration by segment; rewrite to fit exact segment windows with pauses. Keep music prominent during shots 05, 20, 21, 26. Provide a per-language timing report with actual measured durations, not estimated word counts. No artificial speedup or cutting words. Generate voiceovers independently; subtitles from the final recorded speech, not preliminary scripts. Check Chinese punctuation, German compounds, Russian stress and all diacritics.
 
 ## 8. Localized cinematic titles and typography
 | Language | Hero title | Secondary title | Final motifs |
@@ -384,25 +322,21 @@ For each language, do native editorial pass; verify transliteration and pronunci
 | EN | THE ALHAMBRA | WHERE GEOMETRY BECOMES POETRY | LIGHT · WATER · PATTERN |
 | ZH | 阿尔罕布拉宫 | 当几何化为诗篇 | 光 · 水 · 纹样 |
 | DE | DIE ALHAMBRA | WO GEOMETRIE ZUR POESIE WIRD | LICHT · WASSER · MUSTER |
-| ES | LA ALHAMBRA | DONDE LA GEOMETRÍA SE VUELVE POESÍA | LUZ · AGUA · GEOMETRÍA |
-| PT | A ALHAMBRA | ONDE A GEOMETRIA VIRA POESIA | LUZ · ÁGUA · PADRÕES |
 | RU | АЛЬГАМБРА | ГДЕ ГЕОМЕТРИЯ СТАНОВИТСЯ ПОЭЗИЕЙ | СВЕТ · ВОДА · УЗОРЫ |
 Use commercial-use-permitted fonts, restrained elegant typography, correct scripts, mobile-safe margins, no baked-in AI image text, no persistent AI-generated labels. Use native subtitles separately from headline typography. Test all languages at phone size.
 
 ## 9. Original music and sound design
 Create original or properly licensed score with Andalusian-influenced acoustic textures only when musically and historically respectful; do not pretend to reconstruct authentic medieval Nasrid court music. Use delicate strings, restrained plucked instruments, subtle percussion, and water ambience; avoid cliché “mystical Middle East” sound. Opening: water ripple and quiet mystery; first reveal: warm orchestral lift; artisan section: intimate texture; 01:56 onward: gradual harmonic build; 02:04–02:16 full emotional climax; ending: minimal music and soft water. Keep narration intelligible. Record all music, SFX, font, voice and model rights. Never copy a recognizable film score.
 
-## 10. Six localized thumbnails
+## 10. Four localized thumbnails
 Generate at least three original thumbnail master candidates: (A) Court of the Lions framed by Nasrid columns, (B) intricate muqarnas vault with golden light, (C) Alhambra exterior at sunrise above Granada. Choose best mobile-readable hero and ensure factual accuracy. Add localized text in post, not image generation.
 - EN: **THE PALACE OF PATTERNS**
 - ZH: **几何与流水的宫殿**
 - DE: **PALAST DER MUSTER**
-- ES: **EL PALACIO DE LOS PATRONES**
-- PT: **O PALÁCIO DOS PADRÕES**
 - RU: **ДВОРЕЦ УЗОРОВ**
-No misrepresentative mashup of rooms. Six separate PNG thumbnails, readable in YouTube Shorts feed.
+No misrepresentative mashup of rooms. Four separate PNG thumbnails, readable in YouTube Shorts feed.
 
-## 11. Six complete upload-ready metadata packages
+## 11. Four complete upload-ready metadata packages
 
 ### EN
 **Title:** Alhambra: The Palace Where Geometry Becomes Poetry | Architectural Icons #54
@@ -434,26 +368,6 @@ No misrepresentative mashup of rooms. Six separate PNG thumbnails, readable in Y
 **Pinned comment:** Was fasziniert dich am meisten: Wasser, geometrische Muster oder Handwerkskunst?
 **Additional metadata:** Generate 10–15 relevant native search tags and a platform-compliant altered/synthetic-content disclosure field; verify title and description character limits and localization.
 
-### ES
-**Title:** Alhambra: Donde la geometría se vuelve poesía | Íconos de la Arquitectura #54
-
-**Description:** Descubre la Alhambra de Granada, España: palacios nazaríes, fortificaciones y jardines. Explora el Patio de los Leones, el Patio de los Arrayanes, los mocárabes y la arquitectura de la luz y el agua. Temporada 6, episodio 54. Imágenes cinematográficas originales generadas con IA y recreaciones históricas artísticas.
-
-**Hashtags:** #Alhambra #Granada #España #Arquitectura #ArteNazari #Shorts
-
-**Pinned comment:** ¿Qué te impresiona más: el agua, la geometría o la artesanía?
-**Additional metadata:** Generate 10–15 relevant native search tags and a platform-compliant altered/synthetic-content disclosure field; verify title and description character limits and localization.
-
-### PT
-**Title:** Alhambra: Onde a geometria vira poesia | Ícones da Arquitetura #54
-
-**Description:** Conheça a Alhambra em Granada, Espanha: palácios nasridas, fortificações e jardins. Descubra o Pátio dos Leões, o Pátio das Murtas, as muqarnas e a arquitetura da luz e da água. Temporada 6, episódio 54. Imagens cinematográficas originais geradas por IA e recriações históricas artísticas.
-
-**Hashtags:** #Alhambra #Granada #Espanha #Arquitetura #ArteNasrida #Shorts
-
-**Pinned comment:** O que mais impressiona você: a água, a geometria ou o trabalho artesanal?
-**Additional metadata:** Generate 10–15 relevant native search tags and a platform-compliant altered/synthetic-content disclosure field; verify title and description character limits and localization.
-
 ### RU
 **Title:** Альгамбра: Где геометрия становится поэзией | Иконы архитектуры #54
 
@@ -465,7 +379,7 @@ No misrepresentative mashup of rooms. Six separate PNG thumbnails, readable in Y
 **Additional metadata:** Generate 10–15 relevant native search tags and a platform-compliant altered/synthetic-content disclosure field; verify title and description character limits and localization.
 
 ## 12. Subtitle and accessibility requirements
-Generate Episode_54_Alhambra_{EN,ZH,DE,ES,PT,RU}.srt, each UTF-8, derived from final audio, phrase-level synchronized, natural punctuation, maximum two readable lines where feasible, no collisions with headlines, no clipped opening or ending. Maintain speech intelligibility and audio accessibility. Verify all accents, CJK and Cyrillic glyphs. Provide audio peak and loudness measurement reports.
+Generate Episode_54_Alhambra_{EN,ZH,DE,RU}.srt, each UTF-8, derived from final audio, phrase-level synchronized, natural punctuation, maximum two readable lines where feasible, no collisions with headlines, no clipped opening or ending. Maintain speech intelligibility and audio accessibility. Verify all accents, CJK and Cyrillic glyphs. Provide audio peak and loudness measurement reports.
 
 ## 13. Directory tree and filenames
 ```text
@@ -473,9 +387,9 @@ Season_6_Architectural_Icons/
   Episode_54_Alhambra_Granada/
     README.md
     research/{source_register.md,claim_fact_check.md,architecture_reference.md,chronology.md,rights_review.md}
-    scripts/{narration_en.md,narration_zh.md,narration_de.md,narration_es.md,narration_pt.md,narration_ru.md,storyboard.json}
+    scripts/{narration_en.md,narration_zh.md,narration_de.md,narration_ru.md,storyboard.json}
     visuals/{reference_atlas/,image_candidates/,selected_images/,animated_shots/,visual_master/}
-    audio/{narration_en/,narration_zh/,narration_de/,narration_es/,narration_pt/,narration_ru/,music/,sfx/}
+    audio/{narration_en/,narration_zh/,narration_de/,narration_ru/,music/,sfx/}
     subtitles/
     typography/
     thumbnails/
@@ -504,20 +418,20 @@ Season_6_Architectural_Icons/
 10. Inspect motion for flicker, moving walls, malformed lions and water errors.
 11. Build exactly 5,370-frame visual master.
 12. Create and license music/SFX; mix against narration priorities.
-13. Edit and fact-check six native scripts.
-14. Generate six provisional voice tracks and measure each act.
+13. Edit and fact-check four native scripts.
+14. Generate four provisional voice tracks and measure each act.
 15. Refine scripts and regenerate until every act fits naturally.
 16. Generate final synchronized SRT files for each language.
 17. Composite localized on-screen text using licensed fonts.
-18. Generate six thumbnails and six metadata packages.
-19. Render six final audio mixes and six MP4s.
+18. Generate four thumbnails and four metadata packages.
+19. Render four final audio mixes and four MP4s.
 20. Perform historical, cultural, architectural, language, visual, rights and technical QA.
-21. Run FFprobe checks on all six outputs and frame-count verification.
+21. Run FFprobe checks on all four outputs and frame-count verification.
 22. Document any limitations and rerender any failed version.
-23. Deliver six verified MP4s and complete manifests and QA reports.
+23. Deliver four verified MP4s and complete manifests and QA reports.
 
 ## 15. QA and acceptance gates
-- [ ] Six independent final MP4s exist
+- [ ] Four independent final MP4s exist
 - [ ] Every MP4 179.000 seconds, 5,370 frames, 30 fps CFR
 - [ ] Every MP4 1080×1920 H.264 yuv420p with AAC
 - [ ] 26 shots with exact boundaries and no accidental overlap
@@ -532,10 +446,10 @@ Season_6_Architectural_Icons/
 - [ ] No fabricated UNESCO or Nasrid chronology
 - [ ] Historical reconstructions clearly separated from current monument
 - [ ] Cultural history respectful, not exoticized
-- [ ] Six native-sounding and measured narration tracks
-- [ ] Six accurate UTF-8 synchronized SRTs
-- [ ] Six readable localized thumbnail PNGs
-- [ ] Six complete localized YouTube metadata packages
+- [ ] Four native-sounding and measured narration tracks
+- [ ] Four accurate UTF-8 synchronized SRTs
+- [ ] Four readable localized thumbnail PNGs
+- [ ] Four complete localized YouTube metadata packages
 - [ ] Music, fonts, SFX, voices, generation tools commercial rights reviewed
 - [ ] No clipping, frozen shots, missing audio, broken glyphs
 - [ ] Source register, rights review and QA reports complete
@@ -573,4 +487,4 @@ Season_6_Architectural_Icons/
 | **TOTAL** | **00:00** | **02:59** | **179s** | **5,370** |
 
 ## 17. Final directive
-Produce the complete Episode 54 Alhambra package using the established six-language cinematic standard. Research and honor the Alhambra as a real, complex, historically layered monument. Let water, craftsmanship and mathematically coherent ornament carry the visual storytelling. The second climax must reveal the authentic Court of the Lions without fantasy architecture. Maintain the exact frame grid, native language quality, original AI-generated assets, clear rights provenance and truthful QA. Deliver six complete validated videos; if tools or permissions prevent rendering, state precisely what is blocked and what actually exists. Do not begin Episode 55 without authorization.
+Produce the complete Episode 54 Alhambra package using the established four-language cinematic standard. Research and honor the Alhambra as a real, complex, historically layered monument. Let water, craftsmanship and mathematically coherent ornament carry the visual storytelling. The second climax must reveal the authentic Court of the Lions without fantasy architecture. Maintain the exact frame grid, native language quality, original AI-generated assets, clear rights provenance and truthful QA. Deliver four complete validated videos; if tools or permissions prevent rendering, state precisely what is blocked and what actually exists. Do not begin Episode 55 without authorization.

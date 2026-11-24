@@ -1,18 +1,20 @@
 # EPISODE 78 — BABYLON: THE LEGENDARY CITY OF MESOPOTAMIA
 
+**Mandatory locale allowlist:** EN (en-US), ZH-CN (ZH), DE-DE (DE), RU-RU (RU) only. This overrides inherited pipeline settings. Generate and validate exactly four localized deliverable sets; do not create other locales. Preserve existing files and published videos.
+
 ## SEASON 7 GRAND FINALE — Complete independent Codex master production prompt
 
-**Configuration:** Codex GPT-6.2 Sol, High reasoning. **Mission:** research, storyboard, generate original visuals, create six independent localized 179-second Shorts, render, verify and package full editable projects. Do not merely propose a plan. Do not claim completed outputs unless files exist and pass QA. This is the final episode of Season 7, not the finale of the entire series.
+**Configuration:** Codex GPT-6.2 Sol, High reasoning. **Mission:** research, storyboard, generate original visuals, create four independent localized 179-second Shorts, render, verify and package full editable projects. Do not merely propose a plan. Do not claim completed outputs unless files exist and pass QA. This is the final episode of Season 7, not the finale of the entire series.
 
 ## Non-negotiable delivery contract
 
-- Six standalone EN, ZH-CN, DE-DE, ES-419, PT-BR and RU-RU films; 1080×1920 9:16, exactly 179.000 seconds, 30fps constant frame rate, 5370 frames each, H.264 MP4, stereo 48 kHz; deliver mezzanine masters and edit source.
+- Four standalone EN, ZH-CN, DE-DE, RU-RU films; 1080×1920 9:16, exactly 179.000 seconds, 30fps constant frame rate, 5370 frames each, H.264 MP4, stereo 48 kHz; deliver mezzanine masters and edit source.
 
 - 26 frame-locked shots with exact timeline below; six narrative acts; first reveal shot 04 at 00:18–00:25; second climax shots 20–21 at 02:04–02:16; silent one-second shot 19; 15-second shot 26 season-ending card.
 
 - 100% newly AI-generated final visual pixels, animation and artwork; no web photos, stock, webcams, archival footage, other creators’ videos or copyrighted pixels in final output. Research-only references are never copied into renders. Keep generation provenance and commercial rights review; AI generation alone does not guarantee zero IP risk.
 
-- Six genuinely localized voiceovers, scripts, subtitles, on-screen labels, thumbnail graphics and YouTube publishing kits; native editor signoff in every language.
+- Four genuinely localized voiceovers, scripts, subtitles, on-screen labels, thumbnail graphics and YouTube publishing kits; native editor signoff in every language.
 
 - Every interpretive ancient-city scene labeled in the native language; label remains legible for at least 2 seconds and never pretends to be historical footage. Distinguish actual archaeological remains, modern reconstructed site fabric, and hypothetical ancient appearance.
 
@@ -334,7 +336,7 @@ Acts: I 00:00–00:25 fragments and first blue-gate reveal; II 00:25–01:00 ear
 
 ### SHOT 26 — 02:44–02:59 · 15s · frames 4920–5369 · SEASON FINALE end card
 
-**AI VISUAL PROMPT:** 15s reflective aerial of site-inspired Babylon at dusk, original clean title card: Season 7 Finale, 14 cities, six-language thank-you; 8s reflection, 7s card, no fabricated season 8 announcement. Original premium documentary image generation, 9:16 portrait, 2160×3840 minimum, physically coherent lighting and realistic Mesopotamian materials, documentary restraint, no baked text, keep subtitle-safe lower zone. Each visual must be a new generated composition, not a tracing of a museum photograph. If reconstructive, render with archaeological site-plan control and separate overlay reading localized HISTORICAL RECONSTRUCTION / INTERPRETIVE.
+**AI VISUAL PROMPT:** 15s reflective aerial of site-inspired Babylon at dusk, original clean title card: Season 7 Finale, 14 cities, four-language thank-you; 8s reflection, 7s card, no fabricated season 8 announcement. Original premium documentary image generation, 9:16 portrait, 2160×3840 minimum, physically coherent lighting and realistic Mesopotamian materials, documentary restraint, no baked text, keep subtitle-safe lower zone. Each visual must be a new generated composition, not a tracing of a museum photograph. If reconstructive, render with archaeological site-plan control and separate overlay reading localized HISTORICAL RECONSTRUCTION / INTERPRETIVE.
 
 **CAMERA/ANIMATION:** Create 3 source candidates and select by historic accuracy and continuity. 24–35mm wide or 50–85mm detail lens as appropriate; slow stabilized parallax, subtle atmosphere, locked geometry, consistent shadows and neighboring shot match. No morphing bricks, drifting animal reliefs, physically impossible camera paths, random crowd duplication or uncanny people. Render exact frame span without altering shot grid.
 
@@ -344,7 +346,7 @@ Acts: I 00:00–00:25 fragments and first blue-gate reveal; II 00:25–01:00 ear
 
 **EVIDENCE/SOUND:** Register every archaeological assertion with exact source and reviewer. Original score/ambience only; duck music beneath voice and use restrained original sound effects.
 
-## Six complete 26-shot localized narration drafts (156 segments)
+## Four complete 26-shot localized narration drafts (104 segments)
 
 **Editorial status:** draft translations requiring independent native review, fact check, pronunciation review and timing test. These are not claimed to be certified translations. All 26 entries per language align to the same exact frame grid. Revise word count and punctuation without moving shot boundaries. Do not speak during shot 19. In shot 26, deliver closing line early enough to leave at least 6 seconds for a legible end card.
 
@@ -510,114 +512,6 @@ Acts: I 00:00–00:25 fragments and first blue-gate reveal; II 00:25–01:00 ear
 
 26 | 02:44–02:59 | Städte verändern sich. Menschliche Schöpferkraft bleibt. Finale der siebten Staffel.
 
-### ES-419 — 26 timed narration cues
-
-01 | 00:00–00:07 | Un solo ladrillo puede guardar la memoria de una ciudad.
-
-02 | 00:07–00:13 | Junto al Éufrates nació una gran ciudad.
-
-03 | 00:13–00:18 | Hoy, Babilonia sobrevive principalmente en fragmentos.
-
-04 | 00:18–00:25 | Pero imaginemos su puerta azul elevándose sobre la avenida.
-
-05 | 00:25–00:32 | Babilonia ya era poderosa mucho antes de esa puerta.
-
-06 | 00:32–00:39 | Hammurabi es recordado por una colección de leyes.
-
-07 | 00:39–00:46 | Las conquistas y reconstrucciones transformaron la ciudad.
-
-08 | 00:46–00:53 | Nabucodonosor segundo renovó su centro monumental.
-
-09 | 00:53–01:00 | Los ladrillos vidriados llenaron sus muros de color.
-
-10 | 01:00–01:07 | Toros y dragones decoraban la imponente puerta.
-
-11 | 01:07–01:14 | La Vía Procesional atravesaba la Babilonia ceremonial.
-
-12 | 01:14–01:21 | Su arquitectura convertía el recorrido en espectáculo.
-
-13 | 01:21–01:28 | Los palacios reales ocupaban el centro monumental.
-
-14 | 01:28–01:35 | Pero Babilonia también era una ciudad de vida cotidiana.
-
-15 | 01:35–01:42 | Sus templos formaban el corazón sagrado de la ciudad.
-
-16 | 01:42–01:49 | Una gran torre escalonada se alzaba allí.
-
-17 | 01:49–01:56 | El comercio y el conocimiento la conectaban con otros pueblos.
-
-18 | 01:56–02:03 | Los estudiosos babilonios observaban cuidadosamente el cielo.
-
-19 | 02:03–02:04 | [SILENCE — NO VOICE]
-
-20 | 02:04–02:10 | Por un instante, la gran ciudad vuelve a levantarse.
-
-21 | 02:10–02:16 | Luego regresan los siglos y quedan huellas en la tierra.
-
-22 | 02:16–02:23 | En 539 antes de Cristo, Babilonia pasó al dominio persa.
-
-23 | 02:23–02:30 | Pero su historia no terminó con esa conquista.
-
-24 | 02:30–02:37 | Los Jardines Colgantes siguen siendo una tradición debatida.
-
-25 | 02:37–02:44 | Hoy, conservar Babilonia exige un cuidado especial.
-
-26 | 02:44–02:59 | Las ciudades cambian. La creatividad humana perdura. Final de la temporada siete.
-
-### PT-BR — 26 timed narration cues
-
-01 | 00:00–00:07 | Um único tijolo pode guardar a memória de uma cidade.
-
-02 | 00:07–00:13 | Às margens do Eufrates, surgiu uma grande cidade.
-
-03 | 00:13–00:18 | Hoje, Babilônia sobrevive principalmente em fragmentos.
-
-04 | 00:18–00:25 | Mas imagine seu portão azul acima da avenida.
-
-05 | 00:25–00:32 | Babilônia já era poderosa muito antes desse portão.
-
-06 | 00:32–00:39 | Hamurábi ficou conhecido por uma coleção de leis.
-
-07 | 00:39–00:46 | Conquistas e reconstruções transformaram a cidade.
-
-08 | 00:46–00:53 | Nabucodonosor Segundo renovou seu centro monumental.
-
-09 | 00:53–01:00 | Tijolos vitrificados deram cores vivas às muralhas.
-
-10 | 01:00–01:07 | Touros e dragões decoravam o imponente portão.
-
-11 | 01:07–01:14 | A Via Processional atravessava a Babilônia cerimonial.
-
-12 | 01:14–01:21 | Sua arquitetura transformava o percurso em espetáculo.
-
-13 | 01:21–01:28 | Palácios reais marcavam o centro monumental.
-
-14 | 01:28–01:35 | Mas Babilônia também era uma cidade de vidas comuns.
-
-15 | 01:35–01:42 | Seus templos formavam o coração sagrado da cidade.
-
-16 | 01:42–01:49 | Uma grande torre em degraus se erguia ali.
-
-17 | 01:49–01:56 | Comércio e conhecimento ligavam a cidade ao mundo.
-
-18 | 01:56–02:03 | Estudiosos babilônios observavam o céu com atenção.
-
-19 | 02:03–02:04 | [SILENCE — NO VOICE]
-
-20 | 02:04–02:10 | Por um instante, a grande cidade se ergue novamente.
-
-21 | 02:10–02:16 | Depois, os séculos voltam, deixando marcas na terra.
-
-22 | 02:16–02:23 | Em 539 antes de Cristo, Babilônia passou ao domínio persa.
-
-23 | 02:23–02:30 | Mas sua história não terminou ali.
-
-24 | 02:30–02:37 | Os Jardins Suspensos continuam sendo uma tradição debatida.
-
-25 | 02:37–02:44 | Hoje, preservar Babilônia exige muito cuidado.
-
-26 | 02:44–02:59 | Cidades mudam. A criatividade humana permanece. Final da sétima temporada.
-
 ### RU-RU — 26 timed narration cues
 
 01 | 00:00–00:07 | Даже один кирпич может хранить память о городе.
@@ -674,13 +568,13 @@ Acts: I 00:00–00:25 fragments and first blue-gate reveal; II 00:25–01:00 ear
 
 ## Language and caption execution
 
-EN: natural clear international English; ZH-CN: Standard Mandarin; DE-DE: Germany standard German; ES-419: neutral Latin American Spanish; PT-BR: Brazilian Portuguese; RU-RU: standard Russian. Pronunciation signoff for Babylon/Babilonia/Babylon/Babylone, Ishtar, Hammurabi, Nebuchadnezzar II, Cyrus II, Euphrates, Etemenanki and 539 BCE. Native speakers review historical nuances and pace. Record each line separately with 150–300ms handles, assemble in locked shot; do not use unnatural time stretching. Export SRT and ASS, embed burn-in captions in each localized video, and clean master; max two lines, readable contrast, no clipping or overlaps, proper Chinese/Cyrillic fonts and safe margins. Native-language reconstruction label, dates, end card and credits. Maintain same factual meaning in every version.
+EN: natural clear international English; ZH-CN: Standard Mandarin; DE-DE: Germany standard German; RU-RU: standard Russian. Pronunciation signoff for Babylon / 巴比伦 / Babylon / Вавилон, Ishtar, Hammurabi, Nebuchadnezzar II, Cyrus II, Euphrates, Etemenanki and 539 BCE. Native speakers review historical nuances and pace. Record each line separately with 150–300ms handles, assemble in locked shot; do not use unnatural time stretching. Export SRT and ASS, embed burn-in captions in each localized video, and clean master; max two lines, readable contrast, no clipping or overlaps, proper Chinese/Cyrillic fonts and safe margins. Native-language reconstruction label, dates, end card and credits. Maintain same factual meaning in every version.
 
 ## Original score and sound
 
 Create fully original cinematic score, not an imitation of known film themes or purported authentic Babylonian music. Warm low strings, controlled brass, soft percussion, sparse wind and river ambience; crescendo for first reveal 00:18–00:25; lyrical discovery through architecture; deliberate one-second near-silence 02:03–02:04; emotional crescendo 02:04–02:16; reflective 15-second finale. Speech must remain clear, avoid clipping; target around -14 LUFS integrated and true peak at or below -1 dBTP unless a platform-specific requirement supersedes. Save stems, composition prompts, model versions, usage rights and audio QC results.
 
-## Six distinct AI-original thumbnail briefs
+## Four distinct AI-original thumbnail briefs
 
 **EN:** Create a separate original 1080×1920 vertical image of the historically researched Ishtar Gate and blue-glazed brick motifs, monumental Processional Way, golden dusk light, clear subject hierarchy, non-photographic-copy composition. Composite native large title **BABYLON** and subtitle **City of Legends** with mobile-safe text and native review. Save image without typography and final composited PNG. Ensure reconstruction is not mislabeled as present-day Babylon.
 
@@ -688,13 +582,11 @@ Create fully original cinematic score, not an imitation of known film themes or 
 
 **DE-DE:** Create a separate original 1080×1920 vertical image of the historically researched Ishtar Gate and blue-glazed brick motifs, monumental Processional Way, golden dusk light, clear subject hierarchy, non-photographic-copy composition. Composite native large title **BABYLON** and subtitle **Stadt der Legenden** with mobile-safe text and native review. Save image without typography and final composited PNG. Ensure reconstruction is not mislabeled as present-day Babylon.
 
-**ES-419:** Create a separate original 1080×1920 vertical image of the historically researched Ishtar Gate and blue-glazed brick motifs, monumental Processional Way, golden dusk light, clear subject hierarchy, non-photographic-copy composition. Composite native large title **BABILONIA** and subtitle **Ciudad de leyendas** with mobile-safe text and native review. Save image without typography and final composited PNG. Ensure reconstruction is not mislabeled as present-day Babylon.
 
-**PT-BR:** Create a separate original 1080×1920 vertical image of the historically researched Ishtar Gate and blue-glazed brick motifs, monumental Processional Way, golden dusk light, clear subject hierarchy, non-photographic-copy composition. Composite native large title **BABILÔNIA** and subtitle **Cidade de lendas** with mobile-safe text and native review. Save image without typography and final composited PNG. Ensure reconstruction is not mislabeled as present-day Babylon.
 
 **RU-RU:** Create a separate original 1080×1920 vertical image of the historically researched Ishtar Gate and blue-glazed brick motifs, monumental Processional Way, golden dusk light, clear subject hierarchy, non-photographic-copy composition. Composite native large title **ВАВИЛОН** and subtitle **Город легенд** with mobile-safe text and native review. Save image without typography and final composited PNG. Ensure reconstruction is not mislabeled as present-day Babylon.
 
-## Six fully localized YouTube publishing kits
+## Four fully localized YouTube publishing kits
 
 ### EN publishing package
 **Title:** Babylon: The Legendary City of Mesopotamia | Season 7 Finale #Shorts
@@ -735,32 +627,6 @@ Create fully original cinematic score, not an imitation of known film themes or 
 
 **Upload checklist:** native proofread, accurate language setting, thumbnail matching language, captions, historical source links, rights check, season-finale playlist and no unsupported Season 8 teaser.
 
-### ES-419 publishing package
-**Title:** Babilonia: La ciudad legendaria de Mesopotamia | Final #Shorts
-
-**Description:** Explora la Puerta de Ishtar, la Vía Procesional y la historia de Babilonia. Las escenas antiguas generadas con IA son reconstrucciones interpretativas señaladas. Season 7 finale, Episode 78. All final visuals newly AI-generated; historical reconstructions are interpretive. Source links and appropriate credits added after verification.
-
-**Tags:** Babilonia,Puerta de Ishtar,Mesopotamia,Nabucodonosor,historia,arqueología
-
-**Hashtags:** #Babilonia #Mesopotamia #Historia
-
-**Pinned comment:** ¿Qué ciudad de la temporada siete te impresionó más?
-
-**Upload checklist:** native proofread, accurate language setting, thumbnail matching language, captions, historical source links, rights check, season-finale playlist and no unsupported Season 8 teaser.
-
-### PT-BR publishing package
-**Title:** Babilônia: A cidade lendária da Mesopotâmia | Final #Shorts
-
-**Description:** Conheça o Portão de Ishtar, a Via Processional e a história da Babilônia. As cenas antigas geradas por IA são reconstruções interpretativas identificadas. Season 7 finale, Episode 78. All final visuals newly AI-generated; historical reconstructions are interpretive. Source links and appropriate credits added after verification.
-
-**Tags:** Babilônia,Portão de Ishtar,Mesopotâmia,Nabucodonosor,história,arqueologia
-
-**Hashtags:** #Babilônia #Mesopotâmia #História
-
-**Pinned comment:** Qual cidade da sétima temporada mais impressionou você?
-
-**Upload checklist:** native proofread, accurate language setting, thumbnail matching language, captions, historical source links, rights check, season-finale playlist and no unsupported Season 8 teaser.
-
 ### RU-RU publishing package
 **Title:** Вавилон: Легендарный город Месопотамии | Финал сезона #Shorts
 
@@ -776,7 +642,7 @@ Create fully original cinematic score, not an imitation of known film themes or 
 
 ## Production file tree and reproducible workflow
 
-Create `Episode_78_Babylon/` containing `research/sources.md`, `research/claims.csv`, `research/uncertainties.md`, `scripts/{EN,ZH-CN,DE-DE,ES-419,PT-BR,RU-RU}.md`, `subtitles/{lang}.srt`, `subtitles/{lang}.ass`, `storyboard/26_shots.csv`, `assets/shot_01..shot_26/{prompt,original_plate,animation,approved}`, `audio/{lang}/voice.wav`, `audio/music_stems/`, `thumbnails/{lang}/{clean,final}.png`, `publishing/{lang}.md`, `renders/{lang}.mp4`, `masters/{lang}.mov`, `provenance/manifest.json`, `qa/{lang}.json`, `qa/final_report.md`, `licenses/rights_ledger.csv`. Keep generation seeds, prompts, tool names/versions, dates, hashes, commercial-use terms, audio composition rights, reviewer and changes. Research → fact-check → storyboard → generate original plates → human approve → animate → localize → native review → render → run QA → publish-ready package. If capability blocked, report exact blocker rather than fabricating success.
+Create `Episode_78_Babylon/` containing `research/sources.md`, `research/claims.csv`, `research/uncertainties.md`, `scripts/{EN,ZH-CN,DE-DE,RU-RU}.md`, `subtitles/{lang}.srt`, `subtitles/{lang}.ass`, `storyboard/26_shots.csv`, `assets/shot_01..shot_26/{prompt,original_plate,animation,approved}`, `audio/{lang}/voice.wav`, `audio/music_stems/`, `thumbnails/{lang}/{clean,final}.png`, `publishing/{lang}.md`, `renders/{lang}.mp4`, `masters/{lang}.mov`, `provenance/manifest.json`, `qa/{lang}.json`, `qa/final_report.md`, `licenses/rights_ledger.csv`. Keep generation seeds, prompts, tool names/versions, dates, hashes, commercial-use terms, audio composition rights, reviewer and changes. Research → fact-check → storyboard → generate original plates → human approve → animate → localize → native review → render → run QA → publish-ready package. If capability blocked, report exact blocker rather than fabricating success.
 
 ## Season 7 finale integration and closing sequence
 
@@ -786,7 +652,7 @@ The final 15 seconds must be a dignified end card, not an unverified claim that 
 
 For each final image, animation, sound and thumbnail record source type, tool, model/version, original generation prompt, seed, date, rights terms, similarity screening, SHA256, responsible reviewer and final shot usage. Do not source third-party image pixels or trace exact museum photos. Respect Iraqi heritage and conservation efforts. Make no claims of definitive reconstruction where site evidence is partial. Do not conflate Berlin reconstructed museum gate with in-situ ancient Babylon; distinguish modern site reconstruction. Babylonian cultures and their historical legacies must not be reduced to exotic myths. Hanging Gardens require explicit uncertainty language; do not depict as a factual archaeological feature.
 
-## Automated frame, audio and editorial QA — pass all six
+## Automated frame, audio and editorial QA — pass all four
 
 - Run `ffprobe` and decoded-frame count: 1080×1920, 30/1 CFR, H.264 MP4, stereo 48kHz, 179.000s, exactly 5370 decoded video frames.
 
@@ -798,14 +664,14 @@ For each final image, animation, sound and thumbnail record source type, tool, m
 
 - Historical audit: every claim sourced, 539 BCE context accurate, Hammurabi vs Nebuchadnezzar centuries not conflated, Hanging Gardens uncertainty, Etemenanki not presented as verified Tower of Babel, museum reconstruction not mistaken for site remains.
 
-- Native editors approve each of 156 script cues, pronunciation, spoken timing, all SRT/ASS files, correct fonts, subtitle-safe margins and no clipping.
+- Native editors approve each of 104 script cues, pronunciation, spoken timing, all SRT/ASS files, correct fonts, subtitle-safe margins and no clipping.
 
 - Audio check: integrated loudness, true peak, no clipping, no existing melody similarity, speech intelligibility, intentional silent beat and valid commercial-use rights.
 
-- Publishing check: six unique titles, descriptions, tags, hashtags, pinned comments, thumbnail copy and end cards; correct Episode 78 Season 7 Finale labels.
+- Publishing check: four unique titles, descriptions, tags, hashtags, pinned comments, thumbnail copy and end cards; correct Episode 78 Season 7 Finale labels.
 
-- Delivery check: six real playable video files, clean and captioned versions, six thumbnails, six metadata files, project sources, source register, provenance ledger, SHA256 and signed QA report.
+- Delivery check: four real playable video files, clean and captioned versions, four thumbnails, four metadata files, project sources, source register, provenance ledger, SHA256 and signed QA report.
 
 ## Final acceptance instruction to Codex
 
-Do not mark complete until all six independent MP4 files exist and pass frame-accurate QA; native editors and archaeological reviewer have signed off; reconstruction labels, rights, sources, thumbnails, publishing kits and project source are delivered. State actual measured output properties and any unresolved issue honestly. Start by validating sources and preparing the 26-shot storyboard, then execute the complete production pipeline. Celebrate Season 7 without inventing future season plans.
+Do not mark complete until all four independent MP4 files exist and pass frame-accurate QA; native editors and archaeological reviewer have signed off; reconstruction labels, rights, sources, thumbnails, publishing kits and project source are delivered. State actual measured output properties and any unresolved issue honestly. Start by validating sources and preparing the 26-shot storyboard, then execute the complete production pipeline. Celebrate Season 7 without inventing future season plans.

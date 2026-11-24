@@ -1,12 +1,14 @@
 # EPISODE 76 — CAHOKIA: NORTH AMERICA’S GREAT EARTHEN CITY
 
+**Mandatory locale allowlist:** EN (en-US), ZH-CN (ZH), DE-DE (DE), RU-RU (RU) only. This overrides inherited pipeline settings. Generate and validate exactly four localized deliverable sets; do not create other locales. Preserve existing files and published videos.
+
 ## Complete independent Codex master production prompt · Season 7 · Lost Cities & Ancient Civilizations
 
-**Use Codex GPT-6.2 Sol / High reasoning effort.** Execute the complete production pipeline to produce six independent cinematic YouTube Shorts. Do not report rendered deliverables unless files actually exist and pass QA. The following is a detailed production specification and first-pass narration package; source checks, cultural review, native-language editing, and actual generation remain mandatory.
+**Use Codex GPT-6.2 Sol / High reasoning effort.** Execute the complete production pipeline to produce four independent cinematic YouTube Shorts. Do not report rendered deliverables unless files actually exist and pass QA. The following is a detailed production specification and first-pass narration package; source checks, cultural review, native-language editing, and actual generation remain mandatory.
 
 ## Mandatory deliverables and hard constraints
 
-- Six independent localized films: English EN, Simplified Chinese ZH-CN, German DE-DE, Latin American Spanish ES-419, Brazilian Portuguese PT-BR, Russian RU-RU.
+- Four independent localized films: English EN, Simplified Chinese ZH-CN, German DE-DE, Russian RU-RU.
 
 - Each film EXACTLY 179.000 seconds at 30 fps constant frame rate, exactly 5,370 frames, 1080×1920 portrait 9:16, H.264 MP4 and 48 kHz stereo audio; keep editable source projects and mezzanine masters.
 
@@ -14,7 +16,7 @@
 
 - ALL final visual pixels and animated imagery generated originally by AI for this episode. No webcam captures, downloaded stock, documentaries, photographs, web images, reference-image pixels, or recognizable existing copyrighted imagery in the final production. Research imagery may be studied, never inserted or traced.
 
-- Generate six localized, human-reviewed narrations, accurate subtitles, thumbnails, title/description/tags/hashtags/pinned comments, original/licensed audio, provenance manifests, fact checking, and QA evidence.
+- Generate four localized, human-reviewed narrations, accurate subtitles, thumbnails, title/description/tags/hashtags/pinned comments, original/licensed audio, provenance manifests, fact checking, and QA evidence.
 
 - Historically informed reconstructions must visibly carry localized INTERPRETIVE RECONSTRUCTION labels. Do not claim unknown rulers, exact population, definitive cause of decline, exact ceremonial practice, or unproven astronomical alignments.
 
@@ -244,9 +246,9 @@ Documentary-grade realistic photography aesthetic, restrained motion and natural
 
 **Editorial / sound direction:** Original score, realistic environmental texture, narration kept clear; evidence and culturally sensitive details must pass research gate.
 
-## Full shot-aligned narration drafts — six languages
+## Full shot-aligned narration drafts — four languages
 
-These are editable first-pass drafts, not certified translations or recorded speech. Each line must be reviewed by a native-language editor for factual equivalence, timing, local idiom, phonetics, historical terminology and caption legibility. Do not speed up voice unnaturally; revise to fit each shot. Silence shot 19 in all six versions. Shot 26 has a 15-second visual/end-card hold; narration must finish early enough for legibility.
+These are editable first-pass drafts, not certified translations or recorded speech. Each line must be reviewed by a native-language editor for factual equivalence, timing, local idiom, phonetics, historical terminology and caption legibility. Do not speed up voice unnaturally; revise to fit each shot. Silence shot 19 in all four versions. Shot 26 has a 15-second visual/end-card hold; narration must finish early enough for legibility.
 
 ### EN — 26 narrated shot slots
 
@@ -410,114 +412,6 @@ These are editable first-pass drafts, not certified translations or recorded spe
 
 26 | 02:44–02:59 | Aus Erde gebaut, bleibt sein Erbe. Als Nächstes: Caral.
 
-### ES-419 — 26 narrated shot slots
-
-01 | 00:00–00:07 | La tierra bajo nuestros pies guarda una historia extraordinaria.
-
-02 | 00:07–00:13 | Junto al Misisipi, comunidades transformaron el paisaje.
-
-03 | 00:13–00:18 | Lo que parece una colina fue construido por personas.
-
-04 | 00:18–00:25 | Esta fue Cahokia, una gran ciudad de la antigua Norteamérica.
-
-05 | 00:25–00:32 | Sus constructores trasladaron enormes cantidades de tierra.
-
-06 | 00:32–00:39 | Monks Mound aún domina el paisaje.
-
-07 | 00:39–00:46 | Su cima formó parte de un espacio monumental.
-
-08 | 00:46–00:53 | Una enorme plaza se extendía junto al montículo.
-
-09 | 00:53–01:00 | Incluso el terreno abierto fue cuidadosamente planeado.
-
-10 | 01:00–01:07 | Cahokia tenía mucho más que un gran montículo.
-
-11 | 01:07–01:14 | Los barrios conectaban espacios públicos y vida cotidiana.
-
-12 | 01:14–01:21 | La agricultura sostenía a esta comunidad urbana.
-
-13 | 01:21–01:28 | Artesanos producían objetos para usar e intercambiar.
-
-14 | 01:28–01:35 | Sus conexiones cruzaban el valle del Misisipi.
-
-15 | 01:35–01:42 | Círculos de postes de madera también marcaban el paisaje.
-
-16 | 01:42–01:49 | Algunas alineaciones quizá señalaran las estaciones.
-
-17 | 01:49–01:56 | Era una ciudad habitada y llena de vida.
-
-18 | 01:56–02:03 | Mucho sobre su gobierno y creencias sigue en debate.
-
-19 | 02:03–02:04 | [SILENCE]
-
-20 | 02:04–02:10 | Imaginemos Cahokia en su máximo esplendor.
-
-21 | 02:10–02:16 | Hoy sus montículos conservan esa historia.
-
-22 | 02:16–02:23 | Con las generaciones, la ciudad perdió importancia.
-
-23 | 02:23–02:30 | Las causas son complejas y siguen bajo estudio.
-
-24 | 02:30–02:37 | La historia y los vínculos indígenas continúan.
-
-25 | 02:37–02:44 | Cahokia es Patrimonio Mundial desde 1982.
-
-26 | 02:44–02:59 | Construida con tierra, su huella perdura. Sigue: Caral.
-
-### PT-BR — 26 narrated shot slots
-
-01 | 00:00–00:07 | A terra sob nossos pés guarda uma história extraordinária.
-
-02 | 00:07–00:13 | Perto do Mississippi, comunidades transformaram a paisagem.
-
-03 | 00:13–00:18 | O que parece uma colina foi construído por pessoas.
-
-04 | 00:18–00:25 | Esta era Cahokia, uma grande cidade da antiga América do Norte.
-
-05 | 00:25–00:32 | Seus construtores moveram enormes volumes de terra.
-
-06 | 00:32–00:39 | Monks Mound ainda domina a paisagem.
-
-07 | 00:39–00:46 | Seu topo integrava um espaço monumental.
-
-08 | 00:46–00:53 | Uma grande praça se abria ao lado do monte.
-
-09 | 00:53–01:00 | Até o terreno aberto foi cuidadosamente planejado.
-
-10 | 01:00–01:07 | Cahokia tinha muito mais que um único monte.
-
-11 | 01:07–01:14 | Bairros ligavam espaços públicos à vida cotidiana.
-
-12 | 01:14–01:21 | A agricultura ajudava a sustentar a comunidade.
-
-13 | 01:21–01:28 | Artesãos produziam objetos para uso e troca.
-
-14 | 01:28–01:35 | As conexões alcançavam o vale do Mississippi.
-
-15 | 01:35–01:42 | Círculos de postes de madeira marcavam a paisagem.
-
-16 | 01:42–01:49 | Alguns alinhamentos talvez marcassem as estações.
-
-17 | 01:49–01:56 | Era uma cidade viva, com moradores e trabalho.
-
-18 | 01:56–02:03 | Muitas questões sobre governo e crenças seguem em debate.
-
-19 | 02:03–02:04 | [SILENCE]
-
-20 | 02:04–02:10 | Imagine Cahokia em seu auge.
-
-21 | 02:10–02:16 | Hoje, seus montes ainda guardam essa história.
-
-22 | 02:16–02:23 | Ao longo de gerações, a cidade perdeu importância.
-
-23 | 02:23–02:30 | As causas são complexas e seguem em estudo.
-
-24 | 02:30–02:37 | Histórias e vínculos indígenas continuam vivos.
-
-25 | 02:37–02:44 | Cahokia é Patrimônio Mundial desde 1982.
-
-26 | 02:44–02:59 | Feita de terra, sua herança permanece. A seguir: Caral.
-
 ### RU-RU — 26 narrated shot slots
 
 01 | 00:00–00:07 | Земля под ногами хранит удивительную историю.
@@ -572,7 +466,7 @@ These are editable first-pass drafts, not certified translations or recorded spe
 
 26 | 02:44–02:59 | Построенное из земли наследие живёт. Далее — Караль.
 
-## Six native-language thumbnails and localized publishing packages
+## Four native-language thumbnails and localized publishing packages
 
 ### EN — original thumbnail and publishing kit
 
@@ -616,34 +510,6 @@ These are editable first-pass drafts, not certified translations or recorded spe
 
 **Pinned comment:** Welcher Teil von Cahokia interessiert dich am meisten?
 
-### ES-419 — original thumbnail and publishing kit
-
-**Thumbnail generation brief:** Generate ORIGINAL 1080×1920 high-contrast vertical cinematic image showing accurate grassy Monks Mound dominating the Mississippi floodplain at sunrise, with a subtle research-reviewed interpretive ancient urban landscape beyond, no imported photographs or copyrighted pixels. Compose negative space for headline; use compositor to typeset **CAHOKIA** and **La gran ciudad de tierra** in legible native script. Preserve safe zones and separate clean/text versions. Never imply stone architecture.
-
-**YouTube title:** Cahokia: La gran ciudad de tierra de Norteamérica | Historia #Shorts
-
-**Description:** Conoce Cahokia, una extraordinaria ciudad indígena junto al Misisipi. Explora Monks Mound, la Gran Plaza y su legado. Las reconstrucciones con IA son interpretativas. Season 7, Episode 76. All production visuals are originally AI-generated. Archaeological reconstructions are interpretations, not documentary footage.
-
-**Tags:** Cahokia,Monks Mound,historia indígena,arqueología,Norteamérica antigua
-
-**Hashtags:** #Cahokia #HistoriaIndígena #Arqueología
-
-**Pinned comment:** ¿Qué parte de Cahokia te gustaría conocer mejor?
-
-### PT-BR — original thumbnail and publishing kit
-
-**Thumbnail generation brief:** Generate ORIGINAL 1080×1920 high-contrast vertical cinematic image showing accurate grassy Monks Mound dominating the Mississippi floodplain at sunrise, with a subtle research-reviewed interpretive ancient urban landscape beyond, no imported photographs or copyrighted pixels. Compose negative space for headline; use compositor to typeset **CAHOKIA** and **A grande cidade de terra** in legible native script. Preserve safe zones and separate clean/text versions. Never imply stone architecture.
-
-**YouTube title:** Cahokia: A grande cidade de terra da América do Norte | História #Shorts
-
-**Description:** Conheça Cahokia, uma importante cidade indígena perto do Mississippi. Explore Monks Mound, a Grande Praça e sua herança. Reconstruções por IA são interpretativas. Season 7, Episode 76. All production visuals are originally AI-generated. Archaeological reconstructions are interpretations, not documentary footage.
-
-**Tags:** Cahokia,Monks Mound,história indígena,arqueologia,América do Norte antiga
-
-**Hashtags:** #Cahokia #HistóriaIndígena #Arqueologia
-
-**Pinned comment:** Qual parte de Cahokia você gostaria de explorar?
-
 ### RU-RU — original thumbnail and publishing kit
 
 **Thumbnail generation brief:** Generate ORIGINAL 1080×1920 high-contrast vertical cinematic image showing accurate grassy Monks Mound dominating the Mississippi floodplain at sunrise, with a subtle research-reviewed interpretive ancient urban landscape beyond, no imported photographs or copyrighted pixels. Compose negative space for headline; use compositor to typeset **КАХОКИЯ** and **Великий город из земли** in legible native script. Preserve safe zones and separate clean/text versions. Never imply stone architecture.
@@ -660,7 +526,7 @@ These are editable first-pass drafts, not certified translations or recorded spe
 
 ## Voice, subtitles and accessibility
 
-Record six independent natural native-voice narrations; do not recycle a single dubbed audio track. Verify pronunciation of Cahokia, Monks Mound, Mississippi, Mississippian, Woodhenge, and culturally sensitive terms with native editors and archaeological consultants. Deliver each language in editable text, WAV, SRT, ASS, and a clean captionless video master. Captions max two lines, high contrast, correct Chinese and Cyrillic fonts, no clipping, no overlap with YouTube interface. On-screen INTERPRETIVE RECONSTRUCTION and chronology labels must be independently localized. Use careful terminology: “Indigenous,” not “vanished race.”
+Record four independent natural native-voice narrations; do not recycle a single dubbed audio track. Verify pronunciation of Cahokia, Monks Mound, Mississippi, Mississippian, Woodhenge, and culturally sensitive terms with native editors and archaeological consultants. Deliver each language in editable text, WAV, SRT, ASS, and a clean captionless video master. Captions max two lines, high contrast, correct Chinese and Cyrillic fonts, no clipping, no overlap with YouTube interface. On-screen INTERPRETIVE RECONSTRUCTION and chronology labels must be independently localized. Use careful terminology: “Indigenous,” not “vanished race.”
 
 ## Original score and sound design
 
@@ -668,7 +534,7 @@ Compose a fully original documentary score with restrained strings, warm orchest
 
 ## File tree, reproducibility and execution sequence
 
-Create `Episode_76_Cahokia/` with `research/sources.md`, `research/claims.csv`, `research/cultural_review.md`, `scripts/{EN,ZH-CN,DE-DE,ES-419,PT-BR,RU-RU}.md`, `storyboard/shotlist.csv`, `assets/shot_01...shot_26/{prompt.txt,generated,animated}`, `audio/{lang}/`, `subtitles/{lang}/`, `thumbnails/{lang}/`, `publishing/{lang}/`, `renders/{lang}.mp4`, `provenance/manifest.json`, `qa/{lang}.json`, `qa/final_report.md`. Sequence: independent source verification → culturally informed review → storyboard approval → generate all-original visuals → temporal geometry QC → six native edits and voiceovers → original audio → subtitle/thumbnail/layout → six renders → frame-accurate QA → package and report. If tools or permissions are unavailable, explicitly report blocked steps; do not claim completion.
+Create `Episode_76_Cahokia/` with `research/sources.md`, `research/claims.csv`, `research/cultural_review.md`, `scripts/{EN,ZH-CN,DE-DE,RU-RU}.md`, `storyboard/shotlist.csv`, `assets/shot_01...shot_26/{prompt.txt,generated,animated}`, `audio/{lang}/`, `subtitles/{lang}/`, `thumbnails/{lang}/`, `publishing/{lang}/`, `renders/{lang}.mp4`, `provenance/manifest.json`, `qa/{lang}.json`, `qa/final_report.md`. Sequence: independent source verification → culturally informed review → storyboard approval → generate all-original visuals → temporal geometry QC → four native edits and voiceovers → original audio → subtitle/thumbnail/layout → four renders → frame-accurate QA → package and report. If tools or permissions are unavailable, explicitly report blocked steps; do not claim completion.
 
 ## Provenance, rights and historical ethics
 
@@ -676,7 +542,7 @@ For every generated asset retain file hash, tool, model/version, generation time
 
 ## Exact technical QA and acceptance tests
 
-- Verify each of six MP4s with ffprobe: duration 179.000 seconds within codec precision, 30/1 fps CFR, 5370 decoded frames, 1080×1920, H.264, 48kHz stereo.
+- Verify each of four MP4s with ffprobe: duration 179.000 seconds within codec precision, 30/1 fps CFR, 5370 decoded frames, 1080×1920, H.264, 48kHz stereo.
 
 - Check exact shot frame ranges: shot 04 frames 540–749; shot 19 frames 3690–3719; climax shot 20 frames 3720–3899 and shot 21 frames 3900–4079; end card frames 4920–5369.
 
@@ -690,8 +556,8 @@ For every generated asset retain file hash, tool, model/version, generation time
 
 - Audit original imagery and audio rights; no downloaded photographs, stock, webcam, borrowed soundtrack or unlicensed samples.
 
-- Export six unique thumbnails, six publishing kits, project sources, original prompts, asset manifest, rights documentation, QA logs, SHA256 hashes and reviewer signoffs.
+- Export four unique thumbnails, four publishing kits, project sources, original prompts, asset manifest, rights documentation, QA logs, SHA256 hashes and reviewer signoffs.
 
 ## Final instruction to Codex
 
-Start by checking historical evidence and the 26-shot grid. Execute each stage, not merely describe it. Do not publish without archaeological fact-checking, culturally informed review where needed, six native-language editorial approvals, six rendered videos and successful independent QA. State exactly what was produced, measured technical results, paths, and remaining blockers. Next episode teaser is Episode 77: Caral, Peru.
+Start by checking historical evidence and the 26-shot grid. Execute each stage, not merely describe it. Do not publish without archaeological fact-checking, culturally informed review where needed, four native-language editorial approvals, four rendered videos and successful independent QA. State exactly what was produced, measured technical results, paths, and remaining blockers. Next episode teaser is Episode 77: Caral, Peru.

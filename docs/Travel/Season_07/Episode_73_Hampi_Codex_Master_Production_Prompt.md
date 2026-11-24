@@ -1,14 +1,16 @@
 # Episode 73 — Hampi: The Magnificent Capital of Vijayanagara
 
+**Mandatory locale allowlist:** EN (en-US), ZH-CN (ZH), DE-DE (DE), RU-RU (RU) only. This overrides inherited pipeline settings. Generate and validate exactly four localized deliverable sets; do not create other locales. Preserve existing files and published videos.
+
 ## Complete detailed Codex master production prompt | Season 7 — Lost Cities & Ancient Civilizations
 **Chinese title:** 亨比：毗奢耶那伽罗帝国的辉煌都城  
 **Location:** Group of Monuments at Hampi, Karnataka, India  
 **Codex:** GPT-6.2 Sol, High reasoning  
-**Output:** SIX separately localized original AI-generated YouTube Shorts: EN, ZH-CN, DE-DE, ES-419, PT-BR, RU-RU.  
+**Output:** FOUR separately localized original AI-generated YouTube Shorts: EN, ZH-CN, DE-DE, RU-RU.  
 **Status:** Detailed creative production blueprint. Every historical assertion, reconstruction, translated line and final edit must pass independent research/native-editor approval before publishing.
 
 ## 1. Non-negotiable production contract
-- Produce six distinct full video exports, separate narration and subtitles per locale; never one video with multilingual subtitles.
+- Produce four distinct full video exports, separate narration and subtitles per locale; never one video with multilingual subtitles.
 - Each export exactly 179.000 seconds, 1080 × 1920 portrait, constant 30 fps, exactly 5,370 decoded frames, H.264 MP4 and AAC 48 kHz.
 - 26 locked shots on the precise time grid below; six narrative movements; first reveal shot 04 at 00:18–00:25; second climax shots 20–21 at 02:04–02:16.
 - All visual pixels must originate in newly generated AI assets, with original typography and motion graphics. NO webcams, stock, web photos, copyrighted stills, film clips, museum scans, or downloaded reference pixels in final output.
@@ -17,8 +19,8 @@
 - Do not present every ruin as destroyed in 1565 or imply the empire, worship, or local communities ceased to exist. Avoid unverified precise population estimates and exoticized religious rituals.
 - Virupaksha remains an active temple: portray living traditions with respect. No fictional sacred iconography or invasive interior ritual staging.
 - Do not imply the famous stone chariot was a functioning vehicle, or that striking protected musical pillars is appropriate.
-- Provide six independently localized titles, descriptions, tags, hashtags, pinned comments, thumbnails and end cards, with native review.
-- Provide source project, asset manifests, research ledger, consent/rights checks, music stems, SRT, six final videos, logs and technical QA evidence.
+- Provide four independently localized titles, descriptions, tags, hashtags, pinned comments, thumbnails and end cards, with native review.
+- Provide source project, asset manifests, research ledger, consent/rights checks, music stems, SRT, four final videos, logs and technical QA evidence.
 
 ## 2. Historical research protocol and verification gates
 - Primary lead: UNESCO World Heritage Centre, Group of Monuments at Hampi (https://whc.unesco.org/en/list/241/); verify official inscription date 1986 and boundaries.
@@ -71,7 +73,7 @@
 
 **Mathematical check:** 5370 frames total; shot 19 is a deliberate one-second silent beat; shot 20 begins exactly at 02:04; shot 21 ends exactly at 02:16; shot 26 lasts 15 seconds. Generate per-shot image sequences to exact integer frame counts, avoiding frame duplication/drift.
 
-## 5. Twenty-six standalone original AI visual-generation prompts
+## 5. Twenty-four standalone original AI visual-generation prompts
 **Global positive style for EVERY shot:** generate a new original 9:16 cinematic documentary frame/clip; site-faithful architecture and topography; physically credible lighting; stable masonry and perspectives; clean foreground; no logos, watermarks, text baked into generated images, distorted anatomy, imaginary monuments, modern buildings in historical scenes or stock footage. 4K intermediate recommended, cropped safely to 1080×1920. Create 3 candidates per shot; reject inaccuracies. Research image references may inform analysis but must never be pasted, traced or composited into deliverables. Generate motion using original assets only.
 
 ### Shot 01 — 00:00–00:07 — Granite at dawn
@@ -250,14 +252,14 @@
 **English guide narration:** Today, Hampi is recognized as World Heritage.
 
 ### Shot 26 — 02:44–02:59 — End card and next
-**Standalone generation brief:** 15-second static-to-gentle-motion sunset wide of Hampi, legible six-language episode end card, tease Episode 74 Mesa Verde, no unrelated monuments.
+**Standalone generation brief:** 15-second static-to-gentle-motion sunset wide of Hampi, legible four-language episode end card, tease Episode 74 Mesa Verde, no unrelated monuments.
 **Camera and continuity:** One coherent slow cinematic movement; retain a strong portrait focal point and consistent directional lighting; preserve location continuity with adjacent shots.
 **Historicity and safety:** Confirm all depicted monuments, dates and details against the shot research ledger; remove speculative elements or label them.
 **Edit and audio:** Exact duration 15 seconds (450 frames); localized voiceover timed naturally within the shot; original music and diegetic sound below dialogue; never speed-read or extend shot.
 **English guide narration:** Its stone city still inspires wonder. Next: Mesa Verde.
 
-## 6. Six complete shot-aligned narration drafts
-The following 156 narration entries are complete EDITORIAL DRAFTS, not historically certified or native-approved. Translate meaning, not English syntax. For each locale: perform fact check, native cultural editing, pronunciation guide and spoken timing at natural pace. Preserve silence in shot 19; rewrite overlong lines without changing historical accuracy. Every line must fit its exact shot duration with comfortable lead-in/out. Use no fabricated ancient dialogue.
+## 6. Four complete shot-aligned narration drafts
+The following 104 narration entries are complete EDITORIAL DRAFTS, not historically certified or native-approved. Translate meaning, not English syntax. For each locale: perform fact check, native cultural editing, pronunciation guide and spoken timing at natural pace. Preserve silence in shot 19; rewrite overlong lines without changing historical accuracy. Every line must fit its exact shot duration with comfortable lead-in/out. Use no fabricated ancient dialogue.
 
 ### EN — all 26 timed narration segments
 | Shot | Time | Narration |
@@ -349,66 +351,6 @@ The following 156 narration entries are complete EDITORIAL DRAFTS, not historica
 | 25 | 02:37–02:44 | Heute gehört Hampi zum Welterbe. |
 | 26 | 02:44–02:59 | Die steinerne Stadt fasziniert noch immer. Als Nächstes: Mesa Verde. |
 
-### ES-419 — all 26 timed narration segments
-| Shot | Time | Narration |
-|---:|---|---|
-| 01 | 00:00–00:07 | Entre colinas de granito floreció una ciudad extraordinaria. |
-| 02 | 00:07–00:13 | El río Tungabhadra dio forma a este paisaje. |
-| 03 | 00:13–00:18 | Todavía se alzan torres de templos entre las rocas. |
-| 04 | 00:18–00:25 | Esto es Hampi, corazón de la capital de Vijayanagara. |
-| 05 | 00:25–00:32 | Aquí surgió un imperio en el siglo catorce. |
-| 06 | 00:32–00:39 | Su capital se convirtió en un gran centro de poder. |
-| 07 | 00:39–00:46 | Sus constructores transformaron el granito en monumentos. |
-| 08 | 00:46–00:53 | Ingeniosos sistemas hidráulicos sostenían la ciudad. |
-| 09 | 00:53–01:00 | El templo Virupaksha sigue siendo un lugar de culto. |
-| 10 | 01:00–01:07 | Su historia sagrada es anterior al imperio. |
-| 11 | 01:07–01:14 | El complejo Vittala muestra una talla excepcional. |
-| 12 | 01:14–01:21 | Su carro de piedra se volvió símbolo de Hampi. |
-| 13 | 01:21–01:28 | Las columnas talladas revelan una artesanía admirable. |
-| 14 | 01:28–01:35 | Los recintos reales expresaban ambición política. |
-| 15 | 01:35–01:42 | El Lotus Mahal muestra un lenguaje arquitectónico singular. |
-| 16 | 01:42–01:49 | Los establos monumentales reflejan la vida cortesana. |
-| 17 | 01:49–01:56 | Largas calles comerciales unían templos y barrios. |
-| 18 | 01:56–02:03 | Comerciantes y artesanos daban vida a la capital. |
-| 19 | 02:03–02:04 | [SILENCE — no narration] |
-| 20 | 02:04–02:10 | Imagina estas calles llenas de vida. |
-| 21 | 02:10–02:16 | Hoy, sus piedras conservan una historia extraordinaria. |
-| 22 | 02:16–02:23 | Con Krishnadevaraya, el imperio alcanzó gran influencia. |
-| 23 | 02:23–02:30 | Tras la batalla de 1565, la capital sufrió devastación. |
-| 24 | 02:30–02:37 | Pero sus tradiciones culturales y religiosas continuaron. |
-| 25 | 02:37–02:44 | Hoy Hampi es Patrimonio Mundial. |
-| 26 | 02:44–02:59 | Su ciudad de piedra sigue asombrando. Próximo: Mesa Verde. |
-
-### PT-BR — all 26 timed narration segments
-| Shot | Time | Narration |
-|---:|---|---|
-| 01 | 00:00–00:07 | Entre colinas de granito, floresceu uma cidade extraordinária. |
-| 02 | 00:07–00:13 | O rio Tungabhadra moldou esta paisagem. |
-| 03 | 00:13–00:18 | Torres de templos ainda se erguem entre as rochas. |
-| 04 | 00:18–00:25 | Esta é Hampi, coração da capital de Vijayanagara. |
-| 05 | 00:25–00:32 | Um império surgiu aqui no século quatorze. |
-| 06 | 00:32–00:39 | Sua capital se tornou um grande centro de poder. |
-| 07 | 00:39–00:46 | Construtores transformaram granito em monumentos duradouros. |
-| 08 | 00:46–00:53 | Sistemas hidráulicos planejados sustentavam a cidade. |
-| 09 | 00:53–01:00 | O templo Virupaksha continua sendo um local de culto. |
-| 10 | 01:00–01:07 | Sua história sagrada antecede o império. |
-| 11 | 01:07–01:14 | O complexo Vittala revela arte extraordinária em pedra. |
-| 12 | 01:14–01:21 | Seu carro de pedra virou símbolo de Hampi. |
-| 13 | 01:21–01:28 | Colunas esculpidas mostram habilidade excepcional. |
-| 14 | 01:28–01:35 | Recintos reais expressavam a ambição política da capital. |
-| 15 | 01:35–01:42 | O Lotus Mahal apresenta arquitetura singular. |
-| 16 | 01:42–01:49 | Estábulos monumentais revelam espaços da vida cortesã. |
-| 17 | 01:49–01:56 | Longas ruas comerciais ligavam templos e bairros. |
-| 18 | 01:56–02:03 | Comerciantes e artesãos davam vida à capital. |
-| 19 | 02:03–02:04 | [SILENCE — no narration] |
-| 20 | 02:04–02:10 | Imagine estas ruas cheias de vida. |
-| 21 | 02:10–02:16 | Hoje, as pedras preservam uma história extraordinária. |
-| 22 | 02:16–02:23 | Sob Krishnadevaraya, a influência imperial cresceu. |
-| 23 | 02:23–02:30 | Após a batalha de 1565, a capital sofreu devastação. |
-| 24 | 02:30–02:37 | Mas tradições culturais e religiosas continuaram. |
-| 25 | 02:37–02:44 | Hoje, Hampi é Patrimônio Mundial. |
-| 26 | 02:44–02:59 | Sua cidade de pedra ainda encanta. A seguir: Mesa Verde. |
-
 ### RU-RU — all 26 timed narration segments
 | Shot | Time | Narration |
 |---:|---|---|
@@ -440,17 +382,17 @@ The following 156 narration entries are complete EDITORIAL DRAFTS, not historica
 | 26 | 02:44–02:59 | Каменный город восхищает и сегодня. Далее — Меса-Верде. |
 
 ## 7. Localization, narration, captions and sound engineering
-- Create six truly native-sounding narrations: English EN, Simplified Chinese ZH-CN, German DE-DE, Latin American Spanish ES-419, Brazilian Portuguese PT-BR, Russian RU-RU. Use clear, neutral, slightly energetic documentary voices; native editor approval required.
-- Make a six-language pronunciation guide for Hampi, Vijayanagara, Vittala, Virupaksha, Tungabhadra, Krishnadevaraya, Talikota, Lotus Mahal and Mesa Verde. Confirm locally appropriate transliterations.
+- Create four truly native-sounding narrations: English EN, Simplified Chinese ZH-CN, German DE-DE, Russian RU-RU. Use clear, neutral, slightly energetic documentary voices; native editor approval required.
+- Make a four-language pronunciation guide for Hampi, Vijayanagara, Vittala, Virupaksha, Tungabhadra, Krishnadevaraya, Talikota, Lotus Mahal and Mesa Verde. Confirm locally appropriate transliterations.
 - Record/render each narration independently; do not merely change subtitles over an English voice track. Align to exact 26-shot timings, leaving shot 19 silent.
 - Subtitle files per locale: UTF-8 SRT and optionally ASS; 1–2 short lines, safe margins for YouTube Shorts UI, no forced overlap with architectural focal point; proper Chinese glyphs, German umlauts, Cyrillic and accents.
 - Use original score composed for this episode with clear six-act dynamics: intimate opening, swell at first reveal, nuanced middle, momentary silence, emotional Then & Now climax, restrained reflective ending.
 - Original environmental SFX only; do not download copyrighted recordings or claim speculative ancient music is historically authentic.
 - Target streaming loudness around −14 LUFS integrated and true peak no higher than −1 dBTP unless platform specification supersedes; dialogue intelligible across phone speakers.
-- Reconstruction label must be localized in all six versions and visually distinct from archaeological present-day views.
+- Reconstruction label must be localized in all four versions and visually distinct from archaeological present-day views.
 - Avoid religious stereotyping, anachronistic royal portraits, generic crowds presented as exact ethnic representations, and fabricated inscription translations.
 
-## 8. Six separately localized YouTube publishing kits and thumbnails
+## 8. Four separately localized YouTube publishing kits and thumbnails
 
 ### EN — complete publishing package
 - **Video title draft:** Hampi: The Lost Imperial Capital of Vijayanagara | 179s
@@ -482,26 +424,6 @@ The following 156 narration entries are complete EDITORIAL DRAFTS, not historica
 - **Localized thumbnail generation prompt:** Produce a wholly original 1080×1920 portrait image of the Vittala stone chariot and Hampi granite landscape at golden sunrise, accurate architecture and no people in foreground. Compose clean focal point; add only the above locale-specific headline in postproduction using properly licensed font, not AI-baked letters. Verify legibility at phone scale, contrast, culturally appropriate type, and no copyright-referenced image pixels.
 - **Native signoff:** independently check title length, natural idiom, spelling, pronunciation, thumbnail typography, tags, hashtags, cultural tone and description claim accuracy.
 
-### ES-419 — complete publishing package
-- **Video title draft:** Hampi: La magnífica capital de Vijayanagara | 179 s
-- **Description draft:** Descubre los templos, mercados y monumentos de Hampi, antigua capital de Vijayanagara. Las reconstrucciones históricas están identificadas. Source-backed history; AI-generated historical reconstructions are interpretations. Verify historical source credits and add them before publication.
-- **Search tags draft:** Hampi, Vijayanagara, historia de India, templo Vittala, arqueología, patrimonio mundial
-- **Hashtags:** #Hampi #Vijayanagara #Historia #India
-- **Pinned comment draft:** ¿Qué lugar de Hampi visitarías primero?
-- **Thumbnail text:** CIUDAD DE PIEDRA
-- **Localized thumbnail generation prompt:** Produce a wholly original 1080×1920 portrait image of the Vittala stone chariot and Hampi granite landscape at golden sunrise, accurate architecture and no people in foreground. Compose clean focal point; add only the above locale-specific headline in postproduction using properly licensed font, not AI-baked letters. Verify legibility at phone scale, contrast, culturally appropriate type, and no copyright-referenced image pixels.
-- **Native signoff:** independently check title length, natural idiom, spelling, pronunciation, thumbnail typography, tags, hashtags, cultural tone and description claim accuracy.
-
-### PT-BR — complete publishing package
-- **Video title draft:** Hampi: A magnífica capital de Vijayanagara | 179 s
-- **Description draft:** Explore os templos, mercados e monumentos de Hampi, antiga capital de Vijayanagara. Reconstruções históricas estão identificadas. Source-backed history; AI-generated historical reconstructions are interpretations. Verify historical source credits and add them before publication.
-- **Search tags draft:** Hampi, Vijayanagara, história da Índia, templo Vittala, arqueologia, patrimônio mundial
-- **Hashtags:** #Hampi #Vijayanagara #História #Índia
-- **Pinned comment draft:** Qual monumento de Hampi você visitaria primeiro?
-- **Thumbnail text:** CIDADE DE PEDRA
-- **Localized thumbnail generation prompt:** Produce a wholly original 1080×1920 portrait image of the Vittala stone chariot and Hampi granite landscape at golden sunrise, accurate architecture and no people in foreground. Compose clean focal point; add only the above locale-specific headline in postproduction using properly licensed font, not AI-baked letters. Verify legibility at phone scale, contrast, culturally appropriate type, and no copyright-referenced image pixels.
-- **Native signoff:** independently check title length, natural idiom, spelling, pronunciation, thumbnail typography, tags, hashtags, cultural tone and description claim accuracy.
-
 ### RU-RU — complete publishing package
 - **Video title draft:** Хампи: величественная столица Виджаянагара | 179 секунд
 - **Description draft:** Откройте для себя храмы, рынки и памятники Хампи — древней столицы Виджаянагарской империи. Реконструкции отмечены. Source-backed history; AI-generated historical reconstructions are interpretations. Verify historical source credits and add them before publication.
@@ -518,12 +440,12 @@ Episode_73_Hampi/
   research/{sources.md,claim_ledger.csv,visual_accuracy_checklist.md}
   prompts/{shot_01.md ... shot_26.md,thumbnail_EN.md ... thumbnail_RU-RU.md}
   assets/generated/{shot_01 ... shot_26}/
-  audio/{music_original/,sfx_original/,EN/,ZH-CN/,DE-DE/,ES-419/,PT-BR/,RU-RU/}
-  subtitles/{EN.srt,ZH-CN.srt,DE-DE.srt,ES-419.srt,PT-BR.srt,RU-RU.srt}
+  audio/{music_original/,sfx_original/,EN/,ZH-CN/,DE-DE/,RU-RU/}
+  subtitles/{EN.srt,ZH-CN.srt,DE-DE.srt,RU-RU.srt}
   project/{timeline_master.json,render_pipeline.py,provenance_manifest.csv}
-  exports/{EN.mp4,ZH-CN.mp4,DE-DE.mp4,ES-419.mp4,PT-BR.mp4,RU-RU.mp4}
-  thumbnails/{EN.png,ZH-CN.png,DE-DE.png,ES-419.png,PT-BR.png,RU-RU.png}
-  publishing/{EN.md,ZH-CN.md,DE-DE.md,ES-419.md,PT-BR.md,RU-RU.md}
+  exports/{EN.mp4,ZH-CN.mp4,DE-DE.mp4,RU-RU.mp4}
+  thumbnails/{EN.png,ZH-CN.png,DE-DE.png,RU-RU.png}
+  publishing/{EN.md,ZH-CN.md,DE-DE.md,RU-RU.md}
   qa/{ffprobe_reports/,frame_counts.csv,loudness_reports/,native_editor_signoffs/,rights_signoff.md}
 ```
 **Manifest fields:** asset_id, shot_id, model/tool, generation date, exact positive/negative prompt, seed if supported, source reference descriptions (not copyrighted pixels), generated path, editing steps, commercial terms reviewed, rights reviewer, approval status, SHA-256. Record audio provenance separately.
@@ -533,16 +455,16 @@ Episode_73_Hampi/
 2. Generate a detailed site-accurate 26-shot storyboard; have archaeological editor approve monuments and geography.
 3. Produce 26 original shot assets, three candidates per shot; inspect architecture, motion stability, anatomy and copyrighted-source contamination.
 4. Approve a master 179-second English edit with exact frame grid, two signature reveals and no forbidden historical inaccuracies.
-5. Finalize six independently localized scripts; native editors check meaning, culture, pronunciation, timing and historical accuracy.
-6. Generate/record six original voice tracks, SRTs and six music/SFX mixes, independently aligned to locked frames.
-7. Generate six original localized thumbnails and metadata sets, review each for natural wording and mobile legibility.
-8. Render six full exports; run automated frame, codec, audio, subtitle, visual-label and completeness checks.
+5. Finalize four independently localized scripts; native editors check meaning, culture, pronunciation, timing and historical accuracy.
+6. Generate/record four original voice tracks, SRTs and four music/SFX mixes, independently aligned to locked frames.
+7. Generate four original localized thumbnails and metadata sets, review each for natural wording and mobile legibility.
+8. Render four full exports; run automated frame, codec, audio, subtitle, visual-label and completeness checks.
 9. Have historical, linguistic, rights and technical reviewers sign off; archive reproducible project and provenance.
 
 ## 11. Technical QA acceptance tests
 Run `ffprobe` on every export: width=1080, height=1920, avg_frame_rate=30/1, r_frame_rate=30/1, duration=179.000 within container tolerance, and decoded video frame count exactly 5370. Decode to count frames; do not trust container metadata alone. Confirm audio AAC 48 kHz, full duration and no clipping. Confirm no black/frozen frames unless shot 19 deliberately still; no accidental repeated shot, jittering architecture or subtitle clipping.
 Check timeline boundaries in frames: 0,210,390,540,750,960,1170,1380,1590,1800,2010,2220,2430,2640,2850,3060,3270,3480,3690,3720,3900,4080,4290,4500,4710,4920,5370. Climax must be [3720,4080); shot 19 [3690,3720) is silent; final shot [4920,5370) exactly 450 frames.
-Check visual originality, site geography, source-backed monuments, UNESCO fact, 1565 framing, living Virupaksha worship, stone chariot depiction, reconstruction labeling in all six languages, native signoffs, rights signoffs and complete provenance. No source verification = NO RELEASE.
+Check visual originality, site geography, source-backed monuments, UNESCO fact, 1565 framing, living Virupaksha worship, stone chariot depiction, reconstruction labeling in all four languages, native signoffs, rights signoffs and complete provenance. No source verification = NO RELEASE.
 
 ## 12. Final Codex execution instruction
-Execute this as a full production assignment, not a proposal. Produce all requested assets, renders, subtitle and publishing files, and QA evidence. If the environment cannot generate a required AI image, video, voice or music, explicitly report the blocker, provide a reproducible prompt/job manifest and do not substitute copyrighted photos, stock or fabricated outputs. Preserve six-language quality and exact runtime; never silently relax requirements. Do not declare completion until every acceptance gate is passed.
+Execute this as a full production assignment, not a proposal. Produce all requested assets, renders, subtitle and publishing files, and QA evidence. If the environment cannot generate a required AI image, video, voice or music, explicitly report the blocker, provide a reproducible prompt/job manifest and do not substitute copyrighted photos, stock or fabricated outputs. Preserve four-language quality and exact runtime; never silently relax requirements. Do not declare completion until every acceptance gate is passed.

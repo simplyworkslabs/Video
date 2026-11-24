@@ -1,5 +1,7 @@
 # CODEX MASTER PRODUCTION PROMPT — EPISODE 63
 
+**Authoritative locale allowlist (revised):** EN (English), ZH (Simplified Chinese, zh-CN), DE (German, de-DE), RU (Russian, ru-RU). Use existing filename conventions for these four locales only. This overrides inherited pipeline locale defaults. Generate exactly four localized deliverable sets; do not create additional locales. Preserve existing historical outputs and published videos; do not delete them. Validate the locale set before generation and again in the final delivery manifest. The original six-act structure and episode-specific 26-shot timeline remain unchanged.
+
 ## Season 6: Architectural Icons of the World | Tower of London, United Kingdom
 
 **English title:** Tower of London — A Fortress of Kings, Prisoners, and Power  
@@ -9,7 +11,7 @@
 
 ## Mission and non-negotiable deliverables
 
-Produce SIX distinct localized YouTube Shorts: EN, ZH-CN, DE-DE, ES-419, PT-BR, RU-RU. Each is EXACTLY 179.000 seconds, 1080×1920 portrait, constant 30/1 fps, EXACTLY 5,370 frames, 26 shots and six narrative parts. Deliver six final MP4s with native-language VO, independently timed subtitles, locale-appropriate typography, original music/SFX, six localized thumbnails, platform metadata, source research log, visual provenance manifest, rights manifest, subtitle files, QC logs, and reproducible build scripts. No silent fallback to English. No delivery if any mandatory check fails.
+Produce FOUR distinct localized YouTube Shorts: EN, ZH-CN, DE-DE, RU-RU. Each is EXACTLY 179.000 seconds, 1080×1920 portrait, constant 30/1 fps, EXACTLY 5,370 frames, 26 shots and six narrative parts. Deliver four final MP4s with native-language VO, independently timed subtitles, locale-appropriate typography, original music/SFX, four localized thumbnails, platform metadata, source research log, visual provenance manifest, rights manifest, subtitle files, QC logs, and reproducible build scripts. No silent fallback to English. No delivery if any mandatory check fails.
 
 **Original visuals only:** Generate every visual plate with a properly licensed generative image/video system. Do not use stock footage, downloaded photographs, webcams, documentary clips, scraped artwork, or third-party images as final frames. Reference photographs may inform factual research where licensed for research but MUST NOT be embedded, traced, composited, or replicated. Do not generate modern logos or recognizable visitor faces. AI reconstructions must be transparently labeled as reconstructions.
 
@@ -239,9 +241,9 @@ Frame ranges are half-open [start,end), inclusive start and exclusive end. Each 
 
 **Edit/audio/caption direction:** 12-frame or shorter motivated transition at boundary without shifting shot duration; natural stone/river/footstep ambience as appropriate, music ducked below VO. Place localized caption in safe zone, maximum two lines. Human figures only when historically and ethically appropriate. QA: geometry, chronology, frame count, lighting continuity, no borrowed pixels, no temporal flicker.
 
-## Complete original narration drafts, shot-aligned in six languages
+## Complete original narration drafts, shot-aligned in four languages
 
-Each line corresponds to exactly one shot; punctuation and reading length are initial drafts, NOT evidence that recordings already fit. A native-language editor must adjust within factual meaning and test synthesized or recorded speech against shot duration; prefer meaningful pauses to unnaturally fast reading. All six versions should tell the same verified story but sound native, not mechanically translated. Keep pronunciation guides for place names and monarchs in per-locale notes. Do not narrate disputed claims as settled facts.
+Each line corresponds to exactly one shot; punctuation and reading length are initial drafts, NOT evidence that recordings already fit. A native-language editor must adjust within factual meaning and test synthesized or recorded speech against shot duration; prefer meaningful pauses to unnaturally fast reading. All four versions should tell the same verified story but sound native, not mechanically translated. Keep pronunciation guides for place names and monarchs in per-locale notes. Do not narrate disputed claims as settled facts.
 
 ### EN — Full 26-shot narration
 
@@ -405,114 +407,6 @@ Each line corresponds to exactly one shot; punctuation and reading length are in
 
 **26 [02:52–02:59]** Nicht nur Gefängnis oder Palast – sondern Zeuge von Macht und Zeit.
 
-### ES-419 — Full 26-shot narration
-
-**01 [00:00–00:06]** Antes de ser una capital moderna, Londres protegía su río con muros de piedra.
-
-**02 [00:06–00:12]** Junto al Támesis, una fortaleza sobrevivió a generaciones de gobernantes.
-
-**03 [00:12–00:18]** Sus puertas recibieron a reyes y también encerraron a prisioneros.
-
-**04 [00:18–00:25]** Esta es la Torre de Londres: casi mil años de poder grabados en piedra.
-
-**05 [00:25–00:32]** Tras la conquista normanda de 1066 surgió una nueva fortaleza real.
-
-**06 [00:32–00:39]** Guillermo el Conquistador inició la Torre Blanca a fines del siglo once.
-
-**07 [00:39–00:46]** Pero no era solo una fortaleza militar: también fue residencia real.
-
-**08 [00:46–00:53]** La capilla de San Juan conserva la sobria geometría normanda.
-
-**09 [00:53–01:00]** Durante siglos, distintos monarcas ampliaron las defensas.
-
-**10 [01:00–01:07]** Murallas, torres y un foso formaron un poderoso complejo defensivo.
-
-**11 [01:07–01:14]** La entrada fluvial conocida después como Puerta de los Traidores adquirió una fama sombría.
-
-**12 [01:14–01:21]** Muchas personas estuvieron presas aquí, en circunstancias muy distintas.
-
-**13 [01:21–01:28]** La desaparición de los Príncipes de la Torre sigue siendo un misterio histórico.
-
-**14 [01:28–01:35]** Ana Bolena fue ejecutada dentro de la fortaleza en 1536.
-
-**15 [01:35–01:42]** Hoy los cuervos forman parte de las leyendas de la Torre.
-
-**16 [01:42–01:49]** Los guardianes Yeoman Warders mantienen tradiciones y cuentan su historia.
-
-**17 [01:49–01:56]** La Torre también alberga las Joyas de la Corona británica.
-
-**18 [01:56–02:03]** Su brillo contrasta con historias de miedo y ambición.
-
-**19 [02:03–02:10]** De fortaleza normanda a palacio medieval, sus piedras vieron pasar los siglos.
-
-**20 [02:10–02:17]** De prisión real a monumento vivo, la Torre cambió de significado.
-
-**21 [02:17–02:24]** Sus muros perduran gracias a reparaciones, adaptaciones y conservación.
-
-**22 [02:24–02:31]** Hoy los visitantes recorren espacios antes reservados a reyes y funcionarios.
-
-**23 [02:31–02:38]** Más allá de las almenas, Londres se transformó junto al río.
-
-**24 [02:38–02:45]** Aquí la historia mezcla pruebas, memoria y leyendas.
-
-**25 [02:45–02:52]** Casi mil años después, la Torre sigue marcando el paisaje de Londres.
-
-**26 [02:52–02:59]** No es solo prisión ni palacio: es testigo del poder y del tiempo.
-
-### PT-BR — Full 26-shot narration
-
-**01 [00:00–00:06]** Antes de Londres virar uma metrópole, muralhas de pedra protegiam o rio.
-
-**02 [00:06–00:12]** Às margens do Tâmisa, uma fortaleza atravessou gerações de governantes.
-
-**03 [00:12–00:18]** Seus portões receberam reis e também se fecharam sobre prisioneiros.
-
-**04 [00:18–00:25]** Esta é a Torre de Londres: quase mil anos de poder gravados em pedra.
-
-**05 [00:25–00:32]** Após a conquista normanda de 1066, surgiu uma nova fortaleza real.
-
-**06 [00:32–00:39]** Guilherme, o Conquistador, iniciou a Torre Branca no fim do século onze.
-
-**07 [00:39–00:46]** Mas ela não era só uma fortaleza militar: também foi residência da realeza.
-
-**08 [00:46–00:53]** A capela de São João preserva a geometria sóbria da arquitetura normanda.
-
-**09 [00:53–01:00]** Ao longo dos séculos, monarcas ampliaram as defesas.
-
-**10 [01:00–01:07]** Muralhas, torres e um fosso formaram um complexo impressionante.
-
-**11 [01:07–01:14]** A entrada pelo rio, depois chamada de Portão dos Traidores, ganhou fama sombria.
-
-**12 [01:14–01:21]** Muitas pessoas ficaram presas aqui, em circunstâncias diferentes.
-
-**13 [01:21–01:28]** O desaparecimento dos Príncipes da Torre continua um mistério histórico.
-
-**14 [01:28–01:35]** Ana Bolena foi executada dentro da fortaleza em 1536.
-
-**15 [01:35–01:42]** Hoje, os corvos fazem parte das lendas da Torre.
-
-**16 [01:42–01:49]** Os guardas Yeoman Warders preservam tradições e contam sua história.
-
-**17 [01:49–01:56]** A Torre também abriga as Joias da Coroa britânica.
-
-**18 [01:56–02:03]** Seu brilho contrasta com histórias de medo e ambição.
-
-**19 [02:03–02:10]** De fortaleza normanda a palácio medieval, as pedras testemunharam mudanças.
-
-**20 [02:10–02:17]** De prisão real a monumento vivo, a Torre ganhou novos significados.
-
-**21 [02:17–02:24]** Suas muralhas sobreviveram graças a reparos, adaptações e conservação.
-
-**22 [02:24–02:31]** Hoje, visitantes percorrem espaços antes reservados a reis e autoridades.
-
-**23 [02:31–02:38]** Além das ameias, Londres mudou ao longo do Tâmisa.
-
-**24 [02:38–02:45]** Aqui, a história mistura evidências, memória e lendas.
-
-**25 [02:45–02:52]** Quase mil anos depois, a Torre ainda marca a paisagem de Londres.
-
-**26 [02:52–02:59]** Não é apenas prisão ou palácio: é testemunha do poder e do tempo.
-
 ### RU-RU — Full 26-shot narration
 
 **01 [00:00–00:06]** Прежде чем Лондон стал современным городом, его реку защищали каменные стены.
@@ -569,9 +463,9 @@ Each line corresponds to exactly one shot; punctuation and reading length are in
 
 ## Voice casting, localization, and subtitles
 
-Use native-speaker, documentary-style voices: EN neutral international English; ZH-CN standard Putonghua; DE-DE Standard German; ES-419 neutral Latin American Spanish (avoid Iberian vosotros); PT-BR natural Brazilian Portuguese; RU-RU standard Russian. Distinct natural rhythm, neutral but cinematic energy, restrained emotion. Record separate clean WAV at 48 kHz/24-bit per locale. No cloned voices without explicit documented permission. Native proofreader verifies cultural terminology, dates, grammar, pronunciation, and that translated titles do not introduce new claims. Generate shot-aligned transcript, sentence- or phrase-level SRT and WebVTT from final spoken WAV forced alignment; never generate subtitle timing from draft character counts. Maximum 2 lines, 42 Latin characters/line as guideline; Chinese about 16–20 Hanzi per line; Russian/German flexible with actual legibility checks. Use 3–6 word phrase chunks where possible; 0.8–4.0 seconds per card, no collision with UI safe zones. Maintain subtitles within x=90..990 and y=1400..1710; avoid platform UI at bottom. Add language-specific font fallback (e.g. Noto Sans CJK SC, Noto Sans, Noto Sans Cyrillic), license fonts and document license. White text with subtle dark stroke; no burned text generated in visual model.
+Use native-speaker, documentary-style voices: EN neutral international English; ZH-CN standard Putonghua; DE-DE Standard German; RU-RU standard Russian. Distinct natural rhythm, neutral but cinematic energy, restrained emotion. Record separate clean WAV at 48 kHz/24-bit per locale. No cloned voices without explicit documented permission. Native proofreader verifies cultural terminology, dates, grammar, pronunciation, and that translated titles do not introduce new claims. Generate shot-aligned transcript, sentence- or phrase-level SRT and WebVTT from final spoken WAV forced alignment; never generate subtitle timing from draft character counts. Maximum 2 lines, 42 Latin characters/line as guideline; Chinese about 16–20 Hanzi per line; Russian/German flexible with actual legibility checks. Use 3–6 word phrase chunks where possible; 0.8–4.0 seconds per card, no collision with UI safe zones. Maintain subtitles within x=90..990 and y=1400..1710; avoid platform UI at bottom. Add language-specific font fallback (e.g. Noto Sans CJK SC, Noto Sans, Noto Sans Cyrillic), license fonts and document license. White text with subtle dark stroke; no burned text generated in visual model.
 
-## On-screen typography and six-language text kit
+## On-screen typography and four-language text kit
 
 - **EN:** Opening: “THE TOWER OF LONDON”; midpoint: “A FORTRESS OF POWER”; closing: “HISTORY • MEMORY • LEGEND”.
 
@@ -579,9 +473,7 @@ Use native-speaker, documentary-style voices: EN neutral international English; 
 
 - **DE-DE:** Opening: “TOWER OF LONDON”; midpoint: “FESTUNG DER MACHT”; closing: “GESCHICHTE · ERINNERUNG · LEGENDE”.
 
-- **ES-419:** Opening: “TORRE DE LONDRES”; midpoint: “FORTALEZA DEL PODER”; closing: “HISTORIA · MEMORIA · LEYENDA”.
 
-- **PT-BR:** Opening: “TORRE DE LONDRES”; midpoint: “FORTALEZA DO PODER”; closing: “HISTÓRIA · MEMÓRIA · LENDA”.
 
 - **RU-RU:** Opening: “ЛОНДОНСКИЙ ТАУЭР”; midpoint: “КРЕПОСТЬ ВЛАСТИ”; closing: “ИСТОРИЯ · ПАМЯТЬ · ЛЕГЕНДА”.
 
@@ -589,9 +481,9 @@ Title at shot 04 only after reveal begins; small geographic/date lower-third at 
 
 ## Original music and sound design
 
-Compose or license exclusively for this project, with worldwide perpetual monetized social/video rights, including derivatives and all six language versions. Target one original master score with stems: low drone/river hush for shots 1–3; first brass-and-strings rise at 00:18; rhythmic architectural pulse for shots 5–10; sparse intimate strings for imprisonment shots 11–14; restrained folkloric texture for ravens; warm regal motif for jewels; second and strongest crescendo EXACTLY 02:04–02:16; quiet reflective resolution for 21–26. No identifiable copyrighted melodies, no falsely attributed medieval chant. SFX generated/recorded/licensed independently: river, wind, footfalls, distant bells, fabric, metal gate; keep historically implausible sounds out of reconstructions. Loudness target integrated -14 LUFS stereo (platform-oriented target, not universal rule), true peak <= -1 dBTP, dialogue intelligibility verified by listening; no music clipping. Provide stems, license IDs, prompt provenance, and mixing log.
+Compose or license exclusively for this project, with worldwide perpetual monetized social/video rights, including derivatives and all four language versions. Target one original master score with stems: low drone/river hush for shots 1–3; first brass-and-strings rise at 00:18; rhythmic architectural pulse for shots 5–10; sparse intimate strings for imprisonment shots 11–14; restrained folkloric texture for ravens; warm regal motif for jewels; second and strongest crescendo EXACTLY 02:04–02:16; quiet reflective resolution for 21–26. No identifiable copyrighted melodies, no falsely attributed medieval chant. SFX generated/recorded/licensed independently: river, wind, footfalls, distant bells, fabric, metal gate; keep historically implausible sounds out of reconstructions. Loudness target integrated -14 LUFS stereo (platform-oriented target, not universal rule), true peak <= -1 dBTP, dialogue intelligibility verified by listening; no music clipping. Provide stems, license IDs, prompt provenance, and mixing log.
 
-## Six localized YouTube publishing kits
+## Four localized YouTube publishing kits
 
 ### EN publishing kit
 **Title:** Tower of London: 1,000 Years of Kings, Prisoners & Power
@@ -632,32 +524,6 @@ Compose or license exclusively for this project, with worldwide perpetual moneti
 
 **Thumbnail prompt (DE-DE):** Generate original dramatic 9:16 close-to-wide view of authentic White Tower, sunrise shafts through mist, Thames-side context geographically credible, 35mm lens, detailed limestone, no crowds or logos, no borrowed photography, dark negative space for localized headline “TOWER OF LONDON”; composite localized text in editor, not AI model. Produce separate 1080×1920 Shorts cover and 1280×720 optional landscape social card with safe crop; no inaccurate fantasy architecture.
 
-### ES-419 publishing kit
-**Title:** Torre de Londres: casi 1,000 años de poder y misterio
-
-**Description:** De fortaleza normanda a palacio y prisión real: descubre su arquitectura e historia. Las reconstrucciones con IA son interpretativas. Add verified credits, AI reconstruction disclosure, and source list link before publishing.
-
-**Tags:** Torre de Londres,Torre Blanca,historia de Londres,arquitectura normanda,fortaleza real,documental
-
-**Hashtags:** #TorreDeLondres #Arquitectura #Historia #Shorts
-
-**Pinned comment:** ¿Qué historia de la Torre te sorprendió más?
-
-**Thumbnail prompt (ES-419):** Generate original dramatic 9:16 close-to-wide view of authentic White Tower, sunrise shafts through mist, Thames-side context geographically credible, 35mm lens, detailed limestone, no crowds or logos, no borrowed photography, dark negative space for localized headline “TORRE DE LONDRES”; composite localized text in editor, not AI model. Produce separate 1080×1920 Shorts cover and 1280×720 optional landscape social card with safe crop; no inaccurate fantasy architecture.
-
-### PT-BR publishing kit
-**Title:** Torre de Londres: quase mil anos de poder e mistérios
-
-**Description:** Da fortaleza normanda ao palácio e prisão real: conheça sua arquitetura e história. As reconstruções com IA são interpretativas. Add verified credits, AI reconstruction disclosure, and source list link before publishing.
-
-**Tags:** Torre de Londres,Torre Branca,história de Londres,arquitetura normanda,fortaleza real,documentário
-
-**Hashtags:** #TorreDeLondres #Arquitetura #História #Shorts
-
-**Pinned comment:** Qual história da Torre mais surpreendeu você?
-
-**Thumbnail prompt (PT-BR):** Generate original dramatic 9:16 close-to-wide view of authentic White Tower, sunrise shafts through mist, Thames-side context geographically credible, 35mm lens, detailed limestone, no crowds or logos, no borrowed photography, dark negative space for localized headline “TORRE DE LONDRES”; composite localized text in editor, not AI model. Produce separate 1080×1920 Shorts cover and 1280×720 optional landscape social card with safe crop; no inaccurate fantasy architecture.
-
 ### RU-RU publishing kit
 **Title:** Лондонский Тауэр: почти тысяча лет власти и тайн
 
@@ -677,23 +543,23 @@ For each generated plate, animation, SFX, score, VO, font, and graphic, write ma
 
 ## Render and automated QA
 
-Create reproducible script (Python + FFmpeg or equivalent) with deterministic frame trims. Render CFR 30 fps H.264 high-profile MP4 yuv420p, 1080×1920, 48 kHz stereo AAC 192–320 kb/s; faststart; sensible bitrate (12–20 Mbps target, adjust to motion). Verify with ffprobe exact video frame count=5370, avg_frame_rate=30/1, duration=179.000 ± one audio sample and no duplicated/missing frames at boundaries; verify all 26 shot starts/ends and signature moments frame 540 and frame 3720/4080. Run audio loudness/true peak check, black-frame detection, subtitle clipping, safe zone OCR or visual inspection, audio language matching, no abrupt silence, no SFX masking voice, no distorted AI geometry, no period anachronism, no copyright-bearing image source, no unsupported historical assertion. Verify subtitles exactly match final speech and no locale leaks (English title in non-English render except proper names). Produce contact sheet, timeline screenshots, metadata preview and six thumbnail previews. Human reviewer signs off historical, visual, localization, rights and technical checklists. If a check fails, fix and rerender; do not assert completed deliverables without actual files.
+Create reproducible script (Python + FFmpeg or equivalent) with deterministic frame trims. Render CFR 30 fps H.264 high-profile MP4 yuv420p, 1080×1920, 48 kHz stereo AAC 192–320 kb/s; faststart; sensible bitrate (12–20 Mbps target, adjust to motion). Verify with ffprobe exact video frame count=5370, avg_frame_rate=30/1, duration=179.000 ± one audio sample and no duplicated/missing frames at boundaries; verify all 26 shot starts/ends and signature moments frame 540 and frame 3720/4080. Run audio loudness/true peak check, black-frame detection, subtitle clipping, safe zone OCR or visual inspection, audio language matching, no abrupt silence, no SFX masking voice, no distorted AI geometry, no period anachronism, no copyright-bearing image source, no unsupported historical assertion. Verify subtitles exactly match final speech and no locale leaks (English title in non-English render except proper names). Produce contact sheet, timeline screenshots, metadata preview and four thumbnail previews. Human reviewer signs off historical, visual, localization, rights and technical checklists. If a check fails, fix and rerender; do not assert completed deliverables without actual files.
 
 ## Output folder contract
 
-`Episode_63_Tower_of_London/` contains `research/claims.csv`, `research/sources.md`, `visuals/shot_01...shot_26/`, `audio/music_stems/`, `audio/sfx/`, `locales/{EN,ZH-CN,DE-DE,ES-419,PT-BR,RU-RU}/{voice.wav,subtitles.srt,subtitles.vtt,thumbnail.png,metadata.md,final.mp4}`, `project/timeline.json`, `project/render.py`, `provenance/assets.jsonl`, `qa/ffprobe_reports/`, `qa/human_signoff.md`, `README.md`. Never fake nonexistent outputs. End Codex run with actual generated file paths, any unverified claims, license blockers, and precise QA pass/fail status.
+`Episode_63_Tower_of_London/` contains `research/claims.csv`, `research/sources.md`, `visuals/shot_01...shot_26/`, `audio/music_stems/`, `audio/sfx/`, `locales/{EN,ZH-CN,DE-DE,RU-RU}/{voice.wav,subtitles.srt,subtitles.vtt,thumbnail.png,metadata.md,final.mp4}`, `project/timeline.json`, `project/render.py`, `provenance/assets.jsonl`, `qa/ffprobe_reports/`, `qa/human_signoff.md`, `README.md`. Never fake nonexistent outputs. End Codex run with actual generated file paths, any unverified claims, license blockers, and precise QA pass/fail status.
 
 ## Acceptance criteria
 
-- [ ] All six separately localized final videos exist, each exactly 179 seconds/5370 frames/1080×1920/30 fps.
+- [ ] All four separately localized final videos exist, each exactly 179 seconds/5370 frames/1080×1920/30 fps.
 
 - [ ] The fixed 26-shot grid and both signature moments match exact frame boundaries.
 
 - [ ] All 26 shots are originally AI-generated and historically reviewed; no stock/webcam/downloaded final frames.
 
-- [ ] All six VO scripts are native-edited, factual, audible, time-fitted and subtitle-matched.
+- [ ] All four VO scripts are native-edited, factual, audible, time-fitted and subtitle-matched.
 
-- [ ] All six publishing kits, thumbnails, tags, descriptions, hashtags and pinned comments are complete.
+- [ ] All four publishing kits, thumbnails, tags, descriptions, hashtags and pinned comments are complete.
 
 - [ ] The Princes’ fate, raven tradition, Traitors’ Gate and medieval reconstructions are qualified accurately.
 

@@ -1,14 +1,16 @@
 # EPISODE 71 — EPHESUS: THE GREAT CITY OF THE ANCIENT MEDITERRANEAN
+
+**Mandatory locale allowlist:** EN (en-US), ZH-CN (ZH), DE-DE (DE), RU-RU (RU) only. This overrides inherited pipeline settings. Generate and validate exactly four localized deliverable sets; do not create other locales. Preserve existing files and published videos.
 ## Complete Codex Master Production Prompt | Season 7 — Lost Cities & Ancient Civilizations
 **Chinese title:** 以弗所：古代地中海的繁华都市  
 **Location:** Ephesus, near Selçuk, İzmir Province, Türkiye  
 **Codex configuration:** GPT-6.2 Sol · High reasoning  
-**Deliverables:** SIX independently localized 179-second vertical YouTube Shorts (EN, ZH-CN, DE-DE, ES-419, PT-BR, RU-RU).  
+**Deliverables:** FOUR independently localized 179-second vertical YouTube Shorts (EN, ZH-CN, DE-DE, RU-RU).  
 **Status:** Production-ready creative specification; all historical and language claims require final verification.
 
 ## 0. Mission and absolute requirements
 Tell the layered story of Ephesus as an ancient Mediterranean metropolis: its Hellenistic and Roman development, harbor, Library of Celsus, Great Theatre, Curetes Street, Terrace Houses, nearby Temple of Artemis, long-term religious and urban transformations, and archaeological legacy. Human-centered, visually spectacular, accurate and careful about uncertainty. Do not depict the whole city as suddenly destroyed or abandoned.
-- Deliver exactly SIX separately rendered, separately narrated, subtitled and packaged versions. Every edition requires its own native-language review, subtitle timing, thumbnail and metadata.
+- Deliver exactly FOUR separately rendered, separately narrated, subtitled and packaged versions. Every edition requires its own native-language review, subtitle timing, thumbnail and metadata.
 - Exactly 179 seconds per edition; 1080×1920 vertical, constant 30 fps, 5,370 frames, progressive MP4 H.264 high-quality with AAC 48kHz audio.
 - Exactly 26 shots in the fixed grid below: 3 shots of 6 seconds followed by 23 shots of 7 seconds. Six narrative parts. First reveal at 00:18–00:25; second climax at 02:04–02:16, which crosses shots 19–20.
 - 100% originally AI-generated visuals, with no stock, downloaded images, webcam, existing movie footage, scraped visual assets, copyrighted reference imagery embedded in deliverables, or unlicensed art. Reference websites and photographs may be consulted for factual verification only, not copied into production.
@@ -70,7 +72,7 @@ Intervals are half-open [start,end). The six movements are editorial, not a reas
 
 **Critical timing:** first reveal frames [540,750) = 00:18–00:25. Second climax frames [3720,4080) = 02:04–02:16. Shot 19 is 02:03–02:10, shot 20 is 02:10–02:17: start and end the climax at sub-shot keyframes, not the edit boundaries.
 
-## 4. Twenty-six distinct, detailed AI visual-generation briefs
+## 4. Twenty-four distinct, detailed AI visual-generation briefs
 **Global style prefix:** wholly original AI-generated photorealistic cinematic archaeology documentary, Ephesus in western Türkiye, correct Mediterranean landscape and architecture, vertical 9:16, high-resolution, realistic natural light, coherent perspective, authentic weathered marble and stone, original scene composition, clean plate without text, no watermark.
 **Global negative prompt:** no Petra rock-cut treasury, no Pompeii Vesuvius, no Greek Parthenon substituted for Artemis temple, no Roman Colosseum substituted for Great Theatre, no modern waterfront placed beside Ephesus ruins, no invented inscriptions, no magical architecture, no fake exact port maps, no copied photos, no stock images, no modern tourists in ancient scenes, no exaggerated disasters, no unlicensed art.
 
@@ -260,7 +262,7 @@ Editorial drafts require source review, native VO rehearsal and word-count/timin
 **26 [02:52–02:59]:** Ephesus reminds us that a great city is more than its surviving stone.
 
 ## 6. Complete localized narration drafts — 26 segments per language
-The 5 translated versions below are full independent first-pass drafts, not machine-locked final copy. Six native-language editors must proof pronunciation, facts, idiom and timing; maintain each shot’s meaning and the exact fixed grid. Avoid misleading language about unproven history.
+The 5 translated versions below are full independent first-pass drafts, not machine-locked final copy. Four native-language editors must proof pronunciation, facts, idiom and timing; maintain each shot’s meaning and the exact fixed grid. Avoid misleading language about unproven history.
 ### ZH-CN — complete 26-line draft
 **01 [00:00–00:06]:** 在土耳其西部，一条大理石街道仍保留着古城的痕迹。
 **02 [00:06–00:12]:** 几个世纪以来，以弗所连接着地中海的贸易、信仰与人群。
@@ -317,62 +319,6 @@ The 5 translated versions below are full independent first-pass drafts, not mach
 **25 [02:45–02:52]:** Hinter jedem Monument standen Menschen, die es bauten und nutzten.
 **26 [02:52–02:59]:** Ephesos erinnert uns: Eine große Stadt ist mehr als ihre Steine.
 
-### ES-419 — complete 26-line draft
-**01 [00:00–00:06]:** Una calle de mármol en el oeste de Turquía conserva huellas de una ciudad antigua.
-**02 [00:06–00:12]:** Durante siglos, Éfeso conectó el comercio, la religión y a las personas del Mediterráneo.
-**03 [00:12–00:18]:** Sus piedras sobrevivientes evocan una ciudad llena de vida.
-**04 [00:18–00:25]:** Entonces aparece la magnífica Biblioteca de Celso.
-**05 [00:25–00:32]:** La historia de esta región comenzó mucho antes de las ruinas romanas.
-**06 [00:32–00:39]:** En época helenística, la ciudad adquirió una nueva forma urbana.
-**07 [00:39–00:46]:** Bajo Roma, Éfeso se convirtió en una próspera metrópolis provincial.
-**08 [00:46–00:53]:** Su puerto conectaba a comerciantes y viajeros con el mundo mediterráneo.
-**09 [00:53–01:00]:** Tiendas, talleres y espacios públicos animaban la vida cotidiana.
-**10 [01:00–01:07]:** La Biblioteca de Celso sigue siendo uno de sus grandes monumentos.
-**11 [01:07–01:14]:** Fue construida en el siglo segundo para honrar al funcionario romano Celso.
-**12 [01:14–01:21]:** Su elegante fachada habla de conocimiento y prestigio cívico.
-**13 [01:21–01:28]:** El Gran Teatro reunía a enormes públicos en la ladera.
-**14 [01:28–01:35]:** Su arquitectura integraba los espectáculos a la vida urbana.
-**15 [01:35–01:42]:** En la calle de los Curetes se encontraban monumentos y actividad cotidiana.
-**16 [01:42–01:49]:** Las Casas de la Terraza revelan viviendas refinadas y rica decoración.
-**17 [01:49–01:56]:** Cerca se alzaba el célebre Templo de Artemisa.
-**18 [01:56–02:03]:** Éfeso también presenció grandes cambios en la vida religiosa.
-**19 [02:03–02:10]:** Imagina estas calles rodeadas de edificios y multitudes.
-**20 [02:10–02:17]:** Los siglos transforman la ciudad, pero su trazado todavía permanece.
-**21 [02:17–02:24]:** Los sedimentos cambiaron la costa y el acceso al mar.
-**22 [02:24–02:31]:** Terremotos, comercio y cambios políticos transformaron la vida urbana.
-**23 [02:31–02:38]:** La arqueología sigue investigando su historia de muchas etapas.
-**24 [02:38–02:45]:** Hoy Éfeso está protegido como patrimonio cultural de la humanidad.
-**25 [02:45–02:52]:** Detrás de cada monumento hubo personas que lo construyeron y utilizaron.
-**26 [02:52–02:59]:** Éfeso nos recuerda que una ciudad es mucho más que sus piedras.
-
-### PT-BR — complete 26-line draft
-**01 [00:00–00:06]:** Uma rua de mármore no oeste da Turquia guarda vestígios de uma cidade antiga.
-**02 [00:06–00:12]:** Durante séculos, Éfeso conectou comércio, religião e pessoas do Mediterrâneo.
-**03 [00:12–00:18]:** As pedras que restaram evocam uma cidade cheia de vida.
-**04 [00:18–00:25]:** Então surge a magnífica Biblioteca de Celso.
-**05 [00:25–00:32]:** A história da região começou muito antes das ruínas romanas atuais.
-**06 [00:32–00:39]:** Na época helenística, a cidade ganhou uma nova organização urbana.
-**07 [00:39–00:46]:** Sob Roma, Éfeso tornou-se uma próspera metrópole provincial.
-**08 [00:46–00:53]:** Seu porto ligava comerciantes e viajantes ao mundo mediterrâneo.
-**09 [00:53–01:00]:** Lojas, oficinas e espaços públicos movimentavam o cotidiano.
-**10 [01:00–01:07]:** A Biblioteca de Celso continua sendo um de seus grandes monumentos.
-**11 [01:07–01:14]:** Construída no século segundo, homenageava o oficial romano Celso.
-**12 [01:14–01:21]:** Sua fachada elegante revela a importância do conhecimento e do prestígio.
-**13 [01:21–01:28]:** O Grande Teatro recebia multidões na encosta.
-**14 [01:28–01:35]:** Sua arquitetura fazia dos espetáculos parte da vida urbana.
-**15 [01:35–01:42]:** Na Rua dos Curetes, monumentos e atividades cotidianas se encontravam.
-**16 [01:42–01:49]:** As Casas do Terraço revelam moradias sofisticadas e decoração elaborada.
-**17 [01:49–01:56]:** Perto dali ficava o famoso Templo de Ártemis.
-**18 [01:56–02:03]:** Éfeso também testemunhou grandes mudanças na vida religiosa.
-**19 [02:03–02:10]:** Imagine essas ruas cercadas por edifícios e multidões.
-**20 [02:10–02:17]:** Os séculos mudam a cidade, mas seu traçado ainda pode ser visto.
-**21 [02:17–02:24]:** Sedimentos transformaram a costa e o acesso ao mar.
-**22 [02:24–02:31]:** Terremotos, comércio e mudanças políticas remodelaram a vida urbana.
-**23 [02:31–02:38]:** A arqueologia continua investigando sua história em muitas camadas.
-**24 [02:38–02:45]:** Hoje, Éfeso é protegido como patrimônio cultural da humanidade.
-**25 [02:45–02:52]:** Por trás de cada monumento havia pessoas que o construíram e utilizaram.
-**26 [02:52–02:59]:** Éfeso nos lembra que uma cidade é muito mais que suas pedras.
-
 ### RU-RU — complete 26-line draft
 **01 [00:00–00:06]:** Мраморная улица на западе Турции хранит следы древнего города.
 **02 [00:06–00:12]:** Веками Эфес связывал торговлю, верования и людей Средиземноморья.
@@ -403,12 +349,12 @@ The 5 translated versions below are full independent first-pass drafts, not mach
 
 ## 7. Captions, graphics and sound — per-language deliverables
 - Produce separate native VO WAV 48kHz, individual SRT and ASS caption files for each language. Align subtitle timings to the recorded voice, not to English timing. Provide phrase-level highlighting where practical and no offscreen captions.
-- EN label: “Historical reconstruction”; ZH-CN: “历史复原示意”; DE-DE: “Historische Rekonstruktion”; ES-419: “Reconstrucción histórica”; PT-BR: “Reconstrução histórica”; RU-RU: “Историческая реконструкция”. Apply whenever depicting interpreted ancient scenes, particularly 00:18–00:25 if reconstructed and 02:04–02:16.
+- EN label: “Historical reconstruction”; ZH-CN: “历史复原示意”; DE-DE: “Historische Rekonstruktion”; RU-RU: “Историческая реконструкция”. Apply whenever depicting interpreted ancient scenes, particularly 00:18–00:25 if reconstructed and 02:04–02:16.
 - Typography: licensed Noto Sans family where suitable, Noto Sans CJK SC for Chinese, Cyrillic-capable Noto Sans for Russian; ensure no unsupported glyphs. Keep title/captions in mobile-safe area with contrast and modest shadow.
 - Soundscape: original or appropriately licensed score, footsteps on stone, subdued crowd beds for labeled reconstructions, Mediterranean wind; mix narration intelligibly. No stolen field recordings or fabricated “authentic ancient music” claims.
 - Render original opening and closing typography separately for each language. No untranslated EN graphics left in other editions.
 
-## 8. Six unique localized thumbnails and YouTube publishing kits
+## 8. Four unique localized thumbnails and YouTube publishing kits
 ### EN — thumbnail and metadata
 **Thumbnail overlay:** EPHESUS / A CITY REBORN
 **Original AI thumbnail prompt:** Generate a new, independent 1080×1920 original cinematic image featuring the Library of Celsus in its correct Ephesian setting at golden hour, believable marble proportions, Curetes Street as context, dramatic but natural sky with text-safe area, no built-in lettering, no third-party photos, no watermark. Composite locale-specific typography after generation. Do not reuse the same rendered art across locales without separately validating adaptation and uniqueness.
@@ -436,24 +382,6 @@ The 5 translated versions below are full independent first-pass drafts, not mach
 **Search tags:** Ephesus, Efes, Library of Celsus, Ephesos, ancient Roman city, Great Theatre, Curetes Street, Temple of Artemis, archaeology, Türkiye, ancient Mediterranean, historical reconstruction; localize keywords for this language.
 **Pinned comment:** Welches Bauwerk von Ephesos fasziniert dich am meisten?
 
-### ES-419 — thumbnail and metadata
-**Thumbnail overlay:** ÉFESO / UNA CIUDAD RENACE
-**Original AI thumbnail prompt:** Generate a new, independent 1080×1920 original cinematic image featuring the Library of Celsus in its correct Ephesian setting at golden hour, believable marble proportions, Curetes Street as context, dramatic but natural sky with text-safe area, no built-in lettering, no third-party photos, no watermark. Composite locale-specific typography after generation. Do not reuse the same rendered art across locales without separately validating adaptation and uniqueness.
-**Title:** Éfeso: La gran ciudad del Mediterráneo antiguo | Ep. 71
-**Description:** Descubre la Biblioteca de Celso, el Gran Teatro y la calle de los Curetes. Reconstrucciones históricas interpretativas muestran la vida de una gran ciudad antigua. Season 7 · Episode 71. Original AI-generated visuals. Interpretive historical reconstructions are labeled.
-**Hashtags:** #Ephesus #AncientCivilizations #LostCities #Archaeology #HistoryShorts
-**Search tags:** Ephesus, Efes, Library of Celsus, Ephesos, ancient Roman city, Great Theatre, Curetes Street, Temple of Artemis, archaeology, Türkiye, ancient Mediterranean, historical reconstruction; localize keywords for this language.
-**Pinned comment:** ¿Qué lugar de Éfeso te gustaría conocer primero?
-
-### PT-BR — thumbnail and metadata
-**Thumbnail overlay:** ÉFESO / A CIDADE REVIVE
-**Original AI thumbnail prompt:** Generate a new, independent 1080×1920 original cinematic image featuring the Library of Celsus in its correct Ephesian setting at golden hour, believable marble proportions, Curetes Street as context, dramatic but natural sky with text-safe area, no built-in lettering, no third-party photos, no watermark. Composite locale-specific typography after generation. Do not reuse the same rendered art across locales without separately validating adaptation and uniqueness.
-**Title:** Éfeso: A grande cidade do Mediterrâneo antigo | Ep. 71
-**Description:** Conheça a Biblioteca de Celso, o Grande Teatro e a Rua dos Curetes. Reconstruções históricas interpretativas revelam a vida da antiga metrópole. Season 7 · Episode 71. Original AI-generated visuals. Interpretive historical reconstructions are labeled.
-**Hashtags:** #Ephesus #AncientCivilizations #LostCities #Archaeology #HistoryShorts
-**Search tags:** Ephesus, Efes, Library of Celsus, Ephesos, ancient Roman city, Great Theatre, Curetes Street, Temple of Artemis, archaeology, Türkiye, ancient Mediterranean, historical reconstruction; localize keywords for this language.
-**Pinned comment:** Qual lugar de Éfeso você gostaria de conhecer primeiro?
-
 ### RU-RU — thumbnail and metadata
 **Thumbnail overlay:** ЭФЕС / ГОРОД ОЖИВАЕТ
 **Original AI thumbnail prompt:** Generate a new, independent 1080×1920 original cinematic image featuring the Library of Celsus in its correct Ephesian setting at golden hour, believable marble proportions, Curetes Street as context, dramatic but natural sky with text-safe area, no built-in lettering, no third-party photos, no watermark. Composite locale-specific typography after generation. Do not reuse the same rendered art across locales without separately validating adaptation and uniqueness.
@@ -471,7 +399,7 @@ Episode_71_Ephesus/
   prompts/shot_01.md ... shot_26.md
   assets/shot_01/ ... shot_26/
   audio/music_original_or_licensed.wav, sfx_rights.csv
-  locales/EN/; ZH-CN/; DE-DE/; ES-419/; PT-BR/; RU-RU/
+  locales/EN/; ZH-CN/; DE-DE/; RU-RU/
     narration_script.md, narration.wav, subtitles.srt, captions.ass
     thumbnail.png, publishing_kit.md, pinned_comment.txt
     Episode_71_Ephesus_<LOCALE>_179s_1080x1920.mp4
@@ -485,13 +413,13 @@ Episode_71_Ephesus/
 **Gate A — Historical research:** Verify all key claims against UNESCO, Ephesos archaeological research and reputable publications; document contested interpretations and the site’s modern restorations.
 **Gate B — Storyboard:** Create exact 26-shot 5,370-frame animatic. Explicitly reserve [540,750) for first reveal and [3720,4080) for second climax. Approve camera positions and accurate site geography.
 **Gate C — Generate visuals:** Produce 26 original AI plates or animated sequences; document prompts, seeds, commercial rights, and model terms; run archaeological and continuity checks.
-**Gate D — Localization:** Native reviewers adapt all six scripts, record separate voiceovers, time subtitles, and approve culturally appropriate titles, captions, thumbnails and metadata.
+**Gate D — Localization:** Native reviewers adapt all four scripts, record separate voiceovers, time subtitles, and approve culturally appropriate titles, captions, thumbnails and metadata.
 **Gate E — Audio and graphics:** Compose/license music, create original sound beds, integrate localization-safe historical reconstruction labels and original series branding.
-**Gate F — Render:** Deliver six individual MP4 videos exactly 179 seconds each at 1080×1920, 30fps constant, 5,370 frames; no combined multilingual video.
+**Gate F — Render:** Deliver four individual MP4 videos exactly 179 seconds each at 1080×1920, 30fps constant, 5,370 frames; no combined multilingual video.
 **Gate G — QA and handoff:** ffprobe frame-count and duration checks; manual architectural, language, copyright/provenance and audio checks; rerender any failed edition; issue auditable production report.
 
 ## 11. Acceptance tests — no exceptions
-- Six final MP4s, six VO tracks, six SRTs, six ASS caption files, six thumbnails, six publishing kits, six native-language approvals, 26 original shot asset sets, rights and historical source manifests.
+- Four final MP4s, four VO tracks, four SRTs, four ASS caption files, four thumbnails, four publishing kits, four native-language approvals, 26 original shot asset sets, rights and historical source manifests.
 - Every MP4: 1080×1920, 30/1 fps, 5,370 decoded video frames, 179.000 seconds video timeline, correct audio tail and no black end-frame artifacts.
 - All 26 shot cuts match grid exactly. Signature first reveal 00:18–00:25 and second climax 02:04–02:16 are visually clear and frame-accurate.
 - Library of Celsus is correctly identified; its restored modern facade is not falsely claimed untouched; Great Theatre and Temple of Artemis locations are not conflated.
@@ -514,4 +442,4 @@ Episode_71_Ephesus/
 | “All ruins are completely original, never restored” | Acknowledge conservation and reconstruction where relevant |
 
 ## 13. Final execution directive
-Codex: execute the complete production workflow, not merely planning. Create all six independently localized final 179-second videos and every supporting file. Research and qualify uncertain history before rendering; reject visually attractive but inaccurate reconstructions; document all generated assets and commercial-use rights. If the environment lacks required generation/rendering tools, state exact blockers and deliver all feasible verified preparatory artifacts without falsely claiming completed videos. Return an auditable manifest with all six render paths, 5,370-frame checks, language reviews and historical sources. Next episode: Episode 72 — Mohenjo-daro, Pakistan.
+Codex: execute the complete production workflow, not merely planning. Create all four independently localized final 179-second videos and every supporting file. Research and qualify uncertain history before rendering; reject visually attractive but inaccurate reconstructions; document all generated assets and commercial-use rights. If the environment lacks required generation/rendering tools, state exact blockers and deliver all feasible verified preparatory artifacts without falsely claiming completed videos. Return an auditable manifest with all four render paths, 5,370-frame checks, language reviews and historical sources. Next episode: Episode 72 — Mohenjo-daro, Pakistan.

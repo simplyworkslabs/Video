@@ -1,8 +1,10 @@
 # EPISODE 62 — ST. PETER’S BASILICA | CODEX MASTER PRODUCTION PROMPT
+
+**Authoritative locale allowlist (revised):** EN (English), ZH (Simplified Chinese, zh-CN), DE (German, de-DE), RU (Russian, ru-RU). Use existing filename conventions for these four locales only. This overrides inherited pipeline locale defaults. Generate exactly four localized deliverable sets; do not create additional locales. Preserve existing historical outputs and published videos; do not delete them. Validate the locale set before generation and again in the final delivery manifest. The original six-act structure and episode-specific 26-shot timeline remain unchanged.
 **Production agent:** GPT-6.2 Sol; reasoning effort HIGH. **Execute the complete production independently**, using this as the controlling brief. Do not silently omit deliverables. If a capability is unavailable, report the precise blocker and preserve reproducible intermediate files; never pretend a render or fact check succeeded.
 
 ## 1. Creative and factual mandate
-Create six SEPARATE localized documentary Shorts: English (EN), Simplified Chinese (ZH-CN), German (DE-DE), Latin American Spanish (ES-419), Brazilian Portuguese (PT-BR), Russian (RU-RU). Every version is exactly 179.000 seconds, 1080×1920 portrait, CFR 30 fps, exactly 5,370 frames. Six narrative acts, 26 shots, locked timing grid below. First reveal exactly 00:18–00:25; second climax exactly 02:04–02:16. Do not change shot boundaries. Produce wholly original AI-generated imagery/video and original/licensed sound; no downloaded photos, stock, webcams, documentary clips, traced artworks, or existing soundtrack recordings. AI generation does not itself guarantee freedom from IP claims: review model/provider terms and outputs.
+Create four SEPARATE localized documentary Shorts: English (EN), Simplified Chinese (ZH-CN), German (DE-DE), Russian (RU-RU). Every version is exactly 179.000 seconds, 1080×1920 portrait, CFR 30 fps, exactly 5,370 frames. Six narrative acts, 26 shots, locked timing grid below. First reveal exactly 00:18–00:25; second climax exactly 02:04–02:16. Do not change shot boundaries. Produce wholly original AI-generated imagery/video and original/licensed sound; no downloaded photos, stock, webcams, documentary clips, traced artworks, or existing soundtrack recordings. AI generation does not itself guarantee freedom from IP claims: review model/provider terms and outputs.
 **Story thesis:** From a site of early Christian tradition to a Renaissance/Baroque landmark built by successive generations; distinguish tradition from archaeological certainty, Michelangelo’s design from later dome completion, and basilica from the independent Vatican State. Respect religious context without proselytizing. Do not suggest the basilica is Rome’s cathedral (that is St John Lateran).
 **Six acts:** I 00:00–00:25 The question and reveal; II 00:25–00:53 Ancient origins and 1506 restart; III 00:53–01:35 Structural and dome design; IV 01:35–02:03 Nave and Bernini interior; V 02:03–02:16 generation-spanning climax; VI 02:16–02:59 Square, legacy and closing.
 ## 2. Required research and verification gate
@@ -116,7 +118,7 @@ For EVERY shot: generate original portrait-native 1080×1920 (or higher then cro
 **AI generation prompt:** Original cinematic documentary frame of St. Peter’s Basilica / Vatican architectural history. Slow retreat from square toward skyline, text title and thoughtful final question; hold last frame clean. Render as vertical 9:16 with accurate physical scale, high-detail stone/bronze material response, coherent realistic illumination, restrained filmic color, careful architectural symmetry, clean negative space for localized titles. The location, era and construction state must match this shot specifically; no compositing from external photographs.
 **Motion and edit:** Design a continuous, deliberate 3D camera movement or subtle layered parallax; natural focal-length perspective, no impossible geometry. Preserve the exact time window, cut cleanly at its end. **Sound:** original spatial ambience appropriate to location, low beneath narration; score intensity follows act. **QA:** inspect opening, midpoint, and last frame for structural continuity, image artifacts and historical plausibility.
 
-## 4. Six fully localized narration drafts — one line per shot
+## 4. Four fully localized narration drafts — one line per shot
 These are complete editorial draft lines mapped one-to-one to the locked shot grid, not interchangeable translations. Narrators must speak naturally, with language-specific prosody and correct names. During voice recording, test each line against its allocated shot seconds; if a line cannot fit naturally, revise *within its language* while preserving meaning and verification. Never accelerate speech unnaturally or shift shot boundaries. At climax, allow music and imagery to breathe; shorten narration as needed without changing facts. All final localized wording must be copyedited by fluent reviewers.
 
 ### EN — complete 26-shot narration
@@ -203,62 +205,6 @@ These are complete editorial draft lines mapped one-to-one to the locked shot gr
 25. **02:37–02:44** Ihre Größe zeigt sich nicht nur in Maßen, sondern im Können zahlloser Hände.
 26. **02:44–02:59** Manche Gebäude überdauern ihre Schöpfer und tragen deren Ideen weiter.
 
-### ES-419 — complete 26-shot narration
-01. **00:00–00:07** Antes de que Roma tuviera su perfil actual, la colina del Vaticano guardaba una tradición profunda.
-02. **00:07–00:13** Los cristianos creían que allí estaba enterrado el apóstol Pedro.
-03. **00:13–00:18** En el siglo cuarto se construyó una primera basílica en ese lugar.
-04. **00:18–00:25** Pero el edificio actual nació de una ambición mucho mayor.
-05. **00:25–00:32** En 1506, el papa Julio Segundo inició una nueva basílica.
-06. **00:32–00:39** El proyecto atravesó generaciones y cambió con cada arquitecto.
-07. **00:39–00:46** Bramante imaginó una iglesia monumental de planta central.
-08. **00:46–00:53** Sus sucesores replantearon la geometría, la estructura y las necesidades ceremoniales.
-09. **00:53–01:00** Enormes pilares debían sostener el peso de una gran cúpula.
-10. **01:00–01:07** Miguel Ángel asumió el desafío y transformó el diseño con extraordinaria claridad.
-11. **01:07–01:14** Sin embargo, murió antes de que terminaran la cúpula.
-12. **01:14–01:21** Giacomo della Porta y Domenico Fontana la completaron en 1590.
-13. **01:21–01:28** Desde afuera, sus nervaduras guían la mirada hacia la linterna sobre Roma.
-14. **01:28–01:35** Desde adentro, la ingeniería se convierte en una experiencia espacial inmensa.
-15. **01:35–01:42** Carlo Maderno extendió la nave y creó un largo recorrido ceremonial.
-16. **01:42–01:49** La nueva basílica fue consagrada en 1626.
-17. **01:49–01:56** Después, Bernini creó un centro visual deslumbrante: el baldaquino de bronce.
-18. **01:56–02:03** Sus columnas salomónicas enmarcan el altar, pero no sostienen la cúpula.
-19. **02:03–02:04** Afuera, las grandes columnatas de Bernini dieron forma a la plaza de San Pedro.
-20. **02:04–02:10** Nunca fue la obra de un solo arquitecto.
-21. **02:10–02:16** Sus planos se dibujaron, debatieron, construyeron y modificaron una y otra vez.
-22. **02:16–02:23** Durante más de un siglo, los trazos sobre papel se volvieron piedra.
-23. **02:23–02:30** Hoy, la cúpula sigue atrayendo miradas y la plaza sigue reuniendo personas.
-24. **02:30–02:37** La basílica es un lugar de culto activo y una obra maestra de arquitectura.
-25. **02:37–02:44** Su grandeza no depende solo del tamaño, sino del talento de incontables manos.
-26. **02:44–02:59** Algunos edificios sobreviven a sus creadores y mantienen vivos sus sueños.
-
-### PT-BR — complete 26-shot narration
-01. **00:00–00:07** Antes de Roma ganhar sua silhueta atual, a colina do Vaticano já guardava uma tradição profunda.
-02. **00:07–00:13** Os cristãos acreditavam que o apóstolo Pedro estava sepultado ali.
-03. **00:13–00:18** No século quatro, uma antiga basílica foi construída naquele local.
-04. **00:18–00:25** Mas o edifício de hoje nasceu de uma ambição ainda maior.
-05. **00:25–00:32** Em 1506, o papa Júlio Segundo iniciou uma nova basílica.
-06. **00:32–00:39** A obra atravessaria gerações e mudaria com seus arquitetos.
-07. **00:39–00:46** Bramante imaginou uma igreja monumental de planta centralizada.
-08. **00:46–00:53** Projetistas posteriores repensaram sua geometria, estrutura e função cerimonial.
-09. **00:53–01:00** Pilares gigantescos precisavam suportar o peso de uma cúpula colossal.
-10. **01:00–01:07** Michelangelo assumiu esse desafio e reformulou o projeto com grande clareza.
-11. **01:07–01:14** Mas ele morreu antes da conclusão da cúpula.
-12. **01:14–01:21** Giacomo della Porta e Domenico Fontana a concluíram em 1590.
-13. **01:21–01:28** Do lado de fora, as nervuras conduzem o olhar até a lanterna sobre Roma.
-14. **01:28–01:35** Por dentro, a engenharia se transforma numa experiência espacial impressionante.
-15. **01:35–01:42** Carlo Maderno ampliou a nave e criou um longo eixo processional.
-16. **01:42–01:49** A nova basílica foi consagrada em 1626.
-17. **01:49–01:56** Depois, Bernini criou um foco visual extraordinário: o baldaquino de bronze.
-18. **01:56–02:03** Suas colunas espiraladas emolduram o altar, mas não sustentam a cúpula.
-19. **02:03–02:04** Do lado de fora, as colunatas de Bernini moldaram a Praça de São Pedro.
-20. **02:04–02:10** Essa nunca foi a conquista de um único arquiteto.
-21. **02:10–02:16** Os planos foram desenhados, debatidos, construídos e modificados várias vezes.
-22. **02:16–02:23** Ao longo de mais de um século, desenhos se transformaram em pedra.
-23. **02:23–02:30** Hoje, a cúpula ainda atrai olhares, e a praça reúne pessoas.
-24. **02:30–02:37** A basílica continua sendo um local de culto e um marco da arquitetura.
-25. **02:37–02:44** Sua grandeza está não apenas no tamanho, mas na habilidade de inúmeras mãos.
-26. **02:44–02:59** Alguns edifícios sobrevivem a seus criadores e levam seus sonhos adiante.
-
 ### RU-RU — complete 26-shot narration
 01. **00:00–00:07** Задолго до появления привычного силуэта Рима Ватиканский холм был связан с важным преданием.
 02. **00:07–00:13** Христиане верили, что здесь похоронен апостол Пётр.
@@ -288,12 +234,12 @@ These are complete editorial draft lines mapped one-to-one to the locked shot gr
 26. **02:44–02:59** Некоторые здания переживают создателей и несут их мечты в будущее.
 
 ## 5. Localization, subtitles and on-screen typography
-Create EN, ZH-CN, DE-DE, ES-419, PT-BR and RU-RU voiceovers, one native-quality speaker per language; no bilingual tracks. Validate proper nouns, pronunciation and historical dates. Subtitle each exact spoken word in that language with word- or phrase-level alignment; export UTF-8 .srt AND .vtt per locale plus burned-in version. Split at syntactic pauses; target <=2 lines, comfortable reading speed; no translation-only captions that differ from spoken text. Chinese use simplified characters; Spanish Latin American vocabulary; Portuguese Brazilian; German and Russian proper diacritics. Font licenses must permit commercial video use, embed/package license notices, and use fonts with correct glyph coverage. Titles, diagrams, timeline labels, lower thirds, final CTA and thumbnail text must be independently localized and proofread. Avoid claiming archaeological certainty for Peter’s burial; label illustrative reconstructions in local language. Maintain consistent title placement and UI-safe margins.
+Create EN, ZH-CN, DE-DE and RU-RU voiceovers, one native-quality speaker per language; no bilingual tracks. Validate proper nouns, pronunciation and historical dates. Subtitle each exact spoken word in that language with word- or phrase-level alignment; export UTF-8 .srt AND .vtt per locale plus burned-in version. Split at syntactic pauses; target <=2 lines, comfortable reading speed; no translation-only captions that differ from spoken text. Chinese use simplified characters; German and Russian proper diacritics. Font licenses must permit commercial video use, embed/package license notices, and use fonts with correct glyph coverage. Titles, diagrams, timeline labels, lower thirds, final CTA and thumbnail text must be independently localized and proofread. Avoid claiming archaeological certainty for Peter’s burial; label illustrative reconstructions in local language. Maintain consistent title placement and UI-safe margins.
 
 ## 6. Sound, score, sound design and voice
 Compose original 179-second score with six-act stems: mysterious low strings 0–18; brass/strings first reveal 18–25; historical rhythmic motifs 25–53; architectural discovery 53–95; bronze/nave grandeur 95–123; 1-second pre-climax breath 123–124; climax crescendo 124–136; warm reflective resolution 136–179. Optionally use original wordless choral textures; no borrowed liturgical recordings or recognizable copyrighted melodies. Foley: authentic stone ambience, distant footsteps, subtle workshop sounds only in labeled reconstructions, soft piazza atmosphere. Do not imply contemporary ambient recordings are location captures; all synthesized/original or licensed with documented scope. Voice priority always clear; use ducking and no exaggerated reverberation that impairs comprehension. Save multitrack stems and license/provenance manifest.
 
-## 7. Six-language publishing kits
+## 7. Four-language publishing kits
 
 ### EN publishing pack
 - **YouTube title:** St. Peter’s Basilica: The Dome That Defied the Centuries
@@ -319,22 +265,6 @@ Compose original 179-second score with six-act stems: mysterious low strings 0�
 - **Pinned comment:** Was beeindruckt dich mehr: Kuppel, Baldachin oder Kolonnaden?
 - **Thumbnail AI prompt:** Original portrait 1080×1920 photoreal cinematic Vatican composition: dominant Michelangelo dome, dramatic warm sunrise, architectural accuracy, visible basilica and piazza in coherent perspective, strong contrast and negative space in upper third for localized title “Petersdom: Die Kuppel, die Jahrhunderte überdauerte”; no source photographs, no logo or watermark, no fabricated inscriptions. Produce clean no-text image first, then typeset verified title separately; export thumbnail artwork and an optional 1280×720 16:9 adaptation, each QA checked.
 
-### ES-419 publishing pack
-- **YouTube title:** Basílica de San Pedro: La cúpula que desafió los siglos
-- **Description:** Descubre en 179 segundos cómo varias generaciones construyeron la Basílica de San Pedro: la cúpula de Miguel Ángel, el baldaquino de Bernini y la plaza monumental. Las reconstrucciones históricas son generadas con IA.
-- **Tags (comma-separated):** Basílica de San Pedro, Vaticano, Miguel Ángel, Bernini, Renacimiento, Barroco, arquitectura, historia
-- **Hashtags:** #BasilicaDeSanPedro #Vaticano #Arquitectura #Historia #Shorts
-- **Pinned comment:** ¿Qué te impresiona más: la cúpula, el baldaquino o las columnatas?
-- **Thumbnail AI prompt:** Original portrait 1080×1920 photoreal cinematic Vatican composition: dominant Michelangelo dome, dramatic warm sunrise, architectural accuracy, visible basilica and piazza in coherent perspective, strong contrast and negative space in upper third for localized title “Basílica de San Pedro: La cúpula que desafió los siglos”; no source photographs, no logo or watermark, no fabricated inscriptions. Produce clean no-text image first, then typeset verified title separately; export thumbnail artwork and an optional 1280×720 16:9 adaptation, each QA checked.
-
-### PT-BR publishing pack
-- **YouTube title:** Basílica de São Pedro: A cúpula que atravessou os séculos
-- **Description:** Em 179 segundos, descubra a arquitetura da Basílica de São Pedro: a cúpula de Michelangelo, o baldaquino de Bernini e a praça monumental. As cenas históricas são reconstruções geradas por IA.
-- **Tags (comma-separated):** Basílica de São Pedro, Vaticano, Michelangelo, Bernini, Renascimento, Barroco, arquitetura, história
-- **Hashtags:** #BasilicaDeSaoPedro #Vaticano #Arquitetura #Historia #Shorts
-- **Pinned comment:** O que mais impressiona você: a cúpula, o baldaquino ou as colunatas?
-- **Thumbnail AI prompt:** Original portrait 1080×1920 photoreal cinematic Vatican composition: dominant Michelangelo dome, dramatic warm sunrise, architectural accuracy, visible basilica and piazza in coherent perspective, strong contrast and negative space in upper third for localized title “Basílica de São Pedro: A cúpula que atravessou os séculos”; no source photographs, no logo or watermark, no fabricated inscriptions. Produce clean no-text image first, then typeset verified title separately; export thumbnail artwork and an optional 1280×720 16:9 adaptation, each QA checked.
-
 ### RU-RU publishing pack
 - **YouTube title:** Собор Святого Петра: Купол сквозь века
 - **Description:** За 179 секунд узнайте историю архитектуры собора Святого Петра: проект купола Микеланджело, бронзовый балдахин Бернини и величественная площадь. Исторические сцены — реконструкции, созданные ИИ.
@@ -344,26 +274,26 @@ Compose original 179-second score with six-act stems: mysterious low strings 0�
 - **Thumbnail AI prompt:** Original portrait 1080×1920 photoreal cinematic Vatican composition: dominant Michelangelo dome, dramatic warm sunrise, architectural accuracy, visible basilica and piazza in coherent perspective, strong contrast and negative space in upper third for localized title “Собор Святого Петра: Купол сквозь века”; no source photographs, no logo or watermark, no fabricated inscriptions. Produce clean no-text image first, then typeset verified title separately; export thumbnail artwork and an optional 1280×720 16:9 adaptation, each QA checked.
 
 ## 8. Asset pipeline, naming, provenance
-Directory: episode_62/{research,storyboard,visuals/shots_01-26,visuals/thumbnails,voice/{EN,ZH-CN,DE-DE,ES-419,PT-BR,RU-RU},captions,music,project,render,qa,publishing,licenses}. File names e62_sNN_vXX.png or .mp4, e62_LANG_voice.wav, e62_LANG_subtitles.srt/.vtt, e62_LANG_179s_1080x1920_30fps.mp4. Generate all visual plates from text prompts and optionally from previous originally generated plates; do not feed web photographs to image generation. Preserve model/provider, generation date, full prompt, seed if supported, settings, rights terms, license records, output hash, and review status for each selected asset. No facial resemblance to identifiable modern persons; historical figures may be represented with unidentifiable silhouettes where uncertain. Do not copy existing protected paintings, film frames, modern photographs or scores. Do not claim copyright clearance solely because AI was used. Archive source project, editable timeline and export manifest.
+Directory: episode_62/{research,storyboard,visuals/shots_01-26,visuals/thumbnails,voice/{EN,ZH-CN,DE-DE,RU-RU},captions,music,project,render,qa,publishing,licenses}. File names e62_sNN_vXX.png or .mp4, e62_LANG_voice.wav, e62_LANG_subtitles.srt/.vtt, e62_LANG_179s_1080x1920_30fps.mp4. Generate all visual plates from text prompts and optionally from previous originally generated plates; do not feed web photographs to image generation. Preserve model/provider, generation date, full prompt, seed if supported, settings, rights terms, license records, output hash, and review status for each selected asset. No facial resemblance to identifiable modern persons; historical figures may be represented with unidentifiable silhouettes where uncertain. Do not copy existing protected paintings, film frames, modern photographs or scores. Do not claim copyright clearance solely because AI was used. Archive source project, editable timeline and export manifest.
 
 ## 9. Execution steps
 - Research and create sourced fact ledger with each claim marked verified/qualified/unverified.
 - Produce architectural reference geometry notes and period-specific reconstruction constraints using research text, not downloaded image assets.
 - Generate 26 shots with >=2 candidates each; inspect and select; maintain per-shot continuity and visual review report.
-- Generate separate native-sounding narration for six locales; native-language editorial review; time each line to its shot.
+- Generate separate native-sounding narration for four locales; native-language editorial review; time each line to its shot.
 - Compose/clear original music and SFX, record provenance, mix separate localized tracks.
 - Build one shared locked 26-shot video edit; apply locale-specific graphics, captions, audio and title treatments.
-- Render six independently localized 5370-frame MP4s and export separate subtitles and audio stems.
+- Render four independently localized 5370-frame MP4s and export separate subtitles and audio stems.
 - Run automated technical checks and manual historical/linguistic/visual QA; fix and rerender failures.
-- Deliver six MP4s, all subtitles, six thumbnails, six metadata packs, timeline/project, source/provenance, fact ledger, QA reports and final manifest.
+- Deliver four MP4s, all subtitles, four thumbnails, four metadata packs, timeline/project, source/provenance, fact ledger, QA reports and final manifest.
 
 ## 10. Technical QA and hard acceptance gates
 - Use ffprobe to assert width=1080, height=1920, avg_frame_rate=30/1, nb_read_frames=5370, duration=179.000 (container rounding tolerance <= one audio sample for mux; video exactly 5370 frames); H.264 yuv420p, AAC 48kHz stereo. Inspect PTS monotonicity, no black frames or unintended freeze frames, no dropped/duplicate frames at cut points.
 - Assert 26 shot records, continuous no-overlap frame coverage [0,5370), first reveal [540,750), second climax [3720,4080). Verify exact localized caption sync, pronunciation and legibility on phone. Check no subtitles clipped by YouTube overlays.
 - Historical review: no anachronistic architectural elements in period shots, dome not credited as completed by Michelangelo, Bernini baldachin not treated as load-bearing, fourth-century tomb tradition qualified, Vatican location accurate, dates checked against sources. Ensure source citations and reconstruction disclosures exist in publishing materials.
-- Visual review: no third-party footage, downloaded photos, copied art, unlicensed score, watermarks, hallucinated architectural features, AI distortions, impossible sun directions, offensive or sensationalized religious depictions. All six thumbnails checked independently.
+- Visual review: no third-party footage, downloaded photos, copied art, unlicensed score, watermarks, hallucinated architectural features, AI distortions, impossible sun directions, offensive or sensationalized religious depictions. All four thumbnails checked independently.
 - Audio review: native-quality voice, no clipping, appropriate dynamics, dialogue intelligible under crescendo, correct locale, no unlicensed melodies. Asset provenance covers all generated and licensed elements.
 - Delivery is FAIL if any language video is missing, any frame count wrong, any narration incomplete, any shot absent, source ledger missing, any third-party visual used, or rights unknown. Produce a final PASS/FAIL matrix for every locale and artifact; never mark a failed requirement as complete.
 
 ## 11. Required final delivery summary
-Provide a concise manifest listing six render paths, duration/frame count verification, six subtitle paths, six thumbnail paths, six localized publishing kits, fact-check ledger, 26-shot prompt/asset manifest, music licenses, original-generation provenance, source project and QA logs. If Codex cannot render videos in its environment, provide complete reproducible scripts and report exactly what remains blocked; do not fabricate outputs.
+Provide a concise manifest listing four render paths, duration/frame count verification, four subtitle paths, four thumbnail paths, four localized publishing kits, fact-check ledger, 26-shot prompt/asset manifest, music licenses, original-generation provenance, source project and QA logs. If Codex cannot render videos in its environment, provide complete reproducible scripts and report exactly what remains blocked; do not fabricate outputs.

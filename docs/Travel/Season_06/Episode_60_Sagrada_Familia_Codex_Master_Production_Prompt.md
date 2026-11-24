@@ -1,12 +1,14 @@
 # CODEX MASTER PRODUCTION PROMPT — EPISODE 60
 
+**Authoritative locale allowlist (revised):** EN (English), ZH (Simplified Chinese, zh-CN), DE (German, de-DE), RU (Russian, ru-RU). Use existing filename conventions for these four locales only. This overrides inherited pipeline locale defaults. Generate exactly four localized deliverable sets; do not create additional locales. Preserve existing historical outputs and published videos; do not delete them. Validate the locale set before generation and again in the final delivery manifest. The original six-act structure and episode-specific 26-shot timeline remain unchanged.
+
 ## Season 6 — Architectural Icons of the World | Basílica de la Sagrada Família, Barcelona, Spain
 
-**Execution target:** Codex GPT-6.2 Sol, High reasoning effort. **Primary outcome:** six independently localized 179-second cinematic YouTube Shorts. Execute this as a full production assignment, not a script-only task. Historical correctness, traceable original assets and frame-accurate delivery are release gates.
+**Execution target:** Codex GPT-6.2 Sol, High reasoning effort. **Primary outcome:** four independently localized 179-second cinematic YouTube Shorts. Execute this as a full production assignment, not a script-only task. Historical correctness, traceable original assets and frame-accurate delivery are release gates.
 
 ## 1. Immutable production contract
 
-- Export EN, ZH-CN, DE-DE, ES-419, PT-BR, RU-RU as six separate final videos, not one subtitled version. Each must have its own speech recording, subtitle track, localized opening/end graphics, thumbnail, title, description, tags, hashtags, pinned comment and QA evidence.
+- Export EN, ZH-CN, DE-DE, RU-RU as four separate final videos, not one subtitled version. Each must have its own speech recording, subtitle track, localized opening/end graphics, thumbnail, title, description, tags, hashtags, pinned comment and QA evidence.
 
 - 1080×1920 progressive 9:16, constant 30 fps, exactly 5,370 frames, 179.000 seconds. All audio 48 kHz; target around -14 LUFS integrated and ≤ -1 dBTP. Export H.264 MP4 with AAC and optional archival masters. Verify decoded frame count and actual presentation duration; do not rely only on metadata.
 
@@ -374,118 +376,6 @@ Tone: awe → curiosity → intimate human craftsmanship → reflective transcen
 
 **DE-DE recording notes:** Record by a fluent native speaker, expressive but credible, warm curiosity at 0–18, expansive reveal at 18–25, measured detail at 25–70, intimate human register at 70–100, reflective build at 100–124, heightened but controlled climax at 124–136, graceful closing at 136–179. Allow air after important statements; never accelerate speech beyond comfortable comprehension. Deliver individual WAV lines and full continuous master, with take selection and pronunciation notes.
 
-### ES-419 — complete narration script
-
-01. Un edificio que parece crecer.
-
-02. En Barcelona, la piedra busca el cielo.
-
-03. Cada superficie guarda una historia.
-
-04. Pero esta no es una iglesia cualquiera.
-
-05. Esta es la Sagrada Família.
-
-06. Antoni Gaudí dedicó sus últimos años a diseñarla.
-
-07. Buscó ideas estructurales en la naturaleza.
-
-08. La fachada del Nacimiento celebra la vida en piedra.
-
-09. Sus torres convierten la arquitectura en escultura.
-
-10. La fachada de la Pasión cuenta una historia más austera.
-
-11. Y parte del proyecto todavía está sin terminar.
-
-12. Adentro, las columnas se ramifican como árboles.
-
-13. Los vitrales transforman la luz en color.
-
-14. Bajo las bóvedas, los visitantes parecen diminutos.
-
-15. Generaciones de artesanos han continuado la obra.
-
-16. La geometría y nuevas tecnologías ayudan a crear formas complejas.
-
-17. Gaudí murió en 1926, antes de verla terminada.
-
-18. Pero su visión sigue tomando altura.
-
-19. La fachada del Nacimiento y la cripta integran un sitio de la UNESCO.
-
-20. Pasa un siglo. El sueño permanece.
-
-21. De los bocetos y la piedra nace un bosque de columnas.
-
-22. Una visión sigue tomando forma entre generaciones.
-
-23. Hoy es parte inseparable del paisaje de Barcelona.
-
-24. Y su historia todavía se está escribiendo.
-
-25. Es más que un monumento a un arquitecto: una colaboración entre generaciones, fe, oficio, matemáticas e imaginación.
-
-26. La Sagrada Família plantea una pregunta extraordinaria: ¿qué podemos construir si pensamos más allá de nuestra propia vida?
-
-**ES-419 recording notes:** Record by a fluent native speaker, expressive but credible, warm curiosity at 0–18, expansive reveal at 18–25, measured detail at 25–70, intimate human register at 70–100, reflective build at 100–124, heightened but controlled climax at 124–136, graceful closing at 136–179. Allow air after important statements; never accelerate speech beyond comfortable comprehension. Deliver individual WAV lines and full continuous master, with take selection and pronunciation notes.
-
-### PT-BR — complete narration script
-
-01. Uma construção que parece crescer.
-
-02. Em Barcelona, a pedra busca o céu.
-
-03. Cada superfície guarda uma história.
-
-04. Mas esta não é uma igreja comum.
-
-05. Esta é a Sagrada Família.
-
-06. Antoni Gaudí dedicou seus últimos anos ao projeto.
-
-07. Ele buscava ideias estruturais na natureza.
-
-08. A fachada da Natividade celebra a vida em pedra.
-
-09. Suas torres transformam arquitetura em escultura.
-
-10. A fachada da Paixão conta uma história mais austera.
-
-11. E partes do projeto ainda não foram concluídas.
-
-12. Por dentro, as colunas se ramificam como árvores.
-
-13. Vitrais transformam a luz do dia em cor.
-
-14. Sob as abóbadas, os visitantes parecem minúsculos.
-
-15. Gerações de artesãos deram continuidade à obra.
-
-16. Geometria e novas tecnologias ajudam a criar formas complexas.
-
-17. Gaudí morreu em 1926, antes de ver a obra concluída.
-
-18. Mas sua visão continua ganhando altura.
-
-19. A fachada da Natividade e a cripta integram um sítio da UNESCO.
-
-20. Um século passa. O sonho permanece.
-
-21. De desenhos e pedras nasce uma floresta de colunas.
-
-22. Uma visão ganha forma ao longo das gerações.
-
-23. Hoje ela é parte da paisagem de Barcelona.
-
-24. E sua história ainda está sendo escrita.
-
-25. Mais que um monumento a um arquiteto, é uma colaboração entre gerações, fé, ofício, matemática e imaginação.
-
-26. A Sagrada Família faz uma pergunta rara: o que podemos construir quando pensamos além da nossa própria vida?
-
-**PT-BR recording notes:** Record by a fluent native speaker, expressive but credible, warm curiosity at 0–18, expansive reveal at 18–25, measured detail at 25–70, intimate human register at 70–100, reflective build at 100–124, heightened but controlled climax at 124–136, graceful closing at 136–179. Allow air after important statements; never accelerate speech beyond comfortable comprehension. Deliver individual WAV lines and full continuous master, with take selection and pronunciation notes.
-
 ### RU-RU — complete narration script
 
 01. Здание, которое словно растёт.
@@ -544,11 +434,11 @@ Tone: awe → curiosity → intimate human craftsmanship → reflective transcen
 
 ## 6. Subtitle and localized typography system
 
-- Generate **six** SRT and ASS subtitle files, plus JSON cue data. Align each word/phrase to actual recorded speech using forced alignment and manual review; do not automatically use shot start as subtitle start. Aim 1–2 lines, max 42 Latin characters per line when feasible, Chinese short balanced lines, Russian line-break review, reading speed appropriate to locale. No captions over critical faces/architecture. Apply accessible high-contrast shadow/outline, not opaque blocks obscuring imagery.
+- Generate **four** SRT and ASS subtitle files, plus JSON cue data. Align each word/phrase to actual recorded speech using forced alignment and manual review; do not automatically use shot start as subtitle start. Aim 1–2 lines, max 42 Latin characters per line when feasible, Chinese short balanced lines, Russian line-break review, reading speed appropriate to locale. No captions over critical faces/architecture. Apply accessible high-contrast shadow/outline, not opaque blocks obscuring imagery.
 
 - Localize title cards, reconstruction labels, on-screen annotations and closing invitation. Font families must legally support CJK, Cyrillic and Latin glyphs; license font embedding. No pseudo-Chinese or machine-transliterated signage. All language graphics generated in compositor, never in AI image. Provide burn-in subtitle exports plus clean masters where feasible.
 
-- Suggested opening display: EN “SAGRADA FAMÍLIA / A Dream Beyond One Lifetime”; ZH-CN “圣家堂 / 跨越一生的建筑梦想”; DE-DE “SAGRADA FAMÍLIA / Ein Traum über Generationen”; ES-419 “SAGRADA FAMÍLIA / Un sueño de generaciones”; PT-BR “SAGRADA FAMÍLIA / Um sonho entre gerações”; RU-RU “САГРАДА ФАМИЛИЯ / Мечта сквозь поколения”. Adapt for thumbnail legibility; proper names should be checked by native editors.
+- Suggested opening display: EN “SAGRADA FAMÍLIA / A Dream Beyond One Lifetime”; ZH-CN “圣家堂 / 跨越一生的建筑梦想”; DE-DE “SAGRADA FAMÍLIA / Ein Traum über Generationen”; RU-RU “САГРАДА ФАМИЛИЯ / Мечта сквозь поколения”. Adapt for thumbnail legibility; proper names should be checked by native editors.
 
 ## 7. Sound design and original music
 
@@ -600,34 +490,6 @@ Tone: awe → curiosity → intimate human craftsmanship → reflective transcen
 
 **Thumbnail prompt (DE-DE):** Original AI-generated 9:16 promotional composition showing a geometrically accurate Sagrada Família exterior in warm golden-hour light and a restrained glimpse of colored interior illumination, strong foreground/background separation, premium documentary color grade, no text generated by model, no falsely finished towers, leave upper 30% clean for manually composited localized text. Thumbnail text derived from title and reviewed for native idiom; render 1280×720 optional landscape variant if channel workflow requires, but do not replace Shorts vertical artwork.
 
-### ES-419 publishing copy
-
-**YouTube title:** Sagrada Família: el sueño de Gaudí que sigue vivo | 179 s
-
-**Description:** Descubre la Sagrada Família de Barcelona: arquitectura inspirada en la naturaleza, vitrales y una obra que une generaciones. Las escenas históricas son recreaciones con IA. Include concise factual source links after verified research, music credits if required, AI reconstruction disclosure, and language-appropriate call to action.
-
-**Tags:** Sagrada Familia,Gaudí,Barcelona,arquitectura,documental,UNESCO
-
-**Hashtags:** #SagradaFamilia #Gaudi #Barcelona #Arquitectura #Shorts
-
-**Pinned comment:** ¿Qué te impresiona más: las columnas como árboles o los vitrales?
-
-**Thumbnail prompt (ES-419):** Original AI-generated 9:16 promotional composition showing a geometrically accurate Sagrada Família exterior in warm golden-hour light and a restrained glimpse of colored interior illumination, strong foreground/background separation, premium documentary color grade, no text generated by model, no falsely finished towers, leave upper 30% clean for manually composited localized text. Thumbnail text derived from title and reviewed for native idiom; render 1280×720 optional landscape variant if channel workflow requires, but do not replace Shorts vertical artwork.
-
-### PT-BR publishing copy
-
-**YouTube title:** Sagrada Família: o sonho de Gaudí que atravessa gerações | 179 s
-
-**Description:** Conheça a Sagrada Família de Barcelona: formas inspiradas na natureza, vitrais e uma construção entre gerações. Cenas históricas são recriações com IA. Include concise factual source links after verified research, music credits if required, AI reconstruction disclosure, and language-appropriate call to action.
-
-**Tags:** Sagrada Família,Gaudí,Barcelona,arquitetura,documentário,UNESCO
-
-**Hashtags:** #SagradaFamilia #Gaudi #Barcelona #Arquitetura #Shorts
-
-**Pinned comment:** O que mais impressiona: as colunas em forma de árvores ou os vitrais?
-
-**Thumbnail prompt (PT-BR):** Original AI-generated 9:16 promotional composition showing a geometrically accurate Sagrada Família exterior in warm golden-hour light and a restrained glimpse of colored interior illumination, strong foreground/background separation, premium documentary color grade, no text generated by model, no falsely finished towers, leave upper 30% clean for manually composited localized text. Thumbnail text derived from title and reviewed for native idiom; render 1280×720 optional landscape variant if channel workflow requires, but do not replace Shorts vertical artwork.
-
 ### RU-RU publishing copy
 
 **YouTube title:** Саграда Фамилия: мечта Гауди сквозь поколения | 179 сек.
@@ -647,7 +509,7 @@ Tone: awe → curiosity → intimate human craftsmanship → reflective transcen
 ```text
 Episode_60_Sagrada_Familia/
   research/{fact_register.csv,architecture_reference_map.md,sources.md}
-  scripts/{EN,ZH-CN,DE-DE,ES-419,PT-BR,RU-RU}.md
+  scripts/{EN,ZH-CN,DE-DE,RU-RU}.md
   assets/shot_01..shot_26/{prompts,generated,clean,depth,motion,provenance.json}
   audio/{locale}/voice_lines,voice_master.wav,music_master.wav,sfx_master.wav
   subtitles/{locale}.srt,{locale}.ass,{locale}.json
@@ -665,7 +527,7 @@ Episode_60_Sagrada_Familia/
 
 ## 10. Mandatory QA and release acceptance criteria
 
-- [ ] Six localized final MP4s exist, each decodes at 1080×1920, constant 30fps, exactly 5,370 frames and 179.000s video presentation.
+- [ ] Four localized final MP4s exist, each decodes at 1080×1920, constant 30fps, exactly 5,370 frames and 179.000s video presentation.
 
 - [ ] 26 shot slots match locked frame ranges exactly; first reveal 540–749 and climax 3720–4079 inclusive; no unexpected cuts or black frames.
 
@@ -675,11 +537,11 @@ Episode_60_Sagrada_Familia/
 
 - [ ] All historical reconstructions visibly and locally disclosed; no generated imagery falsely presented as archive.
 
-- [ ] Six idiomatic native-reviewed scripts and VO masters; no omissions, mistranslations, unnatural speed, or inaccurate pronunciation.
+- [ ] Four idiomatic native-reviewed scripts and VO masters; no omissions, mistranslations, unnatural speed, or inaccurate pronunciation.
 
-- [ ] Six manually checked subtitle tracks with correct UTF-8, glyph coverage, time alignment, legibility, and no clipping.
+- [ ] Four manually checked subtitle tracks with correct UTF-8, glyph coverage, time alignment, legibility, and no clipping.
 
-- [ ] Six localized thumbnails, titles, descriptions, tags, hashtags and pinned comments, with appropriate source/music/AI disclosure.
+- [ ] Four localized thumbnails, titles, descriptions, tags, hashtags and pinned comments, with appropriate source/music/AI disclosure.
 
 - [ ] Music and foley rights documented; mix passes loudness, true-peak, intelligibility and no unintended silence.
 
@@ -689,6 +551,6 @@ Episode_60_Sagrada_Familia/
 
 ## 11. Execution order and failure protocol
 
-1. Research official sources and lock factual constraints, especially the building’s **actual current state**; produce source register. 2. Native-language editorial review of all 26 lines × six locales. 3. Generate and inspect 26 original AI visual shot packages plus thumbnails; reject warped architecture. 4. Produce original/licensed audio and six VO recordings. 5. Assemble timeline on exact integer frame boundaries; composite localized graphics and captions. 6. Export six files. 7. Run automated and human QA. 8. Package deliverables, evidence, and manifest. If an external generation, audio or research tool is unavailable, clearly report blocked items and deliver reproducible prompts/configuration; do not invent assets, completed exports, fact-checks, licenses or successful QA.
+1. Research official sources and lock factual constraints, especially the building’s **actual current state**; produce source register. 2. Native-language editorial review of all 26 lines × four locales. 3. Generate and inspect 26 original AI visual shot packages plus thumbnails; reject warped architecture. 4. Produce original/licensed audio and four VO recordings. 5. Assemble timeline on exact integer frame boundaries; composite localized graphics and captions. 6. Export four files. 7. Run automated and human QA. 8. Package deliverables, evidence, and manifest. If an external generation, audio or research tool is unavailable, clearly report blocked items and deliver reproducible prompts/configuration; do not invent assets, completed exports, fact-checks, licenses or successful QA.
 
-**Final instruction to Codex:** Produce the full episode independently, preserve this 26-shot 179-second contract, and only mark production complete when all six language versions and QA artifacts truly exist.
+**Final instruction to Codex:** Produce the full episode independently, preserve this 26-shot 179-second contract, and only mark production complete when all four language versions and QA artifacts truly exist.

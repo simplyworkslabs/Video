@@ -1,12 +1,14 @@
 # CODEX MASTER PRODUCTION PROMPT — EPISODE 64 | SEASON 6 FINALE
 
+**Authoritative locale allowlist (revised):** EN (English), ZH (Simplified Chinese, zh-CN), DE (German, de-DE), RU (Russian, ru-RU). Use existing filename conventions for these four locales only. This overrides inherited pipeline locale defaults. Generate exactly four localized deliverable sets; do not create additional locales. Preserve existing historical outputs and published videos; do not delete them. Validate the locale set before generation and again in the final delivery manifest. The original six-act structure and episode-specific 26-shot timeline remain unchanged.
+
 ## Moscow Kremlin and Red Square, Russia | 莫斯科克里姆林宫与红场：俄罗斯历史的建筑见证
 
 **Production configuration:** Codex GPT-6.2 Sol; High reasoning effort. Execute the complete production, not merely a storyboard. This is a production brief and draft script; validate all historical facts and spoken timing before delivery.
 
 ## Mission: immutable production contract
 
-Produce SIX independent, native-language YouTube Shorts in EN, ZH-CN, DE-DE, ES-419, PT-BR, RU-RU. Each MUST contain exactly 5,370 distinct timeline frames at constant 30 fps, 1080×1920 portrait, exactly 179.000 seconds, 26 fixed shots, six parts, original AI visuals only. Deliver final MP4, 48-kHz audio stems, subtitle SRT/VTT, cover, full localized publishing kit, reproducible render scripts, provenance and licensing ledger, fact-check source log and QA evidence for EACH language. Do not deliver partial or placeholder videos as final. Never claim completion of tasks that have not actually run.
+Produce FOUR independent, native-language YouTube Shorts in EN, ZH-CN, DE-DE, RU-RU. Each MUST contain exactly 5,370 distinct timeline frames at constant 30 fps, 1080×1920 portrait, exactly 179.000 seconds, 26 fixed shots, six parts, original AI visuals only. Deliver final MP4, 48-kHz audio stems, subtitle SRT/VTT, cover, full localized publishing kit, reproducible render scripts, provenance and licensing ledger, fact-check source log and QA evidence for EACH language. Do not deliver partial or placeholder videos as final. Never claim completion of tasks that have not actually run.
 
 **Rights rule:** No stock, webcam, internet photographs, documentary clips, lifted artworks, Google Earth imagery, screenshots, third-party stills or frames in final visuals. Generate every visual from text-based original prompts; use research imagery only to establish verifiable layout and never reproduce distinctive source framing. Use licensed original music/voice/font/SFX, retain commercial-use evidence. AI-only visuals do not guarantee freedom from all rights claims: conduct review.
 
@@ -244,7 +246,7 @@ Half-open frame ranges `[start,end)`; last frame index is 5369. Part I shots 1�
 
 **Direction and constraints:** Generate a clean plate without subtitles, then animate via original generative motion or compositing. Inspect for correct brick bond, masonry, domes, roof pitches, tower shapes and relative positions. Choose lighting that matches adjacent shots; avoid visually impossible time-of-day jumps unless explicitly transitional. Use gentle 8–12 frame dissolves or motivated cuts inside existing shot duration, never extend grid. Separate SFX from VO and score. Mark historical interpretations in the final editor, not the image model. Deliver approved source, negative prompt, motion clip, QA screenshot and provenance entry.
 
-## Complete localized narration drafts — 156 individual shot-aligned lines
+## Complete localized narration drafts — 104 individual shot-aligned lines
 
 These are original editorial drafts, not verified recordings. Record all 26 lines for each language independently, adjust phrasing only as needed to preserve historical accuracy and natural cadence, and fit within each locked shot. Do not use global speed-up as primary solution. Permit deliberate breaths and cinematic pauses; if any line cannot be spoken naturally within its shot, have a native editor shorten it without changing its meaning. Every localized narration MUST be fully recorded and proofread; do not use machine-translated audio as a substitute for a natural native-language performance.
 
@@ -410,114 +412,6 @@ These are original editorial drafts, not verified recordings. Record all 26 line
 
 **26 (FINAL: Architecture as Witness):** Steine sprechen nicht. Doch hier helfen sie uns, uns zu erinnern.
 
-### ES-419 — Full narration, shots 01–26
-
-**01 (Brick at Dawn):** Antes del amanecer, estos muros rojos guardan siglos de memoria.
-
-**02 (The City Awakes):** En el corazón de Moscú, la arquitectura cuenta cambios de poder.
-
-**03 (The Threshold):** Tras estas torres se cruzan gobierno, fe y vida pública.
-
-**04 (FIRST REVEAL: The Kremlin and Square):** El Kremlin y la Plaza Roja: dos monumentos, un paisaje histórico.
-
-**05 (A Hill Above the Rivers):** Moscú creció alrededor de una colina fortificada junto a rutas fluviales.
-
-**06 (Stone Replaces Timber):** Sus defensas pasaron de la madera a la piedra con los siglos.
-
-**07 (The Italian Builders):** A fines del siglo quince, maestros italianos ayudaron a reconstruir las murallas.
-
-**08 (The Walls and Towers):** Las fortificaciones de ladrillo rojo aún definen el conjunto.
-
-**09 (The Spasskaya Tower):** La torre Spásskaya marca una entrada célebre frente a la Plaza Roja.
-
-**10 (Cathedral Square):** Dentro de los muros, la Plaza de las Catedrales reúne siglos de arquitectura.
-
-**11 (The Assumption Cathedral):** La catedral de la Dormición acogió importantes ceremonias de los gobernantes.
-
-**12 (The Bell Tower):** Cerca se eleva el campanario de Iván el Grande.
-
-**13 (The Tsar and the Sacred):** Aquí, los rituales unían la autoridad política y la tradición religiosa.
-
-**14 (A Square Takes Shape):** Fuera de las murallas, la Plaza Roja creció como espacio de comercio.
-
-**15 (Saint Basil’s Cathedral):** En su extremo sur se alza la célebre catedral de San Basilio.
-
-**16 (Domes and Details):** Sus capillas agrupadas y cúpulas decoradas crean una silueta única.
-
-**17 (The Eastern Edge):** Al otro lado, el edificio GUM recuerda otra época comercial.
-
-**18 (The Northern Gate):** Al norte, el Museo Histórico Estatal añade otra capa de historia.
-
-**19 (The Square Through Change):** La plaza ha presenciado cambios profundos en la historia rusa.
-
-**20 (The Living City):** Hoy, estos edificios siguen siendo parte de una ciudad viva.
-
-**21 (CLIMAX I: Centuries of Stone):** Murallas, catedrales y espacios públicos surgieron en distintos siglos.
-
-**22 (CLIMAX II: The Heart of Moscow):** Juntos forman un paisaje arquitectónico transformado por el tiempo.
-
-**23 (Beyond the Walls):** Desde el río, el Kremlin aún domina el perfil histórico de Moscú.
-
-**24 (Heritage and Responsibility):** Este conjunto de la UNESCO es patrimonio cultural compartido.
-
-**25 (The City Remembers):** Su belleza no puede separarse de su compleja historia.
-
-**26 (FINAL: Architecture as Witness):** Las piedras no hablan, pero aquí nos ayudan a recordar.
-
-### PT-BR — Full narration, shots 01–26
-
-**01 (Brick at Dawn):** Antes do amanhecer, estas muralhas vermelhas guardam séculos de memória.
-
-**02 (The City Awakes):** No coração de Moscou, a arquitetura conta histórias de mudanças no poder.
-
-**03 (The Threshold):** Atrás destas torres, governo, fé e vida pública se encontram.
-
-**04 (FIRST REVEAL: The Kremlin and Square):** Kremlin e Praça Vermelha: dois marcos, uma paisagem histórica extraordinária.
-
-**05 (A Hill Above the Rivers):** Moscou cresceu em torno de uma colina fortificada perto dos rios.
-
-**06 (Stone Replaces Timber):** As primeiras defesas passaram da madeira para a pedra ao longo dos séculos.
-
-**07 (The Italian Builders):** No fim do século quinze, mestres italianos ajudaram a reconstruir as muralhas.
-
-**08 (The Walls and Towers):** As fortificações de tijolos vermelhos ainda definem o conjunto.
-
-**09 (The Spasskaya Tower):** A Torre Spásskaia marca uma entrada famosa diante da Praça Vermelha.
-
-**10 (Cathedral Square):** Dentro das muralhas, a Praça das Catedrais reúne séculos de arquitetura.
-
-**11 (The Assumption Cathedral):** A Catedral da Dormição recebeu importantes cerimônias dos governantes.
-
-**12 (The Bell Tower):** Perto dali, ergue-se o Campanário de Ivan, o Grande.
-
-**13 (The Tsar and the Sacred):** Ali, os rituais ligavam a autoridade política à tradição religiosa.
-
-**14 (A Square Takes Shape):** Fora das muralhas, a Praça Vermelha cresceu como lugar de comércio.
-
-**15 (Saint Basil’s Cathedral):** Na extremidade sul está a extraordinária Catedral de São Basílio.
-
-**16 (Domes and Details):** Suas capelas e cúpulas ornamentadas formam uma silhueta inesquecível.
-
-**17 (The Eastern Edge):** Do outro lado, o edifício GUM recorda outra era do comércio.
-
-**18 (The Northern Gate):** Ao norte, o Museu Histórico Estatal revela mais um capítulo.
-
-**19 (The Square Through Change):** A praça testemunhou profundas mudanças na história da Rússia.
-
-**20 (The Living City):** Hoje, esses edifícios continuam parte de uma cidade viva.
-
-**21 (CLIMAX I: Centuries of Stone):** Muralhas, catedrais e espaços públicos surgiram em séculos diferentes.
-
-**22 (CLIMAX II: The Heart of Moscow):** Juntos, formam uma paisagem transformada continuamente pelo tempo.
-
-**23 (Beyond the Walls):** Vista do rio, a fortaleza ainda marca o horizonte histórico de Moscou.
-
-**24 (Heritage and Responsibility):** Este conjunto reconhecido pela UNESCO integra o patrimônio cultural comum.
-
-**25 (The City Remembers):** Sua beleza não pode ser separada de sua história complexa.
-
-**26 (FINAL: Architecture as Witness):** As pedras não falam. Mas aqui nos ajudam a lembrar.
-
 ### RU-RU — Full narration, shots 01–26
 
 **01 (Brick at Dawn):** До рассвета эти красные стены хранят память многих столетий.
@@ -574,7 +468,7 @@ These are original editorial drafts, not verified recordings. Record all 26 line
 
 ## Native voice direction, pronunciation, subtitles and localization
 
-Cast separate permitted native-language voices: English neutral documentary; Chinese mainland standard Mandarin; German Standarddeutsch; Spanish neutral Latin American (no vosotros); Brazilian Portuguese natural contemporary delivery; Russian standard Russian. Warm, cinematic, informative, never bombastic or propagandistic. Preserve proper-name pronunciation with locale-specific lexicon: Kremlin/Кремль, Red Square/Красная площадь, Spasskaya/Спасская, Assumption/Dormition/Успенский собор, Ivan the Great/Иван Великий, Saint Basil’s/Покровский собор, GUM/ГУМ. Obtain native reviewer sign-off for place names and stress. Use 48 kHz/24-bit clean WAV; licensed or consented human/TTS voices, no unauthorized cloning. Segment voice by shot; target 0.2–0.5s breath space where natural. Never force VO through a cut mid-syllable. The 179-second timeline includes pauses and music; text does not need to fill every second.
+Cast separate permitted native-language voices: English neutral documentary; Chinese mainland standard Mandarin; German Standarddeutsch; Russian standard Russian. Warm, cinematic, informative, never bombastic or propagandistic. Preserve proper-name pronunciation with locale-specific lexicon: Kremlin/Кремль, Red Square/Красная площадь, Spasskaya/Спасская, Assumption/Dormition/Успенский собор, Ivan the Great/Иван Великий, Saint Basil’s/Покровский собор, GUM/ГУМ. Obtain native reviewer sign-off for place names and stress. Use 48 kHz/24-bit clean WAV; licensed or consented human/TTS voices, no unauthorized cloning. Segment voice by shot; target 0.2–0.5s breath space where natural. Never force VO through a cut mid-syllable. The 179-second timeline includes pauses and music; text does not need to fill every second.
 
 Generate SRT and WebVTT from **final recorded audio** using forced alignment, then native proofread and manually correct. No generic English subtitles on other locales. Subtitle cards 0.8–4s where feasible, max two lines; Chinese ~16–20 Hanzi/line; Latin ~36–42 characters/line when possible; handle German/Russian long words; place in x=90..990, y=1400..1710 and check YouTube UI overlap. White or warm ivory letters, charcoal stroke, subtle shadow; font with appropriate Cyrillic/CJK coverage and documented commercial license. Keep opening title away from subtitle region. Localize historical-reconstruction labels, source note, end title and metadata. Do not burn captions into AI-generated plates.
 
@@ -630,38 +524,6 @@ Create one unique thumbnail per locale, from ORIGINAL generated architectural im
 
 **Thumbnail prompt:** Apply the common original 9:16 thumbnail visual brief, then use headline “MOSKAU: STEIN & ERINNERUNG” as separate editable type layer. Compose unique image variant for DE-DE, maintain architectural fidelity and avoid text-over-architecture.
 
-### ES-419 publishing kit
-
-**YouTube title:** Kremlin de Moscú y Plaza Roja: siglos de arquitectura
-
-**Description:** Descubre las murallas del Kremlin, sus catedrales, San Basilio y la Plaza Roja. Las escenas históricas son reconstrucciones interpretativas con IA. Add verified architecture references, credit/license summary and clear AI reconstruction disclosure before publishing; never fabricate source links or claim archival footage.
-
-**Tags:** Kremlin de Moscú,Plaza Roja,San Basilio,arquitectura rusa,historia,UNESCO
-
-**Hashtags:** #Moscú #PlazaRoja #Arquitectura #Historia #Shorts
-
-**Pinned comment:** ¿Qué edificio cuenta mejor la historia de Moscú?
-
-**Thumbnail headline:** MOSCÚ: PIEDRA Y MEMORIA
-
-**Thumbnail prompt:** Apply the common original 9:16 thumbnail visual brief, then use headline “MOSCÚ: PIEDRA Y MEMORIA” as separate editable type layer. Compose unique image variant for ES-419, maintain architectural fidelity and avoid text-over-architecture.
-
-### PT-BR publishing kit
-
-**YouTube title:** Kremlin de Moscou e Praça Vermelha: séculos de história
-
-**Description:** Conheça as muralhas do Kremlin, as catedrais, São Basílio e a Praça Vermelha. Cenas históricas são reconstruções interpretativas por IA. Add verified architecture references, credit/license summary and clear AI reconstruction disclosure before publishing; never fabricate source links or claim archival footage.
-
-**Tags:** Kremlin de Moscou,Praça Vermelha,São Basílio,arquitetura,história russa,UNESCO
-
-**Hashtags:** #Moscou #PraçaVermelha #Arquitetura #História #Shorts
-
-**Pinned comment:** Qual edifício melhor conta a história de Moscou?
-
-**Thumbnail headline:** MOSCOU: PEDRA E MEMÓRIA
-
-**Thumbnail prompt:** Apply the common original 9:16 thumbnail visual brief, then use headline “MOSCOU: PEDRA E MEMÓRIA” as separate editable type layer. Compose unique image variant for PT-BR, maintain architectural fidelity and avoid text-over-architecture.
-
 ### RU-RU publishing kit
 
 **YouTube title:** Московский Кремль и Красная площадь: архитектура веков
@@ -680,25 +542,25 @@ Create one unique thumbnail per locale, from ORIGINAL generated architectural im
 
 ## Original music, sound design and audio mix
 
-Compose a single original instrumental score with separable stems, or acquire a track with documented worldwide perpetual monetized synchronization rights for all six edits and social platforms. Original thematic motifs: muted low strings and wind in opening 0–18; first full reveal orchestral swell at 18–25; measured percussive stonework pulse in 25–60; reflective choral-like **non-liturgical** textures over cathedrals 60–102; civic rhythm and subtle glass/market ambience 102–123; maximal but respectful 124–136; reflective strings 136–179. Never imply an invented melody is a documented Russian historical composition. If using folk-inspired instruments, write original motifs and document instrumentation; avoid copying identifiable songs. Record or synthesize licensed original wind, distant footsteps, stonework, muted city ambience, bells only where context is plausible; no stock audio without an explicit compatible license. Mix VO front and center, music ducking -6 to -12 dB below narration as required; target about -14 LUFS integrated and <= -1 dBTP, verify by ear and meter. Deliver dialogue/music/SFX stems, cue sheet and license records.
+Compose a single original instrumental score with separable stems, or acquire a track with documented worldwide perpetual monetized synchronization rights for all four edits and social platforms. Original thematic motifs: muted low strings and wind in opening 0–18; first full reveal orchestral swell at 18–25; measured percussive stonework pulse in 25–60; reflective choral-like **non-liturgical** textures over cathedrals 60–102; civic rhythm and subtle glass/market ambience 102–123; maximal but respectful 124–136; reflective strings 136–179. Never imply an invented melody is a documented Russian historical composition. If using folk-inspired instruments, write original motifs and document instrumentation; avoid copying identifiable songs. Record or synthesize licensed original wind, distant footsteps, stonework, muted city ambience, bells only where context is plausible; no stock audio without an explicit compatible license. Mix VO front and center, music ducking -6 to -12 dB below narration as required; target about -14 LUFS integrated and <= -1 dBTP, verify by ear and meter. Deliver dialogue/music/SFX stems, cue sheet and license records.
 
 ## Production pipeline, reproducibility and provenance
 
-1. Fact-check the source ledger and produce approved architectural site map, date/era table and claim IDs. 2. Create concept keyframes for all 26 shots, including layout overlays and a source-grounded geometry review. 3. Generate original plates, approve geometry, then animate. 4. Record and native-review six narration tracks. 5. Produce licensed score and SFX, mix separately per locale. 6. Create captions by audio alignment, localized titles and thumbnails. 7. Assemble six videos on immutable frame clock. 8. Run automatic and human QC. 9. Export all source files, reports, hashes and provenance; disclose failures, never silently substitute assets.
+1. Fact-check the source ledger and produce approved architectural site map, date/era table and claim IDs. 2. Create concept keyframes for all 26 shots, including layout overlays and a source-grounded geometry review. 3. Generate original plates, approve geometry, then animate. 4. Record and native-review four narration tracks. 5. Produce licensed score and SFX, mix separately per locale. 6. Create captions by audio alignment, localized titles and thumbnails. 7. Assemble four videos on immutable frame clock. 8. Run automatic and human QC. 9. Export all source files, reports, hashes and provenance; disclose failures, never silently substitute assets.
 
 Asset ledger JSONL mandatory fields: asset_id, shot_id, locale or shared, type, model/provider/version, complete prompt, negative prompt, seed if available, created_at, creator, license/right-to-use evidence, input references as research-only, AI_generated boolean, source filepath, derivative parent IDs, SHA256, reviewer, status. Keep actual source and rights URLs in research folder, not fake screenshots. Historical reconstruction labels must be visible at each interpretive historical shot and translated. No unauthorized likeness, misleading synthetic archival claim, scraped frames, stock images, logos, copyrighted paintings or brand assets.
 
 ## Rendering and exact technical acceptance
 
-Use deterministic frame-based timeline (Python/FFmpeg or comparable). H.264 High Profile, MP4 faststart, yuv420p, CFR 30/1, 1080×1920, AAC stereo 48kHz 192–320kbps, ~12–20Mbps target depending complexity. Ensure `ffprobe` nb_read_frames=5370, video stream 30/1, 179.000 seconds of image content, no extra duplicate last frame, no missing or black frames, correct shot boundaries, opening reveal begins at frame 540 and climactic arc exactly frames 3720–4079. Audio may have codec encoder padding; trim/mux to timeline and validate measured end time with one-frame precision. Check safe areas and legibility on mobile; no text clipping, misspellings, inconsistent language, subtitle-VO mismatch, SFX masking narration, flickering architecture, topology errors, wrong era props, unsupported historical statements, licensing gaps. Generate automated checks, timeline screenshots, 26-shot contact sheets, full-frame samples at 18s, 25s, 124s, 136s, and final frame; human sign-off for all six locales. FAIL delivery if any critical check fails.
+Use deterministic frame-based timeline (Python/FFmpeg or comparable). H.264 High Profile, MP4 faststart, yuv420p, CFR 30/1, 1080×1920, AAC stereo 48kHz 192–320kbps, ~12–20Mbps target depending complexity. Ensure `ffprobe` nb_read_frames=5370, video stream 30/1, 179.000 seconds of image content, no extra duplicate last frame, no missing or black frames, correct shot boundaries, opening reveal begins at frame 540 and climactic arc exactly frames 3720–4079. Audio may have codec encoder padding; trim/mux to timeline and validate measured end time with one-frame precision. Check safe areas and legibility on mobile; no text clipping, misspellings, inconsistent language, subtitle-VO mismatch, SFX masking narration, flickering architecture, topology errors, wrong era props, unsupported historical statements, licensing gaps. Generate automated checks, timeline screenshots, 26-shot contact sheets, full-frame samples at 18s, 25s, 124s, 136s, and final frame; human sign-off for all four locales. FAIL delivery if any critical check fails.
 
 ## Required output tree
 
-`Episode_64_Moscow_Kremlin_Red_Square/` with `research/{sources.md,claims.csv,site_map_notes.md,era_checklist.md}`, `visuals/shot_01/` ... `shot_26/` containing generation source and clips, `audio/{music_stems,sfx}`, `locales/{EN,ZH-CN,DE-DE,ES-419,PT-BR,RU-RU}/{narration.wav,subtitles.srt,subtitles.vtt,thumbnail.png,metadata.md,final.mp4}`, `project/{timeline.json,render.py,fonts_licenses.md}`, `provenance/assets.jsonl`, `qa/{ffprobe,contact_sheets,source_signoff.md,localization_signoff.md,rights_signoff.md,technical_signoff.md}`, `README.md`. Include season finale end card in each language but keep it inside final shot 26 and within 179 seconds. Do not add a 180th second.
+`Episode_64_Moscow_Kremlin_Red_Square/` with `research/{sources.md,claims.csv,site_map_notes.md,era_checklist.md}`, `visuals/shot_01/` ... `shot_26/` containing generation source and clips, `audio/{music_stems,sfx}`, `locales/{EN,ZH-CN,DE-DE,RU-RU}/{narration.wav,subtitles.srt,subtitles.vtt,thumbnail.png,metadata.md,final.mp4}`, `project/{timeline.json,render.py,fonts_licenses.md}`, `provenance/assets.jsonl`, `qa/{ffprobe,contact_sheets,source_signoff.md,localization_signoff.md,rights_signoff.md,technical_signoff.md}`, `README.md`. Include season finale end card in each language but keep it inside final shot 26 and within 179 seconds. Do not add a 180th second.
 
 ## Final sign-off criteria
 
-- Six real final MP4 files, six different spoken languages, six subtitle sets, six thumbnails and publishing kits, with filenames and SHA256 hashes.
+- Four real final MP4 files, four different spoken languages, four subtitle sets, four thumbnails and publishing kits, with filenames and SHA256 hashes.
 - 26 visually coherent original AI shots, correct geography and era, source-verified history, clearly disclosed reconstructions.
 - Every localized voice line proofread, time-fitted and matched to subtitles.
 - Exact 5,370 frames / 179 seconds / 30fps / 1080×1920 per export; reveal/climax frame windows passed.

@@ -3,12 +3,14 @@
 **English:** The Acropolis: The Hill That Shaped an Architectural Ideal  
 **简体中文:** 雅典卫城：塑造古典建筑理想的山丘
 
-> **Codex task:** Produce, render, and validate six independently localized, premium cinematic YouTube Shorts (EN, ZH-CN, DE-DE, ES-419, PT-BR, RU-RU). Use the established Season 6 pipeline from Episodes 51–52, without assuming files exist until verified. All cinematic visuals must be newly AI-generated, never stock, webcam, scraped photographs, film footage, or unlicensed archival materials. Deliver actual files and an honest QA report; do not claim completion if blocked.
+> **Codex task:** Produce, render, and validate four independently localized, premium cinematic YouTube Shorts (EN, ZH-CN, DE-DE, RU-RU). Use the established Season 6 pipeline from Episodes 51–52, without assuming files exist until verified. All cinematic visuals must be newly AI-generated, never stock, webcam, scraped photographs, film footage, or unlicensed archival materials. Deliver actual files and an honest QA report; do not claim completion if blocked.
 
 ## 1. Nonnegotiable delivery contract
-- Six independent final MP4s: `Episode_53_Acropolis_EN_Final.mp4`, `Episode_53_Acropolis_ZH_Final.mp4`, `Episode_53_Acropolis_DE_Final.mp4`, `Episode_53_Acropolis_ES_Final.mp4`, `Episode_53_Acropolis_PT_Final.mp4`, `Episode_53_Acropolis_RU_Final.mp4`.
+
+**Active language allowlist (authoritative):** EN → en-US; ZH → zh-CN (Simplified Chinese, Standard Mandarin narration); DE → de-DE; RU → ru-RU. Use these four filename suffixes and locale mappings throughout configuration, generation, rendering, metadata and QA. Override any inherited language list from earlier episodes. Do not generate additional localized assets or videos; preserve existing unrelated files and previously published videos. Validate the deliverable manifest against this exact allowlist.
+- Four independent final MP4s: `Episode_53_Acropolis_EN_Final.mp4`, `Episode_53_Acropolis_ZH_Final.mp4`, `Episode_53_Acropolis_DE_Final.mp4`, `Episode_53_Acropolis_RU_Final.mp4`.
 - Each exactly **179.000 s**, **5,370 video frames**, constant **30 fps**, **1080×1920** portrait, H.264/yuv420p/AAC, polished stereo mix.
-- Six original native-quality narration scripts and six rendered voiceovers; six independently aligned UTF-8 SRTs; six localized typography overlays; six thumbnails and six YouTube metadata packages (titles, descriptions, tags, hashtags, pinned comments).
+- Four original native-quality narration scripts and four rendered voiceovers; four independently aligned UTF-8 SRTs; four localized typography overlays; four thumbnails and four YouTube metadata packages (titles, descriptions, tags, hashtags, pinned comments).
 - One shared master of **26 original AI-generated cinematic shots**. Minimum two image candidates per shot; minimum three for shots 05, 20, 21 and 26. Animate with physically plausible camera moves and no architecture morphing.
 - Research/source register, AI prompts and generation manifest, licenses and provenance, architectural/historical/cultural/language/technical QA, actual FFprobe reports, season continuity report.
 - **No persistent “AI generated”, “AI cinematic illustration”, “AI reconstruction”, translated equivalents, or watermarks** on video or thumbnails. Make accurate altered/synthetic content disclosures in platform settings and metadata instead.
@@ -176,7 +178,7 @@ Each shot below includes an original generation prompt, a motion instruction, pu
 ### Shot 26 — An Unfinished Conversation (02:45–02:59)
 **Image prompt:** “Emotionally powerful photorealistic final wide view of the Acropolis of Athens at blue hour, authentic Parthenon and surrounding monuments on the elevated limestone hill, soft natural sky and city atmosphere, correct ruin condition, contemplative monumental beauty, premium large-format documentary vertical 9:16, no text or watermark.” **Motion:** extremely slow retreat and gentle fade. **Sound:** soft piano, strings, graceful silence. **Closing idea:** stone survives, meanings change, and preservation remains our responsibility.
 
-## 6. Six complete native-language narration editorial drafts
+## 6. Four complete native-language narration editorial drafts
 **Critical timing note:** These are complete *editorial* scripts, not certified voice-duration masters. Record scratch narration and fit each part independently to its locked time window. If overlong, rewrite intelligently; never unnaturally speed up speech or cut words. Preserve a music-only visual beat during shots 20–21. Verify historical specifics and culturally sensitive wording before TTS. Each script is divided into the six parts of §2.
 
 ### EN — English
@@ -236,44 +238,6 @@ Each shot below includes an original generation prompt, a motion instruction, pu
 **Teil 6 (02:45–02:59)**  
 “Große Architektur besteht nie nur aus Stein. Sie bewahrt Hoffnungen und Widersprüche ihrer Zeit. Die Akropolis erinnert uns daran: Geschichte überdauert nicht unverändert. Sie bleibt lebendig, wenn jede Generation Verantwortung für sie übernimmt.”
 
-### ES-419 — Español latinoamericano
-**Parte 1 (00:00–00:03)**  
-“¿Cómo puede una colina sobrevivir a los imperios?”
-
-**Parte 2 (00:03–00:18)**  
-“Sobre Atenas se alza una colina rocosa donde se unieron la religión, la ambición política y una artesanía extraordinaria. Sus monumentos de mármol sobrevivieron guerras, cambios de creencias y siglos de daños. Pero su historia es mucho más compleja que la imagen de unos templos perfectamente blancos.”
-
-**Parte 3 (00:18–01:10)**  
-“Esta es la Acrópolis de Atenas. En su corazón se encuentra el Partenón, construido en el siglo quinto antes de nuestra era y dedicado a Atenea. Sus columnas dóricas parecen perfectamente ordenadas, pero pequeñas curvaturas y ajustes revelan una precisión sorprendente. El mármol provenía principalmente del monte Pentélico. Los Propileos formaban una entrada monumental. El pequeño templo de Atenea Niké se levanta sobre su propio bastión. El Erecteion es célebre por sus cariátides, figuras femeninas que sostienen parte de su pórtico. Son edificios diferentes, con funciones distintas, que juntos forman un conjunto arquitectónico extraordinario. Y a sus pies se extiende Atenas, una ciudad que nunca ha dejado de cambiar.”
-
-**Parte 4 (01:10–01:40)**  
-“Detrás del mármol hubo canteros, escultores, arquitectos y trabajadores. Sus logros también estuvieron ligados a la riqueza y al poder de la Atenas clásica, incluido su imperio. La Acrópolis era un lugar sagrado, no solo una exhibición de ingeniería. Hoy, especialistas en conservación trabajan pacientemente para proteger lo que queda.”
-
-**Parte 5 (01:40–02:45)**  
-“Imagina el Partenón cuando aún conservaba su techo y su decoración escultórica. La arquitectura antigua no siempre fue completamente blanca: los restos de pigmentos cuestionan esa imagen. Con el paso de los siglos, los edificios adquirieron nuevas funciones. El Partenón se convirtió en iglesia y después en mezquita. En mil seiscientos ochenta y siete, una explosión durante un asedio destruyó gran parte del monumento. Más tarde, la extracción de esculturas dejó preguntas sobre patrimonio y propiedad que siguen siendo objeto de debate. Sin embargo, las columnas todavía se elevan. Sus proporciones cuidadosamente calculadas siguen influyendo en nuestra idea de la arquitectura clásica. Cuando la vista se abre sobre Atenas, la Acrópolis deja de ser solo una ruina: es una historia de creatividad, poder, pérdida y conservación.”
-
-**Parte 6 (02:45–02:59)**  
-“La gran arquitectura nunca es solo piedra. También guarda las aspiraciones y contradicciones de quienes la construyeron. La Acrópolis nos recuerda que la historia perdura porque cada generación decide cómo protegerla.”
-
-### PT-BR — Português brasileiro
-**Parte 1 (00:00–00:03)**  
-“Como uma colina atravessa a história dos impérios?”
-
-**Parte 2 (00:03–00:18)**  
-“Acima de Atenas existe uma colina rochosa onde fé, ambição política e trabalho artesanal extraordinário se encontraram. Seus monumentos de mármore resistiram a guerras, mudanças religiosas e séculos de danos. Mas sua história é muito mais complexa do que a imagem de templos perfeitamente brancos.”
-
-**Parte 3 (00:18–01:10)**  
-“Esta é a Acrópole de Atenas. No centro está o Partenon, construído no século quinto antes da era comum e dedicado à deusa Atena. Suas colunas dóricas parecem perfeitamente regulares, mas curvas sutis e pequenos ajustes revelam uma precisão surpreendente. O mármore vinha principalmente do monte Pentélico. Os Propileus formavam a entrada monumental. O pequeno Templo de Atena Nice fica sobre seu próprio bastião. O Erecteion é famoso pelas cariátides, esculturas femininas que funcionam como colunas. São edifícios diferentes, com funções distintas, que juntos formam um conjunto arquitetônico extraordinário. Abaixo deles se estende Atenas, uma cidade em constante transformação.”
-
-**Parte 4 (01:10–01:40)**  
-“Por trás do mármore havia trabalhadores das pedreiras, escultores, arquitetos e construtores. Suas realizações também estavam ligadas à riqueza e ao poder da Atenas clássica, inclusive ao seu império. A Acrópole era um lugar sagrado, não apenas uma demonstração de engenharia. Hoje, especialistas em conservação trabalham com cuidado para proteger o que restou.”
-
-**Parte 5 (01:40–02:45)**  
-“Imagine o Partenon quando seu telhado e suas esculturas ainda estavam completos. A arquitetura antiga nem sempre era totalmente branca: vestígios de pigmentos desafiam essa imagem. Ao longo dos séculos, os edifícios ganharam novas funções. O Partenon tornou-se igreja e, depois, mesquita. Em mil seiscentos e oitenta e sete, uma explosão durante um cerco destruiu grande parte da construção. Mais tarde, a retirada de esculturas trouxe questões de patrimônio e propriedade que continuam em debate. Mesmo assim, as colunas ainda se erguem. Suas proporções cuidadosamente calculadas continuam influenciando nossa compreensão da arquitetura clássica. Quando a vista se abre sobre Atenas, a Acrópole se revela mais do que uma ruína: é um registro de criatividade, poder, perdas e preservação.”
-
-**Parte 6 (02:45–02:59)**  
-“A grande arquitetura nunca é feita apenas de pedra. Ela carrega esperanças e contradições de sua época. A Acrópole nos lembra que a história continua viva quando cada geração assume a responsabilidade de preservá-la.”
-
 ### RU-RU — Русский
 **Часть 1 (00:00–00:03)**  
 “Как один холм пережил целые империи?”
@@ -297,8 +261,6 @@ Each shot below includes an original generation prompt, a motion instruction, pu
 - **EN:** warm, authoritative natural-history/architecture voice; nuanced rather than triumphalist.
 - **ZH:** native Standard Mandarin; precise Chinese names and flowing syntax; never machine-like.
 - **DE:** native Standard German; careful stress and historically appropriate terminology.
-- **ES:** neutral Latin American Spanish; conversational documentary style.
-- **PT:** Brazilian Portuguese; warm, clear and native rhythm.
 - **RU:** native Standard Russian; correct stress, inflection and archaeological terms.
 - Validate pronunciations of Acropolis, Parthenon, Propylaea, Erechtheion, Caryatids, Pentelikon, Iktinos, Kallikrates, Phidias and Athena in each language. Use established localized names.
 - Create scratch TTS, measure each act against locked windows, then revise scripts and regenerate. Never solve overlong scripts through chipmunk-speed audio. Preserve deliberate silence in the 02:04–02:16 climax and ending. Use a reproducible per-language narration timing ledger.
@@ -312,11 +274,9 @@ Keep cinematic on-screen typography minimal, separate from master images. Sugges
 - EN: `THE ACROPOLIS OF ATHENS` / `STONE, POWER & TIME`
 - ZH: `雅典卫城` / `石头、权力与时间`
 - DE: `DIE AKROPOLIS VON ATHEN` / `STEIN, MACHT UND ZEIT`
-- ES: `LA ACRÓPOLIS DE ATENAS` / `PIEDRA, PODER Y TIEMPO`
-- PT: `A ACRÓPOLE DE ATENAS` / `PEDRA, PODER E TEMPO`
 - RU: `АФИНСКИЙ АКРОПОЛЬ` / `КАМЕНЬ, ВЛАСТЬ И ВРЕМЯ`
 
-Six UTF-8 SRTs, independently timed to actual narration; max two readable lines where practical; natural native segmentation; no overlaps with titles, platform UI, or the final frame. Use commercial-use-permitted fonts with Greek, Latin accents, Chinese and Cyrillic coverage. No fake inscriptions. Add minimal contextual captions for *artistic historical reconstruction* only if editorially useful and distinct from forbidden persistent AI-watermark labels; include accurate disclosure in description.
+Four UTF-8 SRTs, independently timed to actual narration; max two readable lines where practical; natural native segmentation; no overlaps with titles, platform UI, or the final frame. Use commercial-use-permitted fonts with Greek, Latin accents, Chinese and Cyrillic coverage. No fake inscriptions. Add minimal contextual captions for *artistic historical reconstruction* only if editorially useful and distinct from forbidden persistent AI-watermark labels; include accurate disclosure in description.
 
 ## 10. Thumbnail generation
 Generate at least three original thumbnail candidates from an accurate present-day Acropolis sunrise master, not an unverified pristine reconstruction. **Prompt:** “Ultra-photorealistic premium cinematic vertical thumbnail of the Acropolis of Athens at dramatic Mediterranean sunrise, present-day Parthenon accurately positioned on rocky hill above Athens, golden Pentelic marble, authentic Doric columns and ruin condition, layered cityscape, strong composition and clean negative space for title, 9:16, no embedded text, no watermark.”
@@ -325,13 +285,11 @@ Localized thumbnail copy:
 - EN: `THE HILL THAT SHAPED HISTORY`
 - ZH: `塑造历史的神圣山丘`
 - DE: `DER HÜGEL DER GESCHICHTE`
-- ES: `LA COLINA QUE MARCÓ LA HISTORIA`
-- PT: `A COLINA QUE MARCOU A HISTÓRIA`
 - RU: `ХОЛМ, ИЗМЕНИВШИЙ ИСТОРИЮ`
 
-Make six independently proofread PNGs. Maintain Season 6 thumbnail hierarchy and mobile legibility. Do not use photos scraped from web or reproduce copyrighted imagery.
+Make four independently proofread PNGs. Maintain Season 6 thumbnail hierarchy and mobile legibility. Do not use photos scraped from web or reproduce copyrighted imagery.
 
-## 11. Complete six-language YouTube publishing metadata
+## 11. Complete four-language YouTube publishing metadata
 Produce a complete per-language file with title, description, 10–15 search tags, hashtags, pinned comment, season/episode numbering and altered/synthetic content disclosure. Suggested publish-ready foundations follow; editorially refine length and search performance without exaggerating history.
 
 ### EN
@@ -361,24 +319,6 @@ Produce a complete per-language file with title, description, 10–15 search tag
 
 **Angehefteter Kommentar:** Welches Bauwerk der Akropolis würdest du am liebsten aus der Nähe sehen?
 
-### ES-419
-**Título:** Acrópolis de Atenas: La colina que transformó la arquitectura | Íconos #53
-
-**Descripción:** Descubre la Acrópolis de Atenas y sus monumentos: el Partenón, los Propileos, el Erecteion y el templo de Atenea Niké. Explora la arquitectura de la Grecia clásica, su dimensión religiosa y política, y la historia de transformación, destrucción y conservación de este conjunto excepcional. Temporada 6, episodio 53 de Íconos de la Arquitectura Mundial. El documental utiliza imágenes cinematográficas originales generadas con IA y recreaciones históricas artísticas basadas en fuentes, no filmaciones históricas auténticas.
-
-**Hashtags:** #Acropolis #Atenas #Partenon #Arquitectura #GreciaAntigua #Shorts
-
-**Comentario fijado:** ¿Qué monumento de la Acrópolis te gustaría conocer más de cerca?
-
-### PT-BR
-**Título:** Acrópole de Atenas: A colina que marcou a arquitetura | Ícones #53
-
-**Descrição:** Conheça a Acrópole de Atenas e seus monumentos: Partenon, Propileus, Erecteion e Templo de Atena Nice. Descubra como a arquitetura grega clássica, a religião e o poder político moldaram esse conjunto extraordinário, e como séculos de mudanças, destruições e conservação fazem parte de sua história. Temporada 6, episódio 53 de Ícones da Arquitetura Mundial. O documentário utiliza imagens cinematográficas originais geradas por IA e recriações históricas artísticas baseadas em fontes, não filmagens históricas autênticas.
-
-**Hashtags:** #Acropole #Atenas #Partenon #Arquitetura #GreciaAntiga #Shorts
-
-**Comentário fixado:** Qual monumento da Acrópole você mais gostaria de conhecer de perto?
-
 ### RU-RU
 **Название:** Афинский Акрополь: Холм, изменивший архитектуру | Иконы архитектуры #53
 
@@ -407,8 +347,6 @@ Season_6_Architectural_Icons/
     │   ├── narration_en.md
     │   ├── narration_zh.md
     │   ├── narration_de.md
-    │   ├── narration_es.md
-    │   ├── narration_pt.md
     │   ├── narration_ru.md
     │   ├── narration_timing_ledger.csv
     │   └── storyboard.json
@@ -422,8 +360,6 @@ Season_6_Architectural_Icons/
     │   ├── narration_en/
     │   ├── narration_zh/
     │   ├── narration_de/
-    │   ├── narration_es/
-    │   ├── narration_pt/
     │   ├── narration_ru/
     │   ├── music/
     │   └── sound_effects/
@@ -449,8 +385,6 @@ Season_6_Architectural_Icons/
         ├── Episode_53_Acropolis_EN_Final.mp4
         ├── Episode_53_Acropolis_ZH_Final.mp4
         ├── Episode_53_Acropolis_DE_Final.mp4
-        ├── Episode_53_Acropolis_ES_Final.mp4
-        ├── Episode_53_Acropolis_PT_Final.mp4
         └── Episode_53_Acropolis_RU_Final.mp4
 ```
 
@@ -462,13 +396,15 @@ Season_6_Architectural_Icons/
 - Do not use unauthorized drone footage; all aerial-style images are generated, not claims of real drone filming.
 
 ## 14. Technical QA and executable checks
+- Validate that the current delivery manifest contains exactly four language packages (EN, ZH, DE, RU), each with its own MP4, narration, SRT, typography, thumbnail and metadata. Exclude legacy outputs from the current delivery without deleting them.
+- Verify each localized title, description, pinned comment, voice and subtitles against its declared locale; require native-language editorial review or explicitly mark review as pending.
 After render, validate **each** output with FFprobe. Use actual stream-level frame counts and frame rates, not just nominal container duration. Check:
 - Exactly 5,370 decoded/presented video frames at constant 30 fps; expected video duration 179.000 s.
 - 1080×1920, H.264, yuv420p, AAC, expected audio language.
 - No duplicated/frozen frames due to animation failures, black gaps, corrupt transitions, clipped subtitle glyphs, truncated last word, overlong audio tail, or audio peaks.
 - Sample frames from all 26 shots and at every boundary, including 00:18, 01:10, 01:40, 02:04, 02:10, 02:16, 02:45 and final frame.
 - Verify no architecture morphing, incorrect site layout, anachronisms, unsupported reconstruction, embedded labels or unlicensed source visuals.
-- Verify subtitles line-by-line against *final* voiceover; check six writing systems and accent rendering.
+- Verify subtitles line-by-line against *final* voiceover; check Latin, Simplified Chinese and Cyrillic glyph coverage, German diacritics and Russian characters.
 - Ensure the second climax is visually stronger than the first, but does not distort actual monument geometry.
 - Record pass/fail evidence in `qa/technical_qa.md`, `architectural_qa.md`, `historical_qa.md`, `cultural_qa.md`, `language_qa.md`, `rights_qa.md`, `visual_qa.md`.
 
@@ -476,30 +412,30 @@ After render, validate **each** output with FFprobe. Use actual stream-level fra
 1. Inspect verified Season 6 Episode 51–52 assets and pipeline; reuse functioning infrastructure without assuming files exist.
 2. Research Acropolis chronology, monuments, restoration and disputed claims; build source register.
 3. Establish present-day and ancient reconstruction visual bibles; verify hill layout.
-4. Finalize storyboard and six-language editorial scripts.
+4. Finalize storyboard and four-language editorial scripts.
 5. Generate two or more original image candidates per shot; three or more for 05, 20, 21, 26.
 6. Review historical and architectural accuracy before animation; regenerate defects.
 7. Animate 26 shots with consistent geometry and plausible camera paths.
 8. Assemble exact 179-second visual master with frame-accurate shot grid.
 9. Produce original/licensed soundtrack and SFX; document provenance.
-10. Record scratch narration in six languages; time each act; edit scripts and regenerate until natural.
-11. Generate six independently synchronized SRT files and localized on-screen text.
-12. Create six thumbnails and six complete metadata packages.
-13. Mix six voiceover/music versions and render six MP4s.
+10. Record scratch narration in four languages; time each act; edit scripts and regenerate until natural.
+11. Generate four independently synchronized SRT files and localized on-screen text.
+12. Create four thumbnails and four complete metadata packages.
+13. Mix four voiceover/music versions and render four MP4s.
 14. Perform historical, architectural, cultural, linguistic, visual, rights and technical QA.
 15. Fix failed checks, rerender affected languages, revalidate.
 16. Deliver actual final output paths, source/provenance manifests and honest completion report. Do not report nonexistent files as complete.
 
 ## 16. Final acceptance checklist
-- [ ] Six independently localized MP4s exist and are verified.
+- [ ] Four independently localized MP4s exist and are verified.
 - [ ] Each exactly 179.000 seconds, 5,370 frames, constant 30 fps, 1080×1920.
 - [ ] Twenty-six original AI-generated cinematic shots, no stock/webcam/web photo footage.
 - [ ] Present-day and historical Acropolis architectural geometry accurate.
 - [ ] Parthenon, Propylaea, Erechtheion and Athena Nike are distinct and correctly located.
 - [ ] Ancient reconstructions are evidence-informed, qualified where uncertain.
 - [ ] Historical power dynamics, later religious uses, 1687 destruction and conservation handled accurately.
-- [ ] Six naturally paced, native-quality narrations and six independently aligned UTF-8 SRTs.
-- [ ] Six localized thumbnails and metadata packages, including synthetic-content disclosure.
+- [ ] Four naturally paced, native-quality narrations and four independently aligned UTF-8 SRTs.
+- [ ] Four localized thumbnails and metadata packages, including synthetic-content disclosure.
 - [ ] Strong first reveal at 00:18–00:25 and stronger second climax at 02:04–02:16.
 - [ ] Emotional ending at 02:45–02:59, no abrupt cut or intrusive end card.
 - [ ] Asset provenance and commercial-use review documented.
@@ -507,6 +443,6 @@ After render, validate **each** output with FFprobe. Use actual stream-level fra
 - [ ] All historical, cultural, language, visual, rights and technical QA checks pass.
 
 ## 17. Final directive
-Produce **Season 6, Episode 53 — Acropolis of Athens** as six premium, complete, independent cinematic documentaries. Let the architecture remain true to its real forms, let historical complexity enrich rather than flatten the story, and let the final view over Athens connect ancient ambition to the modern responsibility to preserve what survives. Deliver verified files, not a promise of files. If blocked by tools, access or licensing, identify the precise blocker and report completed work without inventing results.
+Produce **Season 6, Episode 53 — Acropolis of Athens** as four premium, complete, independent cinematic documentaries. Let the architecture remain true to its real forms, let historical complexity enrich rather than flatten the story, and let the final view over Athens connect ancient ambition to the modern responsibility to preserve what survives. Deliver verified files, not a promise of files. If blocked by tools, access or licensing, identify the precise blocker and report completed work without inventing results.
 
 **BEGIN PRODUCTION.**

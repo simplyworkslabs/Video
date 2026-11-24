@@ -1,14 +1,16 @@
 # CODEX MASTER PRODUCTION PROMPT — EPISODE 59
+
+**Authoritative locale allowlist (revised):** EN (English), ZH (Simplified Chinese, zh-CN), DE (German, de-DE), RU (Russian, ru-RU). Use existing filename conventions for these four locales only. This overrides inherited pipeline locale defaults. Generate exactly four localized deliverable sets; do not create additional locales. Preserve existing historical outputs and published videos; do not delete them. Validate the locale set before generation and again in the final delivery manifest. The original six-act structure and episode-specific 26-shot timeline remain unchanged.
 ## Season 6 — Architectural Icons of the World | Forbidden City, Beijing, China
-**Execution target:** Codex GPT-6.2 Sol · High reasoning effort. **Deliverable:** six independently rendered, fully localized cinematic documentary YouTube Shorts. This document is the production specification; execute without needing follow-up decisions. Preserve historical accuracy above visual spectacle. Do not claim any asset is generated or verified until evidence exists.
+**Execution target:** Codex GPT-6.2 Sol · High reasoning effort. **Deliverable:** four independently rendered, fully localized cinematic documentary YouTube Shorts. This document is the production specification; execute without needing follow-up decisions. Preserve historical accuracy above visual spectacle. Do not claim any asset is generated or verified until evidence exists.
 
 ## 1. Non-negotiable output contract
-- Exactly six independent exports: EN, ZH-CN, DE-DE, ES-419, PT-BR, RU-RU. Do not merely dub one master with English baked-in text. Localize narration, captions, title cards, typography, thumbnails, metadata and pinned comments.
+- Exactly four independent exports: EN, ZH-CN, DE-DE, RU-RU. Do not merely dub one master with English baked-in text. Localize narration, captions, title cards, typography, thumbnails, metadata and pinned comments.
 - Every export **179.000 seconds**, **1080×1920**, **30/1 constant fps**, **5,370 frames**, progressive, vertical 9:16, H.264 MP4 + AAC (or equivalent compatible deliverables). Verify using ffprobe and frame counting. Audio sample rate 48 kHz, true peak <= -1 dBTP, integrated loudness target -14 LUFS where feasible. No black frames or unintended dead air.
 - Exactly 26 cuts/shot slots with the precise half-open frame boundaries below; six parts: Hook 0–3; Curiosity 3–18; Sensory Showcase 18–70; Human Layer 70–100; Hidden Side/Peak 100–165; Closing 165–179. First reveal **18–25**, second climax **124–136**. No shot boundary changes. Internal motion/morphs permitted without hard cuts.
 - **100% originally AI-generated visual content**; never use downloaded photos, stock, webcams, copyrighted clips, third-party documentary footage, scraped artwork, or image-search images as video assets. Reference imagery for research is NOT production input. No cloning of existing identifiable photographs or artists’ signature styles. Generate each shot as original still(s)/video(s), with licensed commercial use and documented generation parameters. No synthetic recreations passed off as archival recordings.
 - All historical reconstructions labeled unobtrusively in the appropriate language (“AI historical reconstruction” or equivalent) where a viewer could confuse them with documentary footage. No fabricated quotations, unsupported numerical claims, anachronistic costumes, or impossible geography. Historical scenes are interpretive, not exact records.
-- All six scripts below are **editorial drafts**; perform language-specific historical and pronunciation review, natural pacing check, and fact verification before recording. You may tighten wording for timing, but must retain every historical assertion and narrative beat, and report all substantive changes.
+- All four scripts below are **editorial drafts**; perform language-specific historical and pronunciation review, natural pacing check, and fact verification before recording. You may tighten wording for timing, but must retain every historical assertion and narrative beat, and report all substantive changes.
 
 ## 2. Historical fact sheet and verification gate
 - Location: Beijing, China; palace complex now houses the Palace Museum (故宫博物院).
@@ -104,7 +106,7 @@ All time ranges below are [start,end); convert seconds to frames by ×30. Each p
 ### SHOT 26 | 02:45–02:59 | frames 4950–5369 inclusive | 14s | Closing
 **AI generation prompt:** Dusk settles across central axis; one warm window fades; elegant end card. Render as an original, geographically and architecturally credible Forbidden City scene with cinematic depth, 9:16 safe framing, historically correct materials and structural details. Compose clear near/mid/far depth layers; produce both clean still and motion-ready variant. **Motion:** controlled documentary camera movement; preserve rigid architecture, no warping, no impossible parallax. **Audio cue:** design location-appropriate ambience and original score transition; avoid exoticized sound clichés. **Continuity:** match adjoining shot in sun direction, axis orientation, roof form, and scale. **Narrative intent:** The gates once kept the world outside. Now they open a window into history. Which detail would you explore first?
 
-## 4. Full six-language narration drafts — precisely mapped to all 26 shots
+## 4. Full four-language narration drafts — precisely mapped to all 26 shots
 The following are complete 26-beat editorial drafts. Each line belongs exclusively to its numbered shot. Spoken duration must fit its shot; adjust delivery or minimally rewrite after native review, never time-stretch unnaturally. Target clear documentary delivery with breath room. Where translation exceeds a short shot, shorten semantically without deleting verified facts; track revisions in script_change_log.md. The final 14-second line may be split into spoken reflection + visually displayed localized question. Do not read hashtags, labels, or credits.
 ### EN — complete narration
 01. [00:00–00:03] A palace built to separate a ruler from the world.
@@ -190,62 +192,6 @@ The following are complete 26-beat editorial drafts. Each line belongs exclusive
 25. [02:31–02:45] Heute zeigt die bewahrte Architektur, was Macht erschaffen hat – und was die Zeit verändert.
 26. [02:45–02:59] Einst hielten diese Tore die Welt fern. Heute öffnen sie ein Fenster zur Geschichte. Welches Detail würdest du zuerst entdecken?
 
-### ES-419 — complete narration
-01. [00:00–00:03] Un palacio creado para separar al emperador del resto del mundo.
-02. [00:03–00:08] Durante siglos, la mayoría jamás pudo cruzar estos umbrales.
-03. [00:08–00:13] Detrás de ellos, el ceremonial regulaba casi cada paso.
-04. [00:13–00:18] Pero ¿cómo era realmente vivir entre estos muros?
-05. [00:18–00:25] Esta es la Ciudad Prohibida de Pekín: un universo de patios y techos dorados.
-06. [00:25–00:31] Su gran eje de norte a sur convierte el poder en arquitectura.
-07. [00:31–00:37] La construcción comenzó en 1406, durante el reinado del emperador Yongle.
-08. [00:37–00:44] El conjunto principal se terminó en 1420; la corte se trasladó a Pekín en 1421.
-09. [00:44–00:50] La Puerta Meridiana era una entrada ceremonial de acceso estrictamente regulado.
-10. [00:50–00:57] En el Salón de la Armonía Suprema, la arquitectura expresaba la autoridad imperial.
-11. [00:57–01:03] Tejas amarillas, madera roja y complejos soportes transmitían significados simbólicos.
-12. [01:03–01:10] Hasta la sucesión de puertas y patios reflejaba jerarquías y rituales.
-13. [01:10–01:17] Pero detrás del esplendor también había rutinas, hogares y preocupaciones.
-14. [01:17–01:25] Emperadores, consortes, funcionarios y asistentes vivían bajo reglas estrictas.
-15. [01:25–01:32] Tener privilegios no significaba ser libre; la vida cortesana podía ser restrictiva.
-16. [01:32–01:40] En el Jardín Imperial, un espacio más íntimo ofrecía momentos de calma.
-17. [01:40–01:47] La Ciudad Prohibida nunca fue solamente una residencia.
-18. [01:47–01:54] También fue escenario del gobierno, los rituales y la legitimidad dinástica.
-19. [01:54–02:00] Desde aquí gobernaron dos dinastías: Ming y Qing.
-20. [02:00–02:04] Pero ninguna dinastía dura para siempre.
-21. [02:04–02:10] Durante casi cinco siglos, el poder imperial moldeó estos espacios.
-22. [02:10–02:16] En 1912 terminó la era imperial; el palacio permaneció.
-23. [02:16–02:23] El último emperador siguió viviendo en parte del recinto hasta 1924.
-24. [02:23–02:31] En 1925 abrió el Museo del Palacio y comenzó una nueva etapa.
-25. [02:31–02:45] Hoy, su arquitectura conservada nos permite estudiar lo que construyó el poder y lo que transformó el tiempo.
-26. [02:45–02:59] Estas puertas antes mantenían al mundo afuera. Hoy abren una ventana a la historia. ¿Qué detalle explorarías primero?
-
-### PT-BR — complete narration
-01. [00:00–00:03] Um palácio criado para separar o imperador do resto do mundo.
-02. [00:03–00:08] Durante séculos, a maioria das pessoas não podia atravessar esses portões.
-03. [00:08–00:13] Lá dentro, o cerimonial orientava quase todos os passos.
-04. [00:13–00:18] Mas como era viver de verdade entre essas muralhas?
-05. [00:18–00:25] Esta é a Cidade Proibida, em Pequim: um universo de pátios e telhados dourados.
-06. [00:25–00:31] Seu grande eixo norte-sul transforma a ordem do poder em arquitetura.
-07. [00:31–00:37] A construção começou em 1406, sob o imperador Yongle.
-08. [00:37–00:44] O conjunto principal ficou pronto em 1420; a corte se mudou para Pequim em 1421.
-09. [00:44–00:50] O Portão Meridiano era uma entrada cerimonial de acesso rigorosamente controlado.
-10. [00:50–00:57] No Salão da Harmonia Suprema, a arquitetura encenava a autoridade imperial.
-11. [00:57–01:03] Telhas amarelas, madeira vermelha e elaborados encaixes tinham significados simbólicos.
-12. [01:03–01:10] Até a sequência de portões e pátios expressava hierarquia e ritual.
-13. [01:10–01:17] Mas, por trás da grandiosidade, havia rotinas, lares e preocupações.
-14. [01:17–01:25] Imperadores, consortes, funcionários e criados viviam sob regras rígidas.
-15. [01:25–01:32] Privilégio não significava liberdade; a vida na corte podia ser restritiva.
-16. [01:32–01:40] No Jardim Imperial, um espaço mais tranquilo oferecia momentos de descanso.
-17. [01:40–01:47] A Cidade Proibida nunca foi apenas uma residência.
-18. [01:47–01:54] Também era palco do governo, dos rituais e da legitimidade dinástica.
-19. [01:54–02:00] Duas dinastias governaram daqui: Ming e Qing.
-20. [02:00–02:04] Mas nenhuma dinastia dura para sempre.
-21. [02:04–02:10] Por quase cinco séculos, o poder imperial moldou esses espaços.
-22. [02:10–02:16] Em 1912, a era imperial terminou; o palácio permaneceu.
-23. [02:16–02:23] O último imperador continuou morando em parte do complexo até 1924.
-24. [02:23–02:31] Em 1925, o Museu do Palácio foi inaugurado, abrindo um novo capítulo.
-25. [02:31–02:45] Hoje, sua arquitetura preservada revela o que o poder construiu e o que o tempo transformou.
-26. [02:45–02:59] Antes, esses portões mantinham o mundo do lado de fora. Hoje, abrem uma janela para a história. Qual detalhe você exploraria primeiro?
-
 ### RU-RU — complete narration
 01. [00:00–00:03] Дворец, созданный, чтобы отделить правителя от остального мира.
 02. [00:03–00:08] Веками большинству людей было запрещено переступать эти пороги.
@@ -275,10 +221,10 @@ The following are complete 26-beat editorial drafts. Each line belongs exclusive
 26. [02:45–02:59] Когда-то эти ворота не пускали мир внутрь. Теперь они открывают окно в историю. Какую деталь вы бы рассмотрели первой?
 
 ## 5. Localization and narration direction
-- Use six native or near-native, culturally competent narrators/voices, with commercial usage rights and consent for any voice model. Distinct master VO WAV per language. No impersonation. EN international documentary English; ZH-CN standard Mandarin; DE-DE standard German; ES-419 neutral Latin American Spanish; PT-BR Brazilian Portuguese; RU-RU standard Russian. Pronounce proper names naturally, with a reviewed lexicon and optional IPA/transliteration notes.
+- Use four native or near-native, culturally competent narrators/voices, with commercial usage rights and consent for any voice model. Distinct master VO WAV per language. No impersonation. EN international documentary English; ZH-CN standard Mandarin; DE-DE standard German; RU-RU standard Russian. Pronounce proper names naturally, with a reviewed lexicon and optional IPA/transliteration notes.
 - Each locale gets its own script, caption timing, title cards, historical reconstruction labels, typography, thumbnail text, CTA and platform metadata. Never translate word-for-word where unnatural. In ZH-CN use simplified Chinese, not traditional. Use Noto Sans CJK SC or a legally licensed equivalent; verify Cyrillic and diacritics coverage in all fonts.
 - Generate aligned word/phrase timestamps from the actual finalized audio. Captions must be burned in per export and also delivered as SRT and VTT, with safe margins (avoid Shorts controls), max two lines, legible outline/shadow, and meaningful line breaks. No subtitle overlays across critical architectural features when avoidable. Titles must be brief, culturally natural, and visually coherent.
-- Suggested opening locale title cards: EN “THE FORBIDDEN CITY”; ZH-CN “紫禁城”; DE-DE “DIE VERBOTENE STADT”; ES-419 “LA CIUDAD PROHIBIDA”; PT-BR “A CIDADE PROIBIDA”; RU-RU “ЗАПРЕТНЫЙ ГОРОД”. Keep 0–3 second hook visually uncluttered; no long logo intro.
+- Suggested opening locale title cards: EN “THE FORBIDDEN CITY”; ZH-CN “紫禁城”; DE-DE “DIE VERBOTENE STADT”; RU-RU “ЗАПРЕТНЫЙ ГОРОД”. Keep 0–3 second hook visually uncluttered; no long logo intro.
 
 ## 6. Soundtrack and sound design
 - Commission/generate an original 179-second musical score, or use music with explicit commercial synchronization, derivative, and platform rights. Keep invoices, license URL/terms, attribution requirements, and generated project files. No recognizable copyrighted melodies or imitation of named contemporary composers. Avoid automated claims of public-domain status without verification.
@@ -307,20 +253,6 @@ The following are complete 26-beat editorial drafts. Each line belongs exclusive
 - **Hashtags:** #VerboteneStadt #Peking #Architektur #Geschichte
 - **Pinned comment:** Was würdest du zuerst erkunden: das Mittagstor, die Halle der Höchsten Harmonie oder den Kaiserlichen Garten?
 - **AI thumbnail generation prompt:** Generate an original photorealistic 1080×1920 vertical Forbidden City hero image, historically correct Hall of Supreme Harmony and imperial roofline, luminous gold against vermilion, deep atmospheric scale, powerful leading lines, clear upper-third typography space. Localize headline to DE-DE; use culturally fluent short text derived from the title, typeset externally with licensed fonts, not baked into AI art. No false characters, logos, fake aerial geography, or copied photographs. Also export a clean no-text thumbnail and 1280×720 optional companion cover. Verify mobile legibility.
-### ES-419
-- **YouTube title:** Ciudad Prohibida: el palacio que guardó el poder imperial
-- **Description:** Descubre la Ciudad Prohibida de Pekín: de la dinastía Ming al Museo del Palacio. Las reconstrucciones con IA son ilustrativas, no grabaciones históricas.
-- **Tags:** Ciudad Prohibida,Pekín,Museo del Palacio,dinastía Ming,dinastía Qing,arquitectura,historia,Shorts
-- **Hashtags:** #CiudadProhibida #Pekín #Arquitectura #Historia
-- **Pinned comment:** ¿Qué explorarías primero: la Puerta Meridiana, el Salón de la Armonía Suprema o el Jardín Imperial?
-- **AI thumbnail generation prompt:** Generate an original photorealistic 1080×1920 vertical Forbidden City hero image, historically correct Hall of Supreme Harmony and imperial roofline, luminous gold against vermilion, deep atmospheric scale, powerful leading lines, clear upper-third typography space. Localize headline to ES-419; use culturally fluent short text derived from the title, typeset externally with licensed fonts, not baked into AI art. No false characters, logos, fake aerial geography, or copied photographs. Also export a clean no-text thumbnail and 1280×720 optional companion cover. Verify mobile legibility.
-### PT-BR
-- **YouTube title:** Cidade Proibida: o palácio do poder imperial | 179 segundos
-- **Description:** Conheça a Cidade Proibida de Pequim, da dinastia Ming ao Museu do Palácio. As reconstruções por IA são ilustrativas, não registros históricos autênticos.
-- **Tags:** Cidade Proibida,Pequim,Museu do Palácio,dinastia Ming,dinastia Qing,arquitetura,história,Shorts
-- **Hashtags:** #CidadeProibida #Pequim #Arquitetura #História
-- **Pinned comment:** O que você exploraria primeiro: o Portão Meridiano, o Salão da Harmonia Suprema ou o Jardim Imperial?
-- **AI thumbnail generation prompt:** Generate an original photorealistic 1080×1920 vertical Forbidden City hero image, historically correct Hall of Supreme Harmony and imperial roofline, luminous gold against vermilion, deep atmospheric scale, powerful leading lines, clear upper-third typography space. Localize headline to PT-BR; use culturally fluent short text derived from the title, typeset externally with licensed fonts, not baked into AI art. No false characters, logos, fake aerial geography, or copied photographs. Also export a clean no-text thumbnail and 1280×720 optional companion cover. Verify mobile legibility.
 ### RU-RU
 - **YouTube title:** Запретный город: дворец императорской власти за 179 секунд
 - **Description:** Откройте для себя Запретный город в Пекине: от династии Мин до современного Дворцового музея. ИИ-реконструкции являются иллюстрациями, а не подлинной хроникой.
@@ -340,7 +272,7 @@ The following are complete 26-beat editorial drafts. Each line belongs exclusive
 8. Human QC: review every frame transition, roof geometry, historical clothing, Chinese text, dates, locale pronunciation, caption sync, contrast, mobile legibility, music licenses, platform safe zones, voice rights and content disclosure. Provide reviewer signoff table per locale.
 
 ## 9. Acceptance criteria — hard pass/fail
-- [ ] Six complete and distinct localized videos exist and play; no placeholders or missing assets.
+- [ ] Four complete and distinct localized videos exist and play; no placeholders or missing assets.
 - [ ] Each MP4 is 179.000 seconds, 1080×1920, 30 fps CFR, 5370 decoded video frames.
 - [ ] Exactly 26 shot slots and exact locked boundaries; first reveal 00:18–00:25 and climax 02:04–02:16 visually and musically apparent.
 - [ ] Each locale has complete verified narration, natural delivery, aligned captions, on-screen text, title, description, tags, hashtags, pinned comment and thumbnail.

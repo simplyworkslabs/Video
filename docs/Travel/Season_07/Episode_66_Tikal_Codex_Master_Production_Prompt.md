@@ -1,10 +1,12 @@
 # EPISODE 66 — TIKAL: THE MAYA CITY ABOVE THE JUNGLE
+
+**Mandatory locale allowlist:** EN (en-US), ZH-CN (ZH), DE-DE (DE), RU-RU (RU) only. This overrides inherited pipeline settings. Generate and validate exactly four localized deliverable sets; do not create other locales. Preserve existing files and published videos.
 ## Independent Codex master production prompt — Season 7, Lost Cities & Ancient Civilizations
 **Codex configuration:** GPT-6.2 Sol, High reasoning effort.
-**Deliverable:** Six independently localized, finished 179-second YouTube Shorts, plus complete reproducible production project and publishing kit.
+**Deliverable:** Four independently localized, finished 179-second YouTube Shorts, plus complete reproducible production project and publishing kit.
 
 ## Non-negotiable specifications
-- Six deliverables: English (EN), Simplified Chinese (ZH-CN), German (DE-DE), Latin American Spanish (ES-419), Brazilian Portuguese (PT-BR), Russian (RU-RU).
+- Four deliverables: English (EN), Simplified Chinese (ZH-CN), German (DE-DE), Russian (RU-RU).
 - Each 1080×1920, progressive vertical 9:16, constant 30 fps, exactly 5,370 video frames, exactly 179.000 seconds; audio 48 kHz stereo; H.264 MP4 delivery plus mezzanine master.
 - Exactly 26 shots on the locked grid below, six acts, first reveal 00:18–00:25, second climax 02:04–02:16. No timing changes in localized versions.
 - 100% originally generated AI visuals. No stock footage, downloaded photos, webcam captures, documentary clips, source-image tracing, or unlicensed third-party material. References for research may inform descriptions, never be imported as production pixels.
@@ -256,7 +258,7 @@ Generate original 9:16 cinematic plates at 2160×3840 or better, then motion-ani
 **Audio and editorial cue:** Original ambience, restrained orchestral underscore, precise SFX; prioritize intelligibility and the two locked climaxes. Shot 19 is one second of silence.
 **Evidence gate:** Map every visible historical assertion to an approved source; if uncertain, render generic plausible atmosphere or label interpretive reconstruction.
 
-## Six complete shot-aligned narration drafts
+## Four complete shot-aligned narration drafts
 These are complete editorial drafts, one segment per shot, to be spoken naturally and adjusted only within the corresponding shot by a native-language editor. For shots with dense language, adjust phrasing/speed or insert natural pauses; do not shift shot times or alter verified meaning. Shot 19 intentionally silent; last 3 seconds of Shot 26 are music-only.
 ### EN — full narration
 01. What lies beneath this endless green forest?
@@ -342,62 +344,6 @@ These are complete editorial drafts, one segment per shot, to be spoken naturall
 25. Maya-Sprachen und Gemeinschaften leben bis heute weiter.
 26. Tikal zeigt: Die Geschichte einer Stadt reicht über ihre Ruinen hinaus.
 
-### ES-419 — full narration
-01. ¿Qué se esconde bajo este bosque verde interminable?
-02. Los monumentos de piedra guardan pistas de una ciudad antigua.
-03. Sobre las copas de los árboles aparece un mundo extraordinario.
-04. Esto es Tikal, una gran ciudad de los antiguos mayas.
-05. Sus viviendas y caminos se extendían mucho más allá de los templos.
-06. La Gran Plaza era un centro de ceremonias y poder.
-07. El Templo Uno está asociado con Jasaw Chan K’awiil Primero.
-08. Enfrente, el Templo Dos completa el conjunto monumental.
-09. La Acrópolis Norte conserva siglos de reconstrucciones.
-10. Los monumentos tallados registraron gobernantes y acontecimientos.
-11. Sus inscripciones ayudan a reconstruir la historia política maya.
-12. Los depósitos de agua ayudaban durante los cambios estacionales.
-13. Familias, artesanos y comerciantes sostenían la vida urbana.
-14. Tikal rivalizó y negoció con vecinos poderosos como Calakmul.
-15. Las guerras y los cambios políticos alteraron su destino.
-16. Las presiones ambientales también pudieron influir.
-17. Con el tiempo disminuyeron las grandes obras y parte de la población emigró.
-18. Pero los pueblos mayas no desaparecieron.
-19. [SILENCE — 1 second]
-20. Imaginemos esta plaza llena de colores y movimiento.
-21. Hoy permanecen las piedras, y la historia continúa.
-22. La arqueología descubre detalles, pero no todas las respuestas.
-23. Tikal protege tanto el patrimonio cultural como la selva tropical.
-24. Sus monumentos todavía hablan a través de los siglos.
-25. Las lenguas y comunidades mayas siguen vivas hoy.
-26. Tikal nos recuerda que una ciudad es mucho más que sus ruinas.
-
-### PT-BR — full narration
-01. O que se esconde sob esta floresta verde sem fim?
-02. Monumentos de pedra guardam pistas de uma cidade antiga.
-03. Acima das árvores, surge um mundo extraordinário.
-04. Esta é Tikal, uma grande cidade dos antigos maias.
-05. Casas e caminhos iam muito além dos templos.
-06. A Grande Praça era um centro de cerimônias e poder.
-07. O Templo Um está ligado ao governante Jasaw Chan K’awiil Primeiro.
-08. Do outro lado, o Templo Dois completa o conjunto monumental.
-09. A Acrópole Norte preserva séculos de reconstruções.
-10. Monumentos esculpidos registravam governantes e acontecimentos.
-11. Suas inscrições ajudam a reconstituir a história política maia.
-12. Reservatórios ajudavam a enfrentar as mudanças sazonais.
-13. Famílias, artesãos e comerciantes sustentavam a vida urbana.
-14. Tikal rivalizou e negociou com vizinhos poderosos como Calakmul.
-15. Guerras e mudanças políticas alteraram seu destino.
-16. Pressões ambientais também podem ter influenciado seu futuro.
-17. Com o tempo, grandes obras diminuíram e parte da população se dispersou.
-18. Mas os povos maias não desapareceram.
-19. [SILENCE — 1 second]
-20. Imagine esta praça cheia de cores e movimento.
-21. Hoje as pedras permanecem, e a história continua.
-22. A arqueologia revela detalhes, mas nem todas as respostas.
-23. Tikal protege o patrimônio cultural e a floresta tropical.
-24. Seus monumentos ainda falam através dos séculos.
-25. Línguas e comunidades maias continuam vivas hoje.
-26. Tikal nos lembra que a história de uma cidade vai além de suas ruínas.
-
 ### RU-RU — full narration
 01. Что скрывается под бескрайним зелёным лесом?
 02. Каменные памятники хранят следы древнего города.
@@ -427,20 +373,18 @@ These are complete editorial drafts, one segment per shot, to be spoken naturall
 26. Тикаль напоминает: история города больше, чем его руины.
 
 ## Localization, captions, and typography
-For each language create studio-quality native narration (human or properly licensed synthetic voice with commercial rights and consent where applicable), neutral clear documentary delivery, individually timed to 26 locked shot spans. Normalize speech/music mix to appropriate streaming loudness, avoid clipping, record phonetic pronunciation guidance for Tikal, Jasaw Chan K’awiil, Calakmul, Petén, Maya. Native speakers must review cultural accuracy and linguistic fluency. Output separate editable UTF-8 SRT and WebVTT for each locale plus optional burned-in subtitle version. Captions must follow actual speech at word/phrase level, remain in safe central lower area, 2 lines max, high contrast with subtle shadow, no overlapping mobile controls; correct punctuation, diacritics, Chinese glyphs, and RTL not applicable. Overlay localized title and chapter cards as editable layers; never bake text into AI imagery. Label ancient reconstructions in each language (EN: “Historical reconstruction — interpretive”; ZH-CN: “历史复原示意”; DE-DE: “Historische Rekonstruktion”; ES-419: “Reconstrucción histórica”; PT-BR: “Reconstrução histórica”; RU-RU: “Историческая реконструкция”).
+For each language create studio-quality native narration (human or properly licensed synthetic voice with commercial rights and consent where applicable), neutral clear documentary delivery, individually timed to 26 locked shot spans. Normalize speech/music mix to appropriate streaming loudness, avoid clipping, record phonetic pronunciation guidance for Tikal, Jasaw Chan K’awiil, Calakmul, Petén, Maya. Native speakers must review cultural accuracy and linguistic fluency. Output separate editable UTF-8 SRT and WebVTT for each locale plus optional burned-in subtitle version. Captions must follow actual speech at word/phrase level, remain in safe central lower area, 2 lines max, high contrast with subtle shadow, no overlapping mobile controls; correct punctuation, diacritics, Chinese glyphs, and RTL not applicable. Overlay localized title and chapter cards as editable layers; never bake text into AI imagery. Label ancient reconstructions in each language (EN: “Historical reconstruction — interpretive”; ZH-CN: “历史复原示意”; DE-DE: “Historische Rekonstruktion”; RU-RU: “Историческая реконструкция”).
 
 ## Music and sound design
 Compose original 179-second orchestral/ambient score (or license and retain explicit commercial sync terms). Forest atmosphere must be originally synthesized/recorded with rights; no sampled copyrighted documentary audio. Sound motifs: opening canopy insects/birds restrained; first reveal at frame 540 orchestral expansion; midsection light hand percussion used non-ethnographically; political section low strings; 02:03–02:04 one-second breath; 02:04–02:16 full emotional crest; final reflective resolution and last 3 seconds voice-free. No claim of historically authentic Maya instrumentation unless sourced. Deliver stems VO/MUSIC/SFX and clean mix, with no music overpowering narration.
 
-## Six original thumbnail generation prompts and localized typography
+## Four original thumbnail generation prompts and localized typography
 - **EN:** Generate original 1080×1920 thumbnail plate: Temple I and distant Temple IV emerging above humid emerald Petén rainforest at sunrise, correct stepped temple geometry and roof comb, dramatic vertical depth, golden mist, clear foreground silhouette, no people or logos, no reference photo copying. Add editable high-contrast headline **“TIKAL”** and secondary **“THE CITY ABOVE THE JUNGLE”**; preserve mobile-safe text margins. Deliver text-free plate and composited PNG.
 - **ZH-CN:** Generate original 1080×1920 thumbnail plate: Temple I and distant Temple IV emerging above humid emerald Petén rainforest at sunrise, correct stepped temple geometry and roof comb, dramatic vertical depth, golden mist, clear foreground silhouette, no people or logos, no reference photo copying. Add editable high-contrast headline **“蒂卡尔”** and secondary **“雨林之上的玛雅古城”**; preserve mobile-safe text margins. Deliver text-free plate and composited PNG.
 - **DE-DE:** Generate original 1080×1920 thumbnail plate: Temple I and distant Temple IV emerging above humid emerald Petén rainforest at sunrise, correct stepped temple geometry and roof comb, dramatic vertical depth, golden mist, clear foreground silhouette, no people or logos, no reference photo copying. Add editable high-contrast headline **“TIKAL”** and secondary **“DIE STADT ÜBER DEM DSCHUNGEL”**; preserve mobile-safe text margins. Deliver text-free plate and composited PNG.
-- **ES-419:** Generate original 1080×1920 thumbnail plate: Temple I and distant Temple IV emerging above humid emerald Petén rainforest at sunrise, correct stepped temple geometry and roof comb, dramatic vertical depth, golden mist, clear foreground silhouette, no people or logos, no reference photo copying. Add editable high-contrast headline **“TIKAL”** and secondary **“LA CIUDAD SOBRE LA SELVA”**; preserve mobile-safe text margins. Deliver text-free plate and composited PNG.
-- **PT-BR:** Generate original 1080×1920 thumbnail plate: Temple I and distant Temple IV emerging above humid emerald Petén rainforest at sunrise, correct stepped temple geometry and roof comb, dramatic vertical depth, golden mist, clear foreground silhouette, no people or logos, no reference photo copying. Add editable high-contrast headline **“TIKAL”** and secondary **“A CIDADE SOBRE A FLORESTA”**; preserve mobile-safe text margins. Deliver text-free plate and composited PNG.
 - **RU-RU:** Generate original 1080×1920 thumbnail plate: Temple I and distant Temple IV emerging above humid emerald Petén rainforest at sunrise, correct stepped temple geometry and roof comb, dramatic vertical depth, golden mist, clear foreground silhouette, no people or logos, no reference photo copying. Add editable high-contrast headline **“ТИКАЛЬ”** and secondary **“ГОРОД НАД ДЖУНГЛЯМИ”**; preserve mobile-safe text margins. Deliver text-free plate and composited PNG.
 
-## Six localized YouTube publishing kits — editable drafts
+## Four localized YouTube publishing kits — editable drafts
 ### EN
 **Title:** Tikal: The Maya City Above the Jungle | Ancient Civilizations
 **Description:** Journey above Guatemala’s rainforest to discover Tikal: monumental Maya temples, dynastic history, water engineering, and a living cultural legacy. Historical reconstructions are interpretive. Original AI-generated visuals; site details subject to archaeological verification. **Tags:** Tikal, Maya civilization, Guatemala, ancient city, archaeology, rainforest, Temple I, Temple IV, history documentary. **Hashtags:** #Tikal #Maya #AncientCivilizations #HistoryShorts. **Pinned comment:** Which part of Tikal would you most like to explore: the Great Plaza, Temple I, or Temple IV?
@@ -453,29 +397,21 @@ Compose original 179-second orchestral/ambient score (or license and retain expl
 **Title:** Tikal: Die Maya-Stadt über dem Dschungel | Geschichte
 **Description:** Entdecke Tikals Tempel, Herrscherdynastien und Wassersysteme im Regenwald Guatemalas. Historische Rekonstruktionen sind interpretativ; die Maya-Kulturen leben weiter. Original AI-generated visuals; site details subject to archaeological verification. **Tags:** Tikal, Maya, Guatemala, Archäologie, Tempel, Regenwald, alte Städte, Geschichte. **Hashtags:** #Tikal #Maya #Archäologie #Geschichte. **Pinned comment:** Welchen Ort würdest du zuerst besuchen: die Große Plaza, Tempel I oder Tempel IV?
 
-### ES-419
-**Title:** Tikal: La ciudad maya sobre la selva | Historia antigua
-**Description:** Descubre los templos, las dinastías y la ingeniería del agua de Tikal, en Guatemala. Las reconstrucciones históricas son interpretativas; los pueblos mayas siguen vivos. Original AI-generated visuals; site details subject to archaeological verification. **Tags:** Tikal, mayas, Guatemala, arqueología, templos, selva, historia antigua, civilizaciones. **Hashtags:** #Tikal #Mayas #Arqueología #Historia. **Pinned comment:** ¿Qué explorarías primero: la Gran Plaza, el Templo I o el Templo IV?
-
-### PT-BR
-**Title:** Tikal: A cidade maia acima da floresta | História
-**Description:** Conheça os templos, as dinastias e a engenharia da água de Tikal, na Guatemala. As reconstruções são interpretativas; os povos maias seguem vivos. Original AI-generated visuals; site details subject to archaeological verification. **Tags:** Tikal, maias, Guatemala, arqueologia, templos, floresta tropical, história antiga. **Hashtags:** #Tikal #Maias #Arqueologia #História. **Pinned comment:** O que você visitaria primeiro: a Grande Praça, o Templo Um ou o Templo Quatro?
-
 ### RU-RU
 **Title:** Тикаль: город майя над джунглями | Древняя история
 **Description:** Исследуйте храмы, династии и водные системы Тикаля в Гватемале. Исторические реконструкции условны; народы майя живут и сегодня. Original AI-generated visuals; site details subject to archaeological verification. **Tags:** Тикаль, майя, Гватемала, археология, древний город, храмы, джунгли, история. **Hashtags:** #Тикаль #Майя #Археология #История. **Pinned comment:** Что вы исследовали бы первым: Большую площадь, Храм Первый или Храм Четвёртый?
 
 ## Project structure and autonomous execution
-Create `research/`, `scripts/` (six approved VO drafts), `visuals/shot_01..26/` (generation prompts, seeds, candidates, approved plate and motion), `audio/{locale}/` (VO, music, SFX, stems), `subtitles/{locale}/`, `thumbnails/{locale}/`, `metadata/{locale}/`, `timeline/`, `exports/{locale}/`, `qa/`, `provenance/`. Create a machine-readable EDL JSON with 26 half-open frame ranges, no gaps or overlaps. Do not silently substitute web photos if image generation fails; stop and report blocker. Preserve editable source and deterministic render scripts.
+Create `research/`, `scripts/` (four approved VO drafts), `visuals/shot_01..26/` (generation prompts, seeds, candidates, approved plate and motion), `audio/{locale}/` (VO, music, SFX, stems), `subtitles/{locale}/`, `thumbnails/{locale}/`, `metadata/{locale}/`, `timeline/`, `exports/{locale}/`, `qa/`, `provenance/`. Create a machine-readable EDL JSON with 26 half-open frame ranges, no gaps or overlaps. Do not silently substitute web photos if image generation fails; stop and report blocker. Preserve editable source and deterministic render scripts.
 
 ## Rights and provenance
 For every asset log generated origin, tool/model/version, prompt, seed, generation date, output path/hash, terms of commercial use, human review, and whether reference materials were consulted solely for research. Original AI generation does not guarantee freedom from all third-party rights; screen outputs for protected logos, recognizable copyrighted images, nonconsensual likenesses, and derivative resemblance. Music, fonts, and voices need explicit commercial licensing evidence. No asset may be labeled copyright-free without substantiation.
 
 ## Automated technical QA
-Use ffprobe/ffmpeg and frame decoding to verify each of six MP4s is exactly 1080x1920, CFR 30/1, exactly 5370 decoded frames, 179.000 seconds video timeline, audio 48k stereo with no clipping, 26-shot EDL exact, shot 04 frames 540–749 and climax shots 20–21 frames 3720–4079. Verify subtitles UTF-8, timing bounds, no overlaps and no end beyond 179.000; check title/thumbnail files for each locale. Run visual review for deformation, duplicated faces, inconsistent temple alignment, forest/temple continuity, false glyphs, and modern objects in ancient scenes. Independently inspect the then-now match and approved historical evidence. All six native editors sign off. If any check fails, do not declare completion.
+Use ffprobe/ffmpeg and frame decoding to verify each of four MP4s is exactly 1080x1920, CFR 30/1, exactly 5370 decoded frames, 179.000 seconds video timeline, audio 48k stereo with no clipping, 26-shot EDL exact, shot 04 frames 540–749 and climax shots 20–21 frames 3720–4079. Verify subtitles UTF-8, timing bounds, no overlaps and no end beyond 179.000; check title/thumbnail files for each locale. Run visual review for deformation, duplicated faces, inconsistent temple alignment, forest/temple continuity, false glyphs, and modern objects in ancient scenes. Independently inspect the then-now match and approved historical evidence. All four native editors sign off. If any check fails, do not declare completion.
 
 ## Acceptance criteria and delivery report
-Deliver six separate finalized videos, six SRT/VTT files, six thumbnails, six metadata packages, all source assets, provenance manifest, research claim register, 26-shot storyboard/EDL, rights audit, QA reports, and a concise manifest with SHA-256 checksums. All hard requirements must pass. Report any unresolved historical uncertainty explicitly; do not claim verified sources that were not actually consulted. Provide final paths and a completion checklist.
+Deliver four separate finalized videos, four SRT/VTT files, four thumbnails, four metadata packages, all source assets, provenance manifest, research claim register, 26-shot storyboard/EDL, rights audit, QA reports, and a concise manifest with SHA-256 checksums. All hard requirements must pass. Report any unresolved historical uncertainty explicitly; do not claim verified sources that were not actually consulted. Provide final paths and a completion checklist.
 
 ## Execute
-Execute independently in this order: verify source claims and site plan; lock script and six native edits; approve storyboard; generate and review 26 original visuals; compose/clear music and record six voices; create six synchronized subtitles; render exact-frame videos; create thumbnails and metadata; run rights and technical QA; deliver manifests. Do not request creative confirmation unless a blocking factual or licensing issue arises.
+Execute independently in this order: verify source claims and site plan; lock script and four native edits; approve storyboard; generate and review 26 original visuals; compose/clear music and record four voices; create four synchronized subtitles; render exact-frame videos; create thumbnails and metadata; run rights and technical QA; deliver manifests. Do not request creative confirmation unless a blocking factual or licensing issue arises.

@@ -1,8 +1,10 @@
 # CODEX MASTER PRODUCTION PROMPT — SEASON 6, EPISODE 57
+
+**Authoritative locale allowlist (revised):** EN (English), ZH (Simplified Chinese, zh-CN), DE (German, de-DE), RU (Russian, ru-RU). Use existing filename conventions for these four locales only. This overrides inherited pipeline locale defaults. Generate exactly four localized deliverable sets; do not create additional locales. Preserve existing historical outputs and published videos; do not delete them. Validate the locale set before generation and again in the final delivery manifest. The original six-act structure and episode-specific 26-shot timeline remain unchanged.
 ## HAGIA SOPHIA — THE DOME THAT WITNESSED EMPIRES
 ### 圣索菲亚大清真寺：见证帝国兴衰的千年穹顶
 
-**For Codex GPT-6.2 Sol, High reasoning effort.** Execute the production workflow, not merely draft an outline. Deliver SIX independent localized cinematic YouTube Shorts in EN, ZH-CN, DE-DE, ES-419, PT-BR, and RU-RU. Share one original AI-generated visual master but create six independent voiceovers, scripts, subtitles, typography, thumbnails, metadata packages and final MP4s. Report actual completion honestly and identify any unavailable generation tools. Do not claim files were rendered without inspecting them.
+**For Codex GPT-6.2 Sol, High reasoning effort.** Execute the production workflow, not merely draft an outline. Deliver FOUR independent localized cinematic YouTube Shorts in EN, ZH-CN, DE-DE, and RU-RU. Share one original AI-generated visual master but create four independent voiceovers, scripts, subtitles, typography, thumbnails, metadata packages and final MP4s. Report actual completion honestly and identify any unavailable generation tools. Do not claim files were rendered without inspecting them.
 
 **Format:** exactly 179.000 seconds, 1080×1920, 9:16, constant 30 fps, exactly 5,370 video frames, H.264 yuv420p, AAC, MP4. Exactly 26 shots, precise boundaries. No stock, webcams, downloaded final photos, movie footage, or reused copyrighted imagery. All visuals originally AI-generated; maintain a provenance manifest and verify commercial permissions. No persistent AI-generated labels/watermarks; use accurate YouTube synthetic-content disclosures.
 
@@ -230,7 +232,7 @@ For every shot generate **at least two** original AI image candidates; **at leas
 
 **Animation:** Very slow retreat, end with held frame. Keep all stonework rigid, no geometry drift, no implausible camera penetration. **Sound:** Soft piano and strings, natural fade. **QA:** compare with approved Hagia Sophia reference pack; check period, inscriptions, religious sensitivity, and stable motion. Generate extra candidates for signature shots.
 
-## 5. Six independently written narration scripts
+## 5. Four independently written narration scripts
 **Important:** These are full six-act editorial drafts, NOT guaranteed time-fitted masters. Before final render, measure native TTS duration in each act, shorten or restructure naturally while preserving factual claims, and reserve visual-only pauses during climaxes. Do not claim a native human reviewer participated unless one actually did. All names and technical terms require pronunciation QA. Do not overclaim historical certainty.
 
 ### English — EN
@@ -275,34 +277,6 @@ For every shot generate **at least two** original AI image candidates; **at leas
 
 **Act 6 (02:45–02:59):** Reiche kamen und gingen, Generationen wechselten. Doch die Hagia Sophia blieb ein Ort von tiefer Bedeutung. Ihre große Kuppel erinnert daran, dass ein Bauwerk viele Geschichten unter einem Himmel vereinen kann.
 
-### Latin American Spanish — ES-419
-
-**Act 1 (00:00–00:03):** ¿Cómo puede una cúpula gigantesca parecer suspendida en el aire?
-
-**Act 2 (00:03–00:18):** En Estambul se alza un edificio que ha presenciado casi quince siglos de cambios. Primero fue una iglesia monumental; después, una mezquita; más tarde, un museo; y hoy vuelve a ser una mezquita activa. Pero su logro más sorprendente está sobre nuestras cabezas.
-
-**Act 3 (00:18–01:10):** Esta es Santa Sofía. Terminada en el año 537, bajo el emperador Justiniano, transformó las posibilidades de la arquitectura monumental. Miremos hacia arriba. Una enorme cúpula central cubre un espacio cuadrado. Las pechinas curvas conectan la cúpula con grandes arcos y soportes macizos. Una corona de ventanas deja entrar la luz y hace que el techo parezca casi ingrávido. Sin embargo, esa belleza depende de una ingeniería compleja y de enormes fuerzas estructurales. Los revestimientos de mármol, la decoración y la escala del interior crean una experiencia inolvidable. Los mosaicos bizantinos cuentan capítulos de su historia cristiana. La caligrafía y las incorporaciones otomanas reflejan siglos posteriores de culto islámico. Cada capa revela parte de una historia mucho más extensa.
-
-**Act 4 (01:10–01:40):** Santa Sofía fue creada por diseñadores expertos y numerosos trabajadores. Tradicionalmente se atribuye su diseño a Antemio de Trales e Isidoro de Mileto. Los constructores levantaron un sistema audaz de arcos, ladrillos y grandes pilares. Durante siglos, los terremotos dañaron el edificio y distintas generaciones lo repararon y reforzaron. El monumento actual reúne el trabajo de muchas épocas.
-
-**Act 5 (01:40–02:45):** La aparente ligereza de la cúpula oculta un gran desafío estructural. Su peso empuja hacia abajo y también hacia afuera. Los arcos, las pechinas, los pilares y los refuerzos posteriores ayudan a transmitir esas fuerzas. Una cúpula temprana se derrumbó parcialmente en 558 y fue reconstruida con un perfil más alto. Hubo nuevos terremotos e intervenciones. En 1453, después de la conquista otomana de Constantinopla, Santa Sofía se convirtió en mezquita. Nuevas funciones y tradiciones transformaron sus espacios. Ahora sigamos los grandes pilares hacia arriba. Los arcos se abren. La luz entra bajo la cúpula. Y aparece la extraordinaria geometría de todo el interior. Lo que parece sencillo es el resultado de siglos de ingeniería, trabajo artesanal, reparación y cuidado. No es un edificio detenido en un solo momento: es una arquitectura transformada por la historia.
-
-**Act 6 (02:45–02:59):** Los imperios cambiaron y pasaron las generaciones, pero Santa Sofía siguió siendo un lugar de profundo significado. Su gran cúpula nos recuerda que un edificio puede guardar muchas historias bajo un mismo cielo.
-
-### Brazilian Portuguese — PT-BR
-
-**Act 1 (00:00–00:03):** Como uma cúpula gigantesca pode parecer flutuar no ar?
-
-**Act 2 (00:03–00:18):** Em Istambul existe um edifício que testemunhou quase quinze séculos de transformações. Primeiro foi uma igreja monumental; depois, uma mesquita; mais tarde, um museu; e hoje voltou a ser uma mesquita em funcionamento. Mas sua conquista mais impressionante está acima de nossas cabeças.
-
-**Act 3 (00:18–01:10):** Esta é a Santa Sofia. Concluída em 537, durante o governo do imperador Justiniano, ela ampliou as possibilidades da arquitetura monumental. Olhe para cima. Uma enorme cúpula central cobre um espaço quadrado. Pendentivos curvos conectam a cúpula aos grandes arcos e aos apoios maciços. Janelas em sua base deixam a luz entrar, fazendo o teto parecer quase sem peso. Mas essa beleza depende de uma engenharia complexa e de forças enormes sobre a alvenaria. O mármore, a decoração e a escala do interior criam uma experiência inesquecível. Os mosaicos bizantinos revelam capítulos de sua história cristã. A caligrafia e os acréscimos otomanos refletem séculos posteriores de culto islâmico. Cada camada faz parte de uma história muito maior.
-
-**Act 4 (01:10–01:40):** A Santa Sofia nasceu do trabalho de projetistas experientes e inúmeros artesãos. Seu projeto é tradicionalmente atribuído a Antêmio de Trales e Isidoro de Mileto. Os construtores criaram um sistema ousado de arcos, tijolos e grandes pilares. Ao longo dos séculos, terremotos danificaram o edifício, e várias gerações o repararam e reforçaram. O monumento atual reúne marcas de muitas épocas.
-
-**Act 5 (01:40–02:45):** A aparente leveza da cúpula esconde um enorme desafio estrutural. Seu peso atua para baixo e também empurra para fora. Arcos, pendentivos, pilares e reforços posteriores ajudam a conduzir essas forças. Uma cúpula inicial desabou parcialmente em 558 e foi reconstruída com um perfil mais alto. Outros terremotos e intervenções se seguiram. Em 1453, após a conquista otomana de Constantinopla, a Santa Sofia tornou-se uma mesquita. Novas funções e tradições transformaram seus espaços. Agora, acompanhe os grandes pilares para o alto. Os arcos se abrem. A luz atravessa as janelas sob a cúpula. E toda a extraordinária geometria do interior se revela. O que parece simples resulta de séculos de engenharia, trabalho artesanal, reparos e cuidado. Esta não é uma construção parada no tempo: é uma arquitetura moldada pela história.
-
-**Act 6 (02:45–02:59):** Impérios mudaram e gerações passaram, mas a Santa Sofia permaneceu um lugar de profundo significado. Sua grande cúpula nos lembra que um edifício pode guardar muitas histórias sob o mesmo céu.
-
 ### Russian — RU-RU
 
 **Act 1 (00:00–00:03):** Как огромный купол может казаться парящим в воздухе?
@@ -318,9 +292,9 @@ For every shot generate **at least two** original AI image candidates; **at leas
 **Act 6 (02:45–02:59):** Империи сменяли друг друга, проходили поколения, но Айя-София оставалась местом глубокого значения. Её великий купол напоминает: под одним небом архитектура может хранить множество историй.
 
 ## 6. Narration performance and language QA
-Use native-quality voices: English measured international documentary; Mandarin elegant standard Putonghua; German natural Standard German; ES neutral Latin American; PT natural Brazilian; RU natural standard Russian. Verify pronunciation of Hagia Sophia / Ayasofya, Justinian, Anthemius, Isidore, Constantinople, Istanbul, pendentive, and localized technical terminology. Human review is preferred; never falsely report it. Generate temporary TTS, measure duration by act, adapt script in native language, generate final TTS, measure again. Never stretch speech to unnatural speed. Keep key visual peaks free of dense narration.
+Use native-quality voices: English measured international documentary; Mandarin elegant standard Putonghua; German natural Standard German; RU natural standard Russian. Verify pronunciation of Hagia Sophia / Ayasofya, Justinian, Anthemius, Isidore, Constantinople, Istanbul, pendentive, and localized technical terminology. Human review is preferred; never falsely report it. Generate temporary TTS, measure duration by act, adapt script in native language, generate final TTS, measure again. Never stretch speech to unnatural speed. Keep key visual peaks free of dense narration.
 
-Subtitles: six independent UTF-8 SRTs, timed to actual audio, natural phrase breaks, two lines maximum where feasible, no clipping, proper Unicode and diacritics. Place safely above Shorts UI and never obscure important dome architecture. Subtitles should be separately toggleable or burned in according to the established pipeline; preserve both master SRT and video output. Avoid invented religious quotations or Arabic text.
+Subtitles: four independent UTF-8 SRTs, timed to actual audio, natural phrase breaks, two lines maximum where feasible, no clipping, proper Unicode and diacritics. Place safely above Shorts UI and never obscure important dome architecture. Subtitles should be separately toggleable or burned in according to the established pipeline; preserve both master SRT and video output. Avoid invented religious quotations or Arabic text.
 
 ## 7. On-screen typography and localized thumbnail text
 | Language | Main title | Secondary title | Thumbnail |
@@ -328,13 +302,11 @@ Subtitles: six independent UTF-8 SRTs, timed to actual audio, natural phrase bre
 | EN | HAGIA SOPHIA | THE DOME THAT WITNESSED EMPIRES | THE DOME OF EMPIRES |
 | ZH | 圣索菲亚大清真寺 | 见证帝国兴衰的千年穹顶 | 千年穹顶 |
 | DE | HAGIA SOPHIA | DIE KUPPEL DER JAHRHUNDERTE | KUPPEL DER IMPERIEN |
-| ES | SANTA SOFÍA | LA CÚPULA QUE VIO PASAR IMPERIOS | LA CÚPULA DE LOS IMPERIOS |
-| PT | SANTA SOFIA | A CÚPULA QUE TESTEMUNHOU IMPÉRIOS | A CÚPULA DOS IMPÉRIOS |
 | RU | АЙЯ-СОФИЯ | КУПОЛ, ПЕРЕЖИВШИЙ ИМПЕРИИ | КУПОЛ ИМПЕРИЙ |
 
-Generate original master thumbnail showing a historically accurate monumental interior dome with window-ring light and enough negative space for text; create 3+ candidates and six localized PNGs. Fonts must support Chinese, Cyrillic, accents and commercial use. Do not add permanent AI labels, watermarks or fabricated sacred calligraphy.
+Generate original master thumbnail showing a historically accurate monumental interior dome with window-ring light and enough negative space for text; create 3+ candidates and four localized PNGs. Fonts must support Chinese, Cyrillic, accents and commercial use. Do not add permanent AI labels, watermarks or fabricated sacred calligraphy.
 
-## 8. Six complete YouTube metadata packages
+## 8. Four complete YouTube metadata packages
 
 ### EN
 **Title:** Hagia Sophia: The Dome That Witnessed Empires | Architectural Icons #57
@@ -369,28 +341,6 @@ Generate original master thumbnail showing a historically accurate monumental in
 
 **Search tags:** Generate 10–15 additional native-language keywords, accurately reflecting Hagia Sophia, Istanbul, dome engineering, architecture, Byzantine and Ottoman history. Do not include false claims or clickbait. Mark synthetic/altered content in platform settings where applicable.
 
-### ES
-**Title:** Santa Sofía: La cúpula que presenció imperios | Íconos de la Arquitectura #57
-
-**Description:** Descubre la arquitectura y la historia de Santa Sofía en Estambul: su cúpula del siglo VI, los mosaicos bizantinos, las incorporaciones otomanas y siglos de conservación. Hoy sigue siendo una mezquita activa. Imágenes cinematográficas originales generadas con IA y recreaciones históricas artísticas. Temporada 6, episodio 57.
-
-**Hashtags:** #SantaSofia #Estambul #Arquitectura #HistoriaBizantina #HistoriaOtomana #Shorts
-
-**Pinned comment:** ¿Qué parte de la historia de Santa Sofía te impresiona más?
-
-**Search tags:** Generate 10–15 additional native-language keywords, accurately reflecting Hagia Sophia, Istanbul, dome engineering, architecture, Byzantine and Ottoman history. Do not include false claims or clickbait. Mark synthetic/altered content in platform settings where applicable.
-
-### PT
-**Title:** Santa Sofia: A cúpula que testemunhou impérios | Ícones da Arquitetura #57
-
-**Description:** Conheça a arquitetura e a história da Santa Sofia, em Istambul: a cúpula do século VI, os mosaicos bizantinos, as adições otomanas e séculos de conservação. Hoje ela é uma mesquita em funcionamento. Imagens cinematográficas originais geradas por IA e recriações históricas artísticas. Temporada 6, episódio 57.
-
-**Hashtags:** #SantaSofia #Istambul #Arquitetura #HistoriaBizantina #HistoriaOtomana #Shorts
-
-**Pinned comment:** Qual parte da história da Santa Sofia mais impressiona você?
-
-**Search tags:** Generate 10–15 additional native-language keywords, accurately reflecting Hagia Sophia, Istanbul, dome engineering, architecture, Byzantine and Ottoman history. Do not include false claims or clickbait. Mark synthetic/altered content in platform settings where applicable.
-
 ### RU
 **Title:** Айя-София: Купол, переживший империи | Иконы архитектуры #57
 
@@ -411,7 +361,7 @@ Season_6_Architectural_Icons/
   Episode_57_Hagia_Sophia/
     README.md
     research/ (sources, claims, chronology, dome engineering, ethics)
-    scripts/ (six native-language approved scripts, storyboard.json)
+    scripts/ (four native-language approved scripts, storyboard.json)
     references/ (approved architectural geometry and period-era sheets)
     visuals/image_candidates/
     visuals/selected_images/
@@ -420,8 +370,6 @@ Season_6_Architectural_Icons/
     audio/narration_EN/
     audio/narration_ZH/
     audio/narration_DE/
-    audio/narration_ES/
-    audio/narration_PT/
     audio/narration_RU/
     audio/music/
     audio/sfx/
@@ -510,7 +458,7 @@ The shot boundaries below are mandatory; all are 30-fps frame boundaries:
 
 | 26 | 02:45 | 02:59 | 14 | 420 |
 
-**Total:** 179 seconds × 30 fps = **5,370 frames**. Confirm using FFprobe and independent frame count. No overlap that changes duration. Audio should have a natural tail inside the final 14 seconds. All six language exports must share the same visual shot boundaries. Verify 1080×1920, 9:16, CFR 30 fps, H.264/yuv420p, AAC, playable MP4, no silent gaps, clipped speech, unreadable subtitles, warped geometry, or missing shots. Review at least one representative still and moving clip from each shot; review shots 05, 20, 21, 26 in full.
+**Total:** 179 seconds × 30 fps = **5,370 frames**. Confirm using FFprobe and independent frame count. No overlap that changes duration. Audio should have a natural tail inside the final 14 seconds. All four language exports must share the same visual shot boundaries. Verify 1080×1920, 9:16, CFR 30 fps, H.264/yuv420p, AAC, playable MP4, no silent gaps, clipped speech, unreadable subtitles, warped geometry, or missing shots. Review at least one representative still and moving clip from each shot; review shots 05, 20, 21, 26 in full.
 
 ## 13. Execution order
 1. Inspect existing Season 5 and Season 6 code, templates and assets.
@@ -521,21 +469,21 @@ The shot boundaries below are mandatory; all are 30-fps frame boundaries:
 6. Validate architecture, geography, religious imagery and historical periods.
 7. Animate approved images, reject flicker, deformations and implausible motion.
 8. Assemble the exact 5,370-frame visual master.
-9. Refine six scripts for verified claims and native phrasing.
-10. Generate six draft narrations, measure each act, revise naturally, regenerate finals.
-11. Produce six synchronized UTF-8 SRT files.
-12. Produce six localized on-screen text layers and six original localized thumbnails.
-13. Compose/license music and sound design; mix six independent soundtracks.
-14. Generate six complete metadata packages and synthetic-content disclosure notes.
-15. Render six final 179-second MP4s.
+9. Refine four scripts for verified claims and native phrasing.
+10. Generate four draft narrations, measure each act, revise naturally, regenerate finals.
+11. Produce four synchronized UTF-8 SRT files.
+12. Produce four localized on-screen text layers and four original localized thumbnails.
+13. Compose/license music and sound design; mix four independent soundtracks.
+14. Generate four complete metadata packages and synthetic-content disclosure notes.
+15. Render four final 179-second MP4s.
 16. Perform architectural, historical, cultural, localization, rights and technical QA.
 17. Fix all failures, rerender, and recheck.
-18. Deliver project tree, six MP4s, six thumbnails, SRTs, scripts, metadata, manifests and QA report.
+18. Deliver project tree, four MP4s, four thumbnails, SRTs, scripts, metadata, manifests and QA report.
 
 Do not silently skip a step. If a tool is unavailable, produce the completed artifacts possible and clearly list blockers. Never claim native-human approval or rendering completion without evidence.
 
 ## 14. Final acceptance checklist
-- [ ] All six language versions delivered, independent audio and localized text.
+- [ ] All four language versions delivered, independent audio and localized text.
 - [ ] Exactly 179.000 seconds, 5,370 frames, 1080×1920, CFR 30 fps each.
 - [ ] Exactly 26 shots with approved frame boundaries.
 - [ ] Strong first reveal at 00:18–00:25.
@@ -547,13 +495,13 @@ Do not silently skip a step. If a tool is unavailable, produce the completed art
 - [ ] 537, 558, 1453, 1935 and 2020 claims verified and nuanced.
 - [ ] Active mosque status and both Byzantine/Ottoman heritage treated respectfully.
 - [ ] UNESCO inscription described accurately.
-- [ ] Six full native scripts measured and fitted to timing.
-- [ ] Six voice tracks, SRTs, thumbnails and metadata packages.
+- [ ] Four full native scripts measured and fitted to timing.
+- [ ] Four voice tracks, SRTs, thumbnails and metadata packages.
 - [ ] Music, voice, font and AI model rights recorded.
 - [ ] No invented religious text or fake sacred ceremony.
 - [ ] No persistent AI labels or watermarks.
 - [ ] FFprobe reports and visual QA logs saved.
 - [ ] Honest final completion report lists every actual file and any blockers.
 
-**FINAL DIRECTIVE:** Produce Episode 57 — Hagia Sophia, Istanbul, Türkiye, as six premium native-language cinematic shorts. Make the monumental dome and its engineering the visual centerpiece, show the site's evolving religious and cultural significance with care, and let the second climax reveal the dome's extraordinary architecture. Prioritize truth, beauty, respect, original AI visuals, rights provenance and verifiable technical delivery. BEGIN PRODUCTION.
+**FINAL DIRECTIVE:** Produce Episode 57 — Hagia Sophia, Istanbul, Türkiye, as four premium native-language cinematic shorts. Make the monumental dome and its engineering the visual centerpiece, show the site's evolving religious and cultural significance with care, and let the second climax reveal the dome's extraordinary architecture. Prioritize truth, beauty, respect, original AI visuals, rights provenance and verifiable technical delivery. BEGIN PRODUCTION.
 

@@ -1,13 +1,15 @@
 # CODEX MASTER PRODUCTION PROMPT — EPISODE 58
+
+**Authoritative locale allowlist (revised):** EN (English), ZH (Simplified Chinese, zh-CN), DE (German, de-DE), RU (Russian, ru-RU). Use existing filename conventions for these four locales only. This overrides inherited pipeline locale defaults. Generate exactly four localized deliverable sets; do not create additional locales. Preserve existing historical outputs and published videos; do not delete them. Validate the locale set before generation and again in the final delivery manifest. The original six-act structure and episode-specific 26-shot timeline remain unchanged.
 ## Neuschwanstein Castle, Germany | Season 6: Architectural Icons of the World
 **Instruction to Codex:** Execute this production workflow in the supplied project repository. Do not merely outline it. Create and validate all deliverables that the environment and licensed tools genuinely support; report blockers and do not fabricate completed renders, provenance, research, or native-speaker approval. Model preference: GPT-6.2 Sol, High reasoning effort where available.
 
 ## 1. Non-negotiable deliverables
-- Six distinct 179.000-second finished videos: EN, ZH-CN, DE-DE, ES-419, PT-BR, RU-RU. Shared approved original AI visual master; language-specific voice, subtitles, typography, and metadata.
+- Four distinct 179.000-second finished videos: EN, ZH-CN, DE-DE, RU-RU. Shared approved original AI visual master; language-specific voice, subtitles, typography, and metadata.
 - Each MP4 exactly 1080×1920, constant 30 fps, 5,370 video frames, H.264 yuv420p and AAC audio; use ffprobe and record results.
 - 26 locked shots, six narrative acts, no shortened edit; transitions must fit within shot frame allocations, not add frames.
 - 26+ original AI-generated image masters with at least three independently generated candidates for hero shots 05, 20 and 21; 
-- Six complete scripts (drafts below), six timed SRT files, six localized thumbnail variants, six full YouTube metadata packages and six voice tracks.
+- Four complete scripts (drafts below), four timed SRT files, four localized thumbnail variants, four full YouTube metadata packages and four voice tracks.
 - Original or demonstrably commercially licensed soundtrack and sound effects; separate stems, editable timeline, manifests, QA report and publish-ready export package.
 - No sourced stock photos, webcams, social posts, copyrighted film stills, third-party architectural photographs, or unlicensed music in any final video. Reference research is for fact checking, not footage ingestion.
 - No persistent AI illustration labels or watermarks in picture; disclose synthetic/altered content in platform metadata or YouTube settings where applicable.
@@ -187,7 +189,7 @@ Total = 179 seconds = 5,370 frames. The first major architectural reveal must be
 **Audio:** Atmospheric alpine wind, subtle distant birds, restrained orchestral motif; mix beneath narration.
 **QA:** Verify visual anatomy and structure against official source references, no fake extra towers, no melted masonry, no moving mountains, no visible text artifacts; log generation tool, prompt, seed/settings, model, license and selection rationale.
 
-## 7. Six complete narration drafts — six acts per language
+## 7. Four complete narration drafts — six acts per language
 These are editorial DRAFTS, not pre-certified native translations. Each language must be timed with the actual chosen voice. Do not force rushed narration to fill a window. Refine to fit act duration, preserve meaning, record exact revised text in scripts/final/*.md and document editorial changes. Voice should be warm, cinematic, neutral and clear; never impersonate a living person. Do not claim native-speaker review occurred unless documented.
 
 ### EN — full narration draft
@@ -232,34 +234,6 @@ These are editorial DRAFTS, not pre-certified native translations. Each language
 **Act VI (02:45–02:59) — Emotional ending:** Bis heute steht Neuschwanstein zwischen Alpen und Wäldern: ein echtes Bauwerk, entstanden aus einer außergewöhnlichen Vorstellung.
 
 
-### ES-419 — full narration draft
-**Act I (00:00–00:03) — Pattern interrupt:** ¿Puede un castillo nacer de un sueño?
-
-**Act II (00:03–00:18) — Curiosity gap:** Sobre las montañas de Baviera, Neuschwanstein parece una fortaleza medieval. Pero su historia comenzó en el siglo diecinueve, con un rey que imaginó algo muy distinto.
-
-**Act III (00:18–01:10) — Sensory showcase:** Luis Segundo de Baviera inició su construcción en 1869. Lo inspiraban las leyendas medievales, el arte romántico y las óperas de Richard Wagner. Quería un refugio entre bosques y montañas. Sus torres evocan un pasado idealizado, pero no fueron diseñadas para defenderse de un ejército. En el interior, pinturas y salones elaborados prolongan ese mundo de imaginación. Detrás de la belleza hubo artesanos, desafíos de ingeniería y años de trabajo.
-
-**Act IV (01:10–01:40) — Human/emotional layer:** Para Luis, este lugar era un retiro personal, no un palacio pensado para recibir multitudes. La arquitectura expresaba las historias que amaba y el paisaje reforzaba la sensación de estar lejos del mundo. Sin embargo, nunca lo vio terminado.
-
-**Act V (01:40–02:45) — Peak and hidden side:** Cuando el rey murió en 1886, las obras seguían incompletas. Poco después, el castillo abrió al público. Un refugio privado se convirtió en un ícono mundial. Su apariencia medieval esconde un proyecto del siglo diecinueve, con técnicas y comodidades de su época. Neuschwanstein nos recuerda que un edificio también puede expresar deseos, contradicciones y sueños.
-
-**Act VI (02:45–02:59) — Emotional ending:** Hoy, entre los Alpes bávaros, sus torres siguen uniendo dos mundos: la piedra real y la imaginación.
-
-
-### PT-BR — full narration draft
-**Act I (00:00–00:03) — Pattern interrupt:** Um castelo pode nascer de um sonho?
-
-**Act II (00:03–00:18) — Curiosity gap:** No alto das montanhas da Baviera, Neuschwanstein parece uma fortaleza medieval. Mas sua história começou no século dezenove, com um rei e uma visão muito pessoal.
-
-**Act III (00:18–01:10) — Sensory showcase:** O rei Luís Segundo começou a construção em 1869. Inspirado por lendas medievais, pela arte romântica e pelas óperas de Richard Wagner, ele imaginou um refúgio entre florestas e montanhas. As torres lembram um passado idealizado, mas não foram projetadas para defender o lugar de exércitos. Por dentro, pinturas e salões elaborados ampliam esse universo de fantasia. Por trás da beleza, havia artesãos, desafios de engenharia e anos de trabalho.
-
-**Act IV (01:10–01:40) — Human/emotional layer:** Para Luís, o castelo era um retiro particular, não um palácio feito para receber multidões. Os ambientes expressavam histórias e ideais que ele admirava. A paisagem reforçava a sensação de isolamento. Mas o rei nunca viu o projeto concluído.
-
-**Act V (01:40–02:45) — Peak and hidden side:** Quando Luís morreu, em 1886, a obra ainda estava inacabada. Pouco depois, o castelo abriu à visitação. Um refúgio privado virou um ícone mundial. A aparência medieval esconde um projeto do século dezenove, com técnicas e recursos de sua época. Neuschwanstein mostra como a arquitetura pode transformar imaginação em espaço real.
-
-**Act VI (02:45–02:59) — Emotional ending:** Até hoje, entre os Alpes da Baviera, o castelo reúne pedra, memória e sonho.
-
-
 ### RU-RU — full narration draft
 **Act I (00:00–00:03) — Pattern interrupt:** Может ли замок родиться из мечты?
 
@@ -275,12 +249,12 @@ These are editorial DRAFTS, not pre-certified native translations. Each language
 
 
 ## 8. Localization and TTS process
-- Generate each of six native-sounding voice tracks separately; use licensed voices with commercial permissions and no unauthorized voice cloning.
+- Generate each of four native-sounding voice tracks separately; use licensed voices with commercial permissions and no unauthorized voice cloning.
 - For each language create pronunciation lexicon: Neuschwanstein, Schwangau, Füssen, Bavaria, Ludwig II, Richard Wagner, Marienbrücke, Pöllat; confirm regional pronunciations.
-- Translate meaning and narrative rhythm, not word-for-word phrasing; avoid false friends and unnatural honorifics. Localize Chinese punctuation, German compounds, Spanish LATAM register, Brazilian Portuguese, and Russian stress.
+- Translate meaning and narrative rhythm, not word-for-word phrasing; avoid false friends and unnatural honorifics. Localize Chinese punctuation, German compounds, and Russian stress.
 - Run actual TTS and measure each act’s audio duration. Reserve comfortable silence and music tails. If text overflows, edit and re-synthesize; do not speed up unnaturally.
 - Target intelligible cinematic speech approximately 125–155 English words/minute, adjusted for each language and act; avoid strict word-rate enforcement across scripts.
-- Create six separate SRTs with frame-aware timestamps, correct line breaking, 1–2 lines, short readable phrases, minimum contrast and mobile safe area. Never rely on automatic transcription alone.
+- Create four separate SRTs with frame-aware timestamps, correct line breaking, 1–2 lines, short readable phrases, minimum contrast and mobile safe area. Never rely on automatic transcription alone.
 - No narrator or subtitle should state a disputed interpretation as settled fact; flag uncertain claims in localized review sheets.
 
 ## 9. Music and sound design
@@ -288,23 +262,21 @@ These are editorial DRAFTS, not pre-certified native translations. Each language
 - Score must not imply Wagner compositions are automatically free of rights in all arrangements/recordings; no recordings without appropriate rights.
 - Act I striking but tasteful; Act II mysterious; Act III expansive; Act IV intimate; Act V tension-to-release with climax at 02:04; Act VI reflective and emotionally resolved.
 - Use natural sound sparingly: wind, footsteps, distant birds, quiet stone/wood ambience. No fabricated crowd cheers or battle sounds.
-- Mix voice intelligibly above score; no clipping, clean fades, measure integrated loudness and true peak, keep consistent across all six outputs.
+- Mix voice intelligibly above score; no clipping, clean fades, measure integrated loudness and true peak, keep consistent across all four outputs.
 - Deliver stems (voice/music/FX), licenses, cue sheet, and audio QA notes.
 
 ## 10. Typography, color and accessibility
 - Premium editorial design: warm stone white, forest green, deep midnight blue, restrained gold highlights.
 - Legible mobile-safe subtitles with subtle dark shadow/plate when needed; no clutter on architectural focal points.
-- Use commercially permitted font families supporting all six scripts and Cyrillic; verify glyph coverage and shaping, no tofu characters.
+- Use commercially permitted font families supporting Latin, Simplified Chinese and Cyrillic scripts; verify glyph coverage and shaping, no tofu characters.
 - Avoid giant promotional text across entire film; small localized opening title optional if legible within locked shot time.
 - Keep narration and subtitles synchronized and check for flicker, cut-off diacritics and incorrect RTL assumptions.
 - No persistent AI watermarks or synthetic-content labels in-frame; comply with platform disclosure requirements.
 
-## 11. Six thumbnail concepts and localized title overlays
+## 11. Four thumbnail concepts and localized title overlays
 - **EN:** 1080×1920 original AI image of geographically accurate castle above forest at dawn; overlay “THE DREAM CASTLE”; publish title “Neuschwanstein: A King’s Impossible Dream”. Compose with 9:16 YouTube Shorts preview-safe zones, no brand imitation, no trademark logos. Create at least two original variants and record approval.
 - **ZH-CN:** 1080×1920 original AI image of geographically accurate castle above forest at dawn; overlay “梦中的城堡”; publish title “新天鹅堡：国王未完成的梦想”. Compose with 9:16 YouTube Shorts preview-safe zones, no brand imitation, no trademark logos. Create at least two original variants and record approval.
 - **DE-DE:** 1080×1920 original AI image of geographically accurate castle above forest at dawn; overlay “EIN SCHLOSS AUS TRÄUMEN”; publish title “Neuschwanstein: Der Traum eines Königs”. Compose with 9:16 YouTube Shorts preview-safe zones, no brand imitation, no trademark logos. Create at least two original variants and record approval.
-- **ES-419:** 1080×1920 original AI image of geographically accurate castle above forest at dawn; overlay “UN CASTILLO DE ENSUEÑO”; publish title “Neuschwanstein: El sueño de un rey”. Compose with 9:16 YouTube Shorts preview-safe zones, no brand imitation, no trademark logos. Create at least two original variants and record approval.
-- **PT-BR:** 1080×1920 original AI image of geographically accurate castle above forest at dawn; overlay “UM CASTELO DE SONHO”; publish title “Neuschwanstein: O sonho de um rei”. Compose with 9:16 YouTube Shorts preview-safe zones, no brand imitation, no trademark logos. Create at least two original variants and record approval.
 - **RU-RU:** 1080×1920 original AI image of geographically accurate castle above forest at dawn; overlay “ЗАМОК ИЗ МЕЧТЫ”; publish title “Нойшванштайн: мечта одного короля”. Compose with 9:16 YouTube Shorts preview-safe zones, no brand imitation, no trademark logos. Create at least two original variants and record approval.
 
 ## 12. Full localized YouTube metadata packages
@@ -325,20 +297,6 @@ These are editorial DRAFTS, not pre-certified native translations. Each language
 ### DE-DE metadata
 - **Title:** Neuschwanstein: Der Traum eines Königs | Episode 58
 - **Description:** Entdecke, wie König Ludwig II. aus mittelalterlichen Sagen und romantischen Ideen Schloss Neuschwanstein entstehen ließ. Der Bau begann 1869 und blieb bei seinem Tod 1886 unvollendet. This documentary uses original AI-generated cinematic illustrations; historical reconstructions are artistic interpretations. Research sources and production disclosures in the video description as verified.
-- **Hashtags:** #Neuschwanstein #Architecture #History #Bavaria #Shorts (localize or supplement with relevant native-language tags).
-- **Tags:** Neuschwanstein Castle, King Ludwig II, Bavaria, Germany, architecture, nineteenth century, romantic historicism, travel documentary, architectural history (localize accurately).
-- **Pinned comment:** Which architectural detail surprised you most—the towers, the interiors, or the story behind the unfinished castle? Translate naturally for this language.
-- **Disclosure:** Select YouTube altered/synthetic-content setting as required for realistic synthetic visuals; describe reconstructions accurately. Verify metadata length and no unsupported claims.
-### ES-419 metadata
-- **Title:** Neuschwanstein: El sueño de un rey | Episode 58
-- **Description:** Descubre cómo Luis II de Baviera convirtió leyendas medievales y sueños románticos en el castillo de Neuschwanstein. La construcción comenzó en 1869 y seguía inconclusa cuando murió en 1886. This documentary uses original AI-generated cinematic illustrations; historical reconstructions are artistic interpretations. Research sources and production disclosures in the video description as verified.
-- **Hashtags:** #Neuschwanstein #Architecture #History #Bavaria #Shorts (localize or supplement with relevant native-language tags).
-- **Tags:** Neuschwanstein Castle, King Ludwig II, Bavaria, Germany, architecture, nineteenth century, romantic historicism, travel documentary, architectural history (localize accurately).
-- **Pinned comment:** Which architectural detail surprised you most—the towers, the interiors, or the story behind the unfinished castle? Translate naturally for this language.
-- **Disclosure:** Select YouTube altered/synthetic-content setting as required for realistic synthetic visuals; describe reconstructions accurately. Verify metadata length and no unsupported claims.
-### PT-BR metadata
-- **Title:** Neuschwanstein: O sonho de um rei | Episode 58
-- **Description:** Descubra como o rei Luís II transformou lendas medievais e imaginação romântica no Castelo de Neuschwanstein. A obra começou em 1869 e ainda não estava concluída quando ele morreu em 1886. This documentary uses original AI-generated cinematic illustrations; historical reconstructions are artistic interpretations. Research sources and production disclosures in the video description as verified.
 - **Hashtags:** #Neuschwanstein #Architecture #History #Bavaria #Shorts (localize or supplement with relevant native-language tags).
 - **Tags:** Neuschwanstein Castle, King Ludwig II, Bavaria, Germany, architecture, nineteenth century, romantic historicism, travel documentary, architectural history (localize accurately).
 - **Pinned comment:** Which architectural detail surprised you most—the towers, the interiors, or the story behind the unfinished castle? Translate naturally for this language.
@@ -366,12 +324,12 @@ These are editorial DRAFTS, not pre-certified native translations. Each language
 ```text
 Episode_58_Neuschwanstein/
   research/{sources.md,fact_check.csv,editorial_risks.md}
-  scripts/{draft,final}/{EN,ZH-CN,DE-DE,ES-419,PT-BR,RU-RU}.md
+  scripts/{draft,final}/{EN,ZH-CN,DE-DE,RU-RU}.md
   visuals/{prompts,candidates,selected,motion,contact_sheets}/
   audio/{voice,music,fx,stems}/
-  subtitles/{EN,ZH-CN,DE-DE,ES-419,PT-BR,RU-RU}.srt
-  thumbnails/{EN,ZH-CN,DE-DE,ES-419,PT-BR,RU-RU}/
-  metadata/{EN,ZH-CN,DE-DE,ES-419,PT-BR,RU-RU}.md
+  subtitles/{EN,ZH-CN,DE-DE,RU-RU}.srt
+  thumbnails/{EN,ZH-CN,DE-DE,RU-RU}/
+  metadata/{EN,ZH-CN,DE-DE,RU-RU}.md
   timeline/{timeline.json,edit_project,render_scripts}/
   manifests/{asset_provenance.csv,licenses.csv,approvals.csv}/
   exports/Episode_58_{LANG}_179s_1080x1920.mp4
@@ -385,24 +343,24 @@ Episode_58_Neuschwanstein/
 4. Generate 26 original AI visual concepts and candidate sets, including three or more for hero shots.
 5. Run architectural accuracy review against authoritative sources; reject invented turrets and implausible terrain.
 6. Animate approved stills; run motion geometry and temporal stability checks.
-7. Revise six localized narration drafts against factual ledger and native-language quality standards.
-8. Synthesize and measure six TTS tracks, adjust script timing per act, create and proof six SRTs.
+7. Revise four localized narration drafts against factual ledger and native-language quality standards.
+8. Synthesize and measure four TTS tracks, adjust script timing per act, create and proof four SRTs.
 9. Compose/license score and sound, record provenance, mix language versions.
-10. Assemble and encode six frame-exact 179-second MP4s.
-11. Generate six original thumbnail variants and complete localized metadata packages.
+10. Assemble and encode four frame-exact 179-second MP4s.
+11. Generate four original thumbnail variants and complete localized metadata packages.
 12. Run ffprobe, audio, subtitle, architectural, factual and commercial-rights QA; publish acceptance report.
 
 ## 16. Final acceptance checklist
-- [ ] All six MP4 files exist, open and play; no placeholders passed as final videos.
+- [ ] All four MP4 files exist, open and play; no placeholders passed as final videos.
 - [ ] Each is 1080×1920, 30 fps CFR, 5,370 frames and 179-second video duration.
 - [ ] All 26 shots use original AI-generated assets with provenance and rights documentation.
 - [ ] Hero reveal shot 05 and climax shots 20–21 are visually distinct and geographically accurate.
 - [ ] No copyrighted third-party images, stock footage, webcam captures, movie clips or unlicensed audio.
-- [ ] Six complete natural-language scripts and subtitles align with six distinct voice tracks.
-- [ ] Six localized thumbnails, titles, descriptions, hashtags, tags and pinned comments delivered.
+- [ ] Four complete natural-language scripts and subtitles align with four distinct voice tracks.
+- [ ] Four localized thumbnails, titles, descriptions, hashtags, tags and pinned comments delivered.
 - [ ] Historical assertions verified; contested details qualified; no fake archival footage or invented quotes.
 - [ ] Synthetic media disclosure guidance present; no persistent AI watermark in video.
 - [ ] All technical and editorial failures documented; no false statement that QA or native review passed.
 
 ## 17. Delivery response format to the project owner
-Report: files created and exact paths; six ffprobe summaries; sample frame/contact sheet paths; rights/provenance report; research citations; factual uncertainty list; localization status; blockers; and next recommended revision. If tools are unavailable, produce complete project-ready assets and commands but clearly mark rendering incomplete. Never claim the final MP4s exist without verifying them.
+Report: files created and exact paths; four ffprobe summaries; sample frame/contact sheet paths; rights/provenance report; research citations; factual uncertainty list; localization status; blockers; and next recommended revision. If tools are unavailable, produce complete project-ready assets and commands but clearly mark rendering incomplete. Never claim the final MP4s exist without verifying them.
