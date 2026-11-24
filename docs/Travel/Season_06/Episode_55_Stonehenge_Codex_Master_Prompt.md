@@ -668,3 +668,11 @@ Use exclusively original AI-generated images and animations for final visuals; n
 ## 18. Final directive
 
 Create **Episode 55 — Stonehenge, United Kingdom** as four original, independently localized premium cinematic YouTube Shorts. The visual master must consist of 26 originally AI-generated shots totaling **exactly 179.000 seconds and 5,370 frames**. Treat the builders as real prehistoric communities, not fantasy characters. Present solstice alignments accurately, distinguish evidence from interpretation, and preserve the monument's authentic surviving geometry. The emotional conclusion is **human ingenuity across deep time, not a supernatural answer to a mystery**. Complete the full four-language production package, validate the actual outputs, and report any genuine blockers without claiming completion prematurely.
+
+
+```Bash
+
+powershell -ExecutionPolicy Bypass -File .\run_episode_55.ps1
+
+```
+
