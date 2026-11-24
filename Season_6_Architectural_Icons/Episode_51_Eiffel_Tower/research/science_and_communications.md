@@ -1,6 +1,0 @@
-# Science and communications
-
-- Early uses included a summit weather station with physicist Éleuthère Mascart. Eiffel also used the height for air-resistance experiments and developed an aerodynamics laboratory near the base in 1909. [SETE laboratory history](https://www.toureiffel.paris/en/news/130-years/how-eiffel-tower-was-science-lab).
-- On November 5, 1898, Eugène Ducretet tested wireless telegraphy between the tower and the Panthéon. In 1903 Eiffel supported Gustave Ferrié’s work on military wireless. The strategic communications role strengthened the case for keeping the tower. [SETE science and broadcasting](https://www.toureiffel.paris/en/the-monument/eiffel-tower-and-science).
-- Civilian broadcasting developed in the 1920s. Television and radio antennas changed the summit over time. The six-metre radio antenna added in March 2022 took the overall height to about 330 m. [Broadcasting chronology](https://www.toureiffel.paris/en/the-monument/eiffel-tower-and-science), [SETE antenna installation](https://www.toureiffel.paris/en/news/events/eiffel-tower-grows-330-meters-tall).
-- Shot 18 evokes the early wireless era using generic brass and timber equipment. Neither an extant specific instrument nor a documented transmission event is depicted.

@@ -1,9 +1,0 @@
-# Engineering notes
-
-The structural material is puddled wrought iron. Puddling describes the historical refining process, and the fabrication relied on riveted pieces and open trusses. The iron counted in the frame weighs about 7,300 metric tonnes. In outward views, the four curved legs spread to a square footprint of roughly 125 m a side. The two lower platform levels are about 57 and 115 m above the ground, with a compact upper platform at about 276 m. [SETE metrics](https://www.toureiffel.paris/fr/le-monument/chiffres-cle), [ASCE landmark](https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/eiffel-tower/).
-
-The broad first floor spans the legs. Above the second floor the taper becomes a much more slender shaft. The surviving decorative lower arches contribute to the silhouette. The open lattice and the shape of the supports address wind loading together with the connections and foundations. [SETE engineering and design history](https://www.toureiffel.paris/en/the-monument/history).
-
-Workshop drawings guided preparation in Levallois-Perret. Hydraulic jacks and sandboxes aided alignment in the lower assembly, and steam cranes raised components. Hot-riveting crews seated, held and hammered rivets through prepared holes. Parts in the close-ups are illustrative joints, including when viewed apart from the exact member they represent. [SETE construction history](https://www.toureiffel.paris/en/the-monument/history).
-
-Lifts had to follow inclined and changing paths in the legs. Several suppliers devised different lower systems, while Edoux provided a two-car hydraulic system with an intermediate transfer above the second level. The current lifts differ from those of 1889. [SETE early lift history](https://www.toureiffel.paris/en/news/130-years/what-were-elevators-eiffel-towers-early-days).
