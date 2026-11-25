@@ -305,3 +305,8 @@ Log for **every** still, motion clip, music cue, foley effect, font, and VO: cre
 
 ## Execute autonomously
 First research and fact-check; then finalize shot prompts and native-language scripts; generate and approve original imagery; animate; record/edit VO; compose/license music and foley; create localizations; render four exports; run automated and human QA; deliver the project and final evidence. Where tools or services are unavailable, report the exact blocker rather than inventing outputs. Maintain the established documentary polish, with empathy and historical rigor. This premiere sets the visual and ethical standard for Season 7.
+
+```Bash
+powershell -ExecutionPolicy Bypass -File .\run_episode_65.ps1
+powershell -ExecutionPolicy Bypass -File .\run_episode_65.ps1 -Offline
+```

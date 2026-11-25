@@ -570,5 +570,5 @@ Use deterministic frame-based timeline (Python/FFmpeg or comparable). H.264 High
 
 ```Bash
 powershell -ExecutionPolicy Bypass -File .\run_episode_64.ps1 -VoicesOnly
-powershell -NoProfile -ExecutionPolicy Bypass -File .\run_episode_64.ps1 -Offline
+powershell -ExecutionPolicy Bypass -File .\run_episode_64.ps1
 ```
