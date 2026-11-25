@@ -17,16 +17,9 @@ output/
 build/
 
 Food_Science_Explained/
-nvda_short/
 Season_05_Wonders_of_the_World/
 Season_6_Architectural_Icons/
-Spinach_Oxalates_Shorts/
-starlink_orbit/
-Vegetable_Oxalates_Shorts/
-
-YouTube_Video/*
-!YouTube_Video/JSON/
-!YouTube_Video/JSON/**
+Season_7_Lost_Cities/
 
 # Timestamped migration backups created beside lesson collections
 *_backup_*/

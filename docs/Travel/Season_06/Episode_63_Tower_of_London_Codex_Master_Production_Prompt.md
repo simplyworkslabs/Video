@@ -569,3 +569,8 @@ Create reproducible script (Python + FFmpeg or equivalent) with deterministic fr
 
 
 **Final instruction to Codex:** Produce, validate, and deliver actual media. This document is the creative and technical source of truth; if reality conflicts with a draft, verify and correct the draft while preserving the immutable timeline. Do not claim to have produced or verified what has not been produced or verified.
+
+```Bash
+powershell -ExecutionPolicy Bypass -File .\run_episode_63.ps1
+powershell -ExecutionPolicy Bypass -File .\run_episode_63.ps1 -Language ru
+```

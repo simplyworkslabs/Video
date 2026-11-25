@@ -300,5 +300,5 @@ Provide a concise manifest listing four render paths, duration/frame count verif
 
 ``` Bash
 powershell -ExecutionPolicy Bypass -File .\run_episode_62.ps1
+powershell -ExecutionPolicy Bypass -File .\run_episode_62.ps1 -Language ru
 ```
-

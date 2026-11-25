@@ -567,3 +567,8 @@ Use deterministic frame-based timeline (Python/FFmpeg or comparable). H.264 High
 - Music, SFX, fonts and voices commercially cleared with actual evidence; provenance complete.
 - Human and automated QA passed; if any failure remains, report as BLOCKED with precise missing deliverable, never call it complete.
 - Season 6 finale closes on architecture and collective cultural memory, not a present-day political message.
+
+```Bash
+powershell -ExecutionPolicy Bypass -File .\run_episode_64.ps1 -VoicesOnly
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_episode_64.ps1 -Offline
+```
