@@ -297,3 +297,8 @@ Directory: episode_62/{research,storyboard,visuals/shots_01-26,visuals/thumbnail
 
 ## 11. Required final delivery summary
 Provide a concise manifest listing four render paths, duration/frame count verification, four subtitle paths, four thumbnail paths, four localized publishing kits, fact-check ledger, 26-shot prompt/asset manifest, music licenses, original-generation provenance, source project and QA logs. If Codex cannot render videos in its environment, provide complete reproducible scripts and report exactly what remains blocked; do not fabricate outputs.
+
+``` Bash
+powershell -ExecutionPolicy Bypass -File .\run_episode_62.ps1
+```
+

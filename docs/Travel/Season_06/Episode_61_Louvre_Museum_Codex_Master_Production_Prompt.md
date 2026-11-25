@@ -645,3 +645,33 @@ Use deterministic edit manifests keyed by frame numbers. Create render pipeline 
 Phase A: research and claim register; Phase B: finalize shot visual reference maps; Phase C: generate original AI visual assets with alternates and provenance; Phase D: produce four native narration recordings and edit-specific translations; Phase E: compose/license music and design sound; Phase F: create subtitles, localized overlays and metadata; Phase G: render four independent masters; Phase H: machine QA and human historical/visual/native-language review; Phase I: final delivery report with actual file paths, SHA-256 checksums, remaining caveats and licenses. If a generation, license, source verification or QA gate fails, **stop that deliverable, log failure and correct it**; do not fabricate output or report success. If AI visual tools or internet research are unavailable, supply a precise blocker report and continue only with legitimately completable stages.
 
 **Final instruction to Codex:** Produce the episode as an executable end-to-end production with original, traceable assets and verified facts, not a generic storyboard. Preserve the immutable four-language 179-second 26-shot contract and both cinematic moments. Return a delivery manifest and honest evidence-based acceptance report.
+
+---
+---
+
+Open a regular PowerShell window and run:
+
+```Bash
+Set-Location -LiteralPath 'C:\Projects\video'
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_episode_61.ps1 -VoicesOnly
+```
+
+That records and times the EN, ZH, DE, and RU narration and generates aligned subtitles. Once it succeeds for all four languages, run:
+
+```Bash
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_episode_61.ps1 -Offline
+```
+
+The second command uses the cached narration to render and validate the four MP4s in the [Episode 61 output folder](C:/Projects/video/Season_6_Architectural_Icons/Episode_61_Louvre_Museum/output). If voice generation fails, check the [QA folder](C:/Projects/video/Season_6_Architectural_Icons/Episode_61_Louvre_Museum/qa) for the per-language error before running the offline step.
+
+---
+---
+
+Yes. From `C:\Projects\video`, run:
+
+```Bash
+powershell -ExecutionPolicy Bypass -File .\run_episode_61.ps1
+```
+
+That runs the full workflow for all four languages, including narration, subtitles, rendering, and validation. The two-step version is optional and helps isolate narration errors.
+
