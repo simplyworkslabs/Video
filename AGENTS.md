@@ -1,5 +1,7 @@
 # Episode production
 
+Create new episode project folders under `output/`. Keep PowerShell launchers at the repository root.
+
 For each episode, generate the original image plates with the built-in image tool and save them with provenance in the episode folder. Provide a ready-to-run PowerShell launcher and the exact command to run from the repository root. By default, leave voice recording, rendering, and full media validation for the user to run. Use the established offline workflow when inputs are cached.
 
 Use free Edge TTS as the only narration service. Use the established original-image asset workflow or a free local generator for visuals. Do not add, research, or depend on paid services or paid API credentials.

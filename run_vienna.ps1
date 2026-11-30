@@ -1,0 +1,59 @@
+[CmdletBinding()]
+param(
+    [ValidateSet('all','en','zh','de','ru')][string]$Language = 'all',
+    [switch]$Offline,
+    [switch]$VoicesOnly,
+    [switch]$PlanOnly
+)
+
+$ErrorActionPreference = 'Stop'
+if ($PlanOnly -and $VoicesOnly) { throw 'Choose -PlanOnly or -VoicesOnly.' }
+$env:PYTHONUTF8 = '1'
+$Python = Join-Path $PSScriptRoot '.venv\Scripts\python.exe'
+if (-not (Test-Path -LiteralPath $Python)) {
+    $BasePython = (Get-Command python -ErrorAction Stop).Source
+    if ($PlanOnly) {
+        $Python = $BasePython
+    } else {
+        & $BasePython -m venv (Join-Path $PSScriptRoot '.venv')
+        if ($LASTEXITCODE -ne 0) { throw 'Could not create the repository Python environment.' }
+    }
+}
+$Project = Join-Path $PSScriptRoot 'output\Vienna'
+$Arguments = @((Join-Path $Project 'render.py'), '--language', $Language)
+if ($Offline) { $Arguments += '--offline' }
+if ($VoicesOnly) { $Arguments += '--voices-only' }
+if ($PlanOnly) {
+    & $Python @Arguments --plan-only
+    if ($LASTEXITCODE -ne 0) { throw 'Vienna preflight failed. See the error above.' }
+    return
+}
+foreach ($Tool in @('ffmpeg','ffprobe')) {
+    if (-not (Get-Command $Tool -ErrorAction SilentlyContinue)) { throw "Missing $Tool on PATH." }
+}
+$Imports = 'import numpy; import PIL'
+$Dependencies = @('numpy>=1.26,<3', 'Pillow>=10,<13')
+if (-not $Offline) {
+    $Imports += '; import edge_tts'
+    $Dependencies += 'edge-tts>=7.3.1,<8'
+}
+& $Python -c $Imports
+if ($LASTEXITCODE -ne 0) {
+    if ($Offline) { throw 'Install the local Python dependencies before running offline.' }
+    & $Python -m pip --isolated install --index-url https://pypi.org/simple @Dependencies
+    if ($LASTEXITCODE -ne 0) { throw 'Could not install the Vienna dependencies.' }
+}
+
+$Cache = Join-Path $Project 'cache'
+[System.IO.Directory]::CreateDirectory($Cache) | Out-Null
+try {
+    $Lock = [System.IO.File]::Open((Join-Path $Cache 'launcher.lock'), 'OpenOrCreate', 'ReadWrite', 'None')
+} catch [System.IO.IOException] {
+    throw 'Another Vienna build is running or the workspace is locked.'
+}
+try {
+    & $Python @Arguments
+    if ($LASTEXITCODE -ne 0) { throw 'Vienna build did not finish. See the error above. Existing exports and cached takes were preserved.' }
+} finally {
+    $Lock.Dispose()
+}
