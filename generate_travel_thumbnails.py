@@ -146,7 +146,7 @@ def install_cover(target, payload):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--city", choices=(*DESTINATIONS, "Barcelona", "Florence", "Chicago", "San_Francisco", "Athens", "Venice", "Amsterdam", "Copenhagen", "Stockholm", "Vienna", "Prague", "Paris", "Dublin"),
+    parser.add_argument("--city", choices=(*DESTINATIONS, "Barcelona", "Florence", "Chicago", "San_Francisco", "Athens", "Venice", "Amsterdam", "Copenhagen", "Stockholm", "Vienna", "Prague", "Paris", "Dublin", "Sydney"),
                         help="Rebuild only this destination.")
     parser.add_argument("--language", choices=LANGUAGES, help="Rebuild only this language.")
     options = parser.parse_args()

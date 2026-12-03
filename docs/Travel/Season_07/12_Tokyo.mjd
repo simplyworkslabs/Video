@@ -1,0 +1,15 @@
+| Language | Hong Kong | Tokyo |
+|---|---|---|
+| English | Hong Kong — Room Under the Umbrella | Tokyo — Enough Light for One Step |
+| Simplified Chinese | 香港｜伞下还有位置 | 东京｜一点光，够走一步 |
+| German | Hongkong — Platz unterm Schirm | Tokio — Licht für einen Schritt |
+| Russian | Гонконг — Под зонтом есть место | Токио — Свет на один шаг |
+
+The [Tokyo production package](/C:/Projects/video/output/Tokyo/Tokyo_Creative_Production.md) is ready in `output/Tokyo`. It includes four timed scripts, a 35-shot storyboard, on-screen text, sound design, and retention notes. The timeline, original artwork, audio stems, and [four watermark-free thumbnails](/C:/Projects/video/output/Tokyo/reports/city-thumbnails.jpg) passed preflight.
+
+Run these from the repository root to record the voices, then render and validate the four **179.000-second, 9:16, 30 fps** MP4s.
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_tokyo.ps1 -VoicesOnly
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_tokyo.ps1 -Offline
+```
