@@ -215,3 +215,26 @@ Cinematic Travel Series — cumulative production scope
 
 **Production note:** All three downloadable files have been generated using the existing Prague JSON schema. Timeline continuity, frame counts, act boundaries, narration-to-shot references, and multilingual language keys have been programmatically validated. Actual voiceover timing, native-language review, remaining factual checks, footage acquisition, licensing, subtitle synchronization, and final rendering remain Codex's responsibility.
 
+---
+---
+
+### Paris video titles
+
+| Language | Title |
+|---|---|
+| English | Paris — The Beauty of Looking Closer |
+| Simplified Chinese | 巴黎｜细看之美 |
+| German | Paris — Die Schönheit der Details |
+| Russian | Париж — Красота в деталях |
+
+The production package passed preflight for all 48 shots and the exact **179.000-second, 1080 × 1920, 30 fps** timeline. The full Eiffel Tower reveal uses sunrise light at **1:56**, and the puddle reflection returns at **2:52**. All four [localized thumbnails](C:/Projects/video/output/Paris/reports/city-thumbnails.jpg) are ready. Prior exports were preserved.
+
+Run these from `C:\Projects\video` to record the voices, then render and validate the four watermark-free MP4s in `output\Paris\output`:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_paris.ps1 -VoicesOnly
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_paris.ps1 -Offline
+```
+
+Historical, native-language, and commercial rights reviews remain pending. [Delivery and QA report](C:/Projects/video/output/Paris/reports/DELIVERY.md)
+

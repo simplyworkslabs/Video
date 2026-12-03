@@ -1,4 +1,4 @@
-Read @San_Francisco_Codex_Production_Prompt.md and execute its instructions using @San_Francisco_Creative_Production.json as the machine-readable source of truth and @San_Francisco_Creative_Production.md as the editorial reference.
+in output/San_Francisco folder, Read @San_Francisco_Codex_Production_Prompt.md and execute its instructions using @San_Francisco_Creative_Production.json as the machine-readable source of truth and @San_Francisco_Creative_Production.md as the editorial reference.
 
 Reuse the existing successful cinematic travel video production pipeline wherever possible.
 
@@ -205,4 +205,18 @@ Planned videos
 Cinematic Travel Series — cumulative production scope
 
 **Production note:** All three downloadable files have been generated using the existing Chicago JSON schema. Timeline continuity, frame counts, act boundaries, narration references, and multilingual data structure have been programmatically validated. Actual voiceover timing, native-language review, remaining factual checks, footage acquisition, licensing, filming permissions, subtitle synchronization, and final rendering remain Codex's responsibility.
+
+---
+---
+
+San Francisco is ready for you to build. Preflight passed for all 48 shots and the exact 179-second timeline. The edit keeps the Golden Gate reveal at **1:52** and returns to the opening fog and bell at **2:52**. The four localized thumbnails are already in the [output folder](C:/Projects/video/output/San_Francisco/output), and previous destination exports matched their original hashes.
+
+From `C:\Projects\video`, run these in order:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_san_francisco.ps1 -VoicesOnly
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_san_francisco.ps1 -Offline
+```
+
+The first command records narration and generates timed captions. The second renders and validates the four watermark-free MP4s. Both steps are pending your run. [Production notes](C:/Projects/video/output/San_Francisco/README.md) · [Thumbnail preview](C:/Projects/video/output/San_Francisco/reports/city-thumbnails.jpg)
 

@@ -205,3 +205,17 @@ Cinematic Travel Series — cumulative production scope
 
 **Production note:** Timeline continuity, frame counts, shot references, and multilingual data structure have been programmatically validated. Actual voiceover timing, native-language review, footage availability, filming restrictions, remaining factual checks, licensing, subtitle synchronization, and final rendering remain Codex's responsibility.
 
+---
+---
+
+**Washington, D.C. — What the Stone Cannot Say** is finished. All four watermark-free MP4s are together in `output/Washington_DC/output`. Each passed full decoding, caption, and audio-level checks at **179.000 seconds, 1080 × 1920, and 30 fps**.
+
+- [English MP4](C:/Projects/video/output/Washington_DC/output/Washington_DC_Cinematic_Travel_Short_EN.mp4)
+- [Simplified Chinese MP4](C:/Projects/video/output/Washington_DC/output/Washington_DC_Cinematic_Travel_Short_ZH.mp4)
+- [German MP4](C:/Projects/video/output/Washington_DC/output/Washington_DC_Cinematic_Travel_Short_DE.mp4)
+- [Russian MP4](C:/Projects/video/output/Washington_DC/output/Washington_DC_Cinematic_Travel_Short_RU.mp4)
+
+The cut preserves all 68 narration segments and the opening and closing reflection. Two planned Stone of Hope shots use unlettered granite illustrations because the sculpture imagery has separate rights. Earlier destination files were left untouched.
+
+[Delivery report](C:/Projects/video/output/Washington_DC/reports/DELIVERY.md) · [Rebuild instructions](C:/Projects/video/output/Washington_DC/README.md)
+

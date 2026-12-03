@@ -1,4 +1,4 @@
-Read @Chicago_Codex_Production_Prompt.md and execute its instructions using @Chicago_Creative_Production.json as the machine-readable source of truth and @Chicago_Creative_Production.md as the editorial reference.
+in output/Chicago folder, Read @Chicago_Codex_Production_Prompt.md and execute its instructions using @Chicago_Creative_Production.json as the machine-readable source of truth and @Chicago_Creative_Production.md as the editorial reference.
 
 Reuse the existing successful cinematic travel video production pipeline wherever possible.
 
@@ -206,4 +206,25 @@ Planned videos
 Cinematic Travel Series — cumulative production scope
 
 **Production note:** All three downloadable files have been generated. Timeline continuity, frame counts, act boundaries, narration references, and multilingual data structure have been programmatically validated. Actual voiceover timing, native-language review, footage acquisition, licensing, filming permissions, subtitle synchronization, and final rendering remain Codex's responsibility.
+
+---
+---
+Chicago is ready for you to build. All 48 shots passed preflight against the exact 179-second timeline. The four localized `thumbnail.png` files are already in [Chicago’s output folder](C:/Projects/video/output/Chicago/output). Previous destination exports matched their original hashes.
+
+From `C:\Projects\video`, run these in order:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_chicago.ps1 -VoicesOnly
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_chicago.ps1 -Offline
+```
+
+The first command records narration and generates timed captions. The second renders and validates all four watermark-free MP4s. Recording, rendering, and final validation are pending your run. [Production notes](C:/Projects/video/output/Chicago/README.md) · [Thumbnail preview](C:/Projects/video/output/Chicago/reports/city-thumbnails.jpg)
+
+**Chicago video titles**
+
+- **English** — Chicago — Where Steel Meets the Sky
+- **Simplified Chinese** — 芝加哥｜钢铁与天空相遇
+- **German** — Chicago — Wo Stahl den Himmel berührt
+- **Russian** — Чикаго — Где сталь встречает небо
+
 

@@ -1,4 +1,4 @@
-Read @Florence_Codex_Production_Prompt.md and execute its instructions using @Florence_Creative_Production.json as the machine-readable source of truth and @Florence_Creative_Production.md as the editorial reference.
+in output/Florence folder, Read @Florence_Codex_Production_Prompt.md and execute its instructions using @Florence_Creative_Production.json as the machine-readable source of truth and @Florence_Creative_Production.md as the editorial reference.
 
 Reuse the existing successful cinematic travel video production pipeline wherever possible.
 
@@ -221,4 +221,23 @@ Planned videos
 Cinematic Travel Series — cumulative production scope
 
 **Production note:** All three downloadable files have been generated using the existing Barcelona JSON schema. Timeline continuity, frame counts, act boundaries, narration-to-shot references, and multilingual language keys have been programmatically validated. Actual voiceover timing, native-language review, remaining factual checks, footage acquisition, licensing, subtitle synchronization, and final rendering remain Codex's responsibility.
+
+---
+---
+
+Florence is ready to render. I updated [AGENTS.md](C:/Projects/video/AGENTS.md) so future episodes include a ready-to-run launcher and localized thumbnails, with recording and rendering left for you to run.
+
+From `C:\Projects\video`, run:
+
+```powershell📌
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_florence.ps1 -Offline
+```
+
+All four narrations are already cached. If you ever need to rebuild the narration and captions, run this first:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_florence.ps1 -VoicesOnly
+```
+
+Preflight passed for all 48 shots and the exact 179-second timeline. The offline launcher renders and validates the four watermark-free MP4s in [Florence’s output folder](C:/Projects/video/output/Florence/output). The four localized `thumbnail.png` files are already there. Final MP4 validation will run when you launch the build. [Thumbnail preview](C:/Projects/video/output/Florence/reports/city-thumbnails.jpg)
 

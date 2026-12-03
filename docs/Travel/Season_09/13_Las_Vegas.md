@@ -202,3 +202,23 @@ Cinematic Travel Series — cumulative production scope
 
 **Production note:** All three downloadable files have been generated. Timeline continuity, frame counts, act boundaries, narration references, and multilingual data structure have been programmatically validated. Actual voiceover timing, native-language review, footage acquisition, licensing, remaining landmark checks, subtitle synchronization, and final rendering remain Codex's responsibility.
 
+---
+---
+
+**Las Vegas — Beyond the Neon** is finished. All four watermark-free MP4s are together in `output/Las_Vegas/output`. Each passed full-decode validation at **179.000 seconds, 1080 × 1920, 30 fps**.
+
+- [English MP4](/C:/Projects/video/output/Las_Vegas/output/Las_Vegas_Cinematic_Travel_Short_EN.mp4)
+- [Simplified Chinese MP4](/C:/Projects/video/output/Las_Vegas/output/Las_Vegas_Cinematic_Travel_Short_ZH.mp4)
+- [German MP4](/C:/Projects/video/output/Las_Vegas/output/Las_Vegas_Cinematic_Travel_Short_DE.mp4)
+- [Russian MP4](/C:/Projects/video/output/Las_Vegas/output/Las_Vegas_Cinematic_Travel_Short_RU.mp4)
+
+The edit preserves all 48 shots, the supplied narration in all four languages, the 1:56 neon-to-sandstone cut, and the closing reflection. It combines credited archival photography with original illustrations, music, and Foley. I extended one English caption by 51 milliseconds to meet the reading-speed target. The supplied source files and the previous New York City and Washington, D.C. exports matched their original hashes.
+
+The [delivery and QA report](/C:/Projects/video/output/Las_Vegas/reports/DELIVERY.md) records the completed checks and the open independent historical, pronunciation, and commercial rights reviews.
+
+The exports are ready. To rebuild them from the repository root using the cached narration, run:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_las_vegas.ps1 -Offline
+```
+

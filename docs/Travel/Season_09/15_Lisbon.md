@@ -203,3 +203,23 @@ Cinematic Travel Series — cumulative production scope
 
 **Production note:** All three downloadable files have been generated using the existing Edinburgh JSON schema. Timeline continuity, frame counts, narration references, and multilingual language keys have been programmatically validated. Actual voiceover timing, native-language review, remaining landmark checks, footage acquisition, licensing, subtitle synchronization, and final rendering remain Codex's responsibility.
 
+---
+---
+
+**Lisbon — Where the Light Finds You** is finished. All four watermark-free MP4s are together in `output/Lisbon/output`. Each passed video, audio, and caption validation at **179.000 seconds, 1080 × 1920, and 30 fps**.
+
+- [English MP4](/C:/Projects/video/output/Lisbon/output/Lisbon_Cinematic_Travel_Short_EN.mp4)
+- [Simplified Chinese MP4](/C:/Projects/video/output/Lisbon/output/Lisbon_Cinematic_Travel_Short_ZH.mp4)
+- [German MP4](/C:/Projects/video/output/Lisbon/output/Lisbon_Cinematic_Travel_Short_DE.mp4)
+- [Russian MP4](/C:/Projects/video/output/Lisbon/output/Lisbon_Cinematic_Travel_Short_RU.mp4)
+
+The edit preserves all 48 shots and the supplied narration. The Tagus opens at **1:48**, garden daylight follows at **2:17**, and the tram flash, bell, and guitar harmonic return at **2:52**. The illustrated music scene uses an original Portuguese guitar-inspired score. The Russian closing line uses 0.799 seconds of available time after its narration target and stays within its assigned segment.
+
+The supplied files and 44 earlier exports matched their original hashes. Independent historical, native-language, European Portuguese pronunciation, and commercial rights reviews remain open. [Delivery and QA](/C:/Projects/video/output/Lisbon/reports/DELIVERY.md) · [Illustration provenance and prompts](/C:/Projects/video/output/Lisbon/assets/provenance.json)
+
+To rebuild using cached narration, run this from the repository root.
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_lisbon.ps1 -Offline
+```
+

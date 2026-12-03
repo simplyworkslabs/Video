@@ -1,4 +1,4 @@
-Read @Barcelona_Codex_Production_Prompt.md and execute its instructions using @Barcelona_Creative_Production.json as the machine-readable source of truth and @Barcelona_Creative_Production.md as the editorial reference.
+in output/Barcelona folder, Read @Barcelona_Codex_Production_Prompt.md and execute its instructions using @Barcelona_Creative_Production.json as the machine-readable source of truth and @Barcelona_Creative_Production.md as the editorial reference.
 
 Reuse the existing successful cinematic travel video production pipeline wherever possible.
 
@@ -223,3 +223,24 @@ Cinematic Travel Series — cumulative production scope
 
 **Production note:** All three downloadable files have been generated using the existing Dublin JSON schema. Timeline continuity, frame counts, act boundaries, narration-to-shot references, and multilingual language keys have been programmatically validated. Actual voiceover timing, native-language review, remaining factual checks, footage acquisition, licensing, subtitle synchronization, and final rendering remain Codex's responsibility.
 
+---
+---
+
+Barcelona is complete. All four watermark-free Shorts passed validation at **179.000 seconds, 1080 × 1920, and 30 fps**.
+
+| Edition | Video | City-name cover |
+|---|---|---|
+| English | [MP4](C:/Projects/video/output/Barcelona/output/Barcelona_Cinematic_Travel_Short_EN.mp4) | [thumbnail.png](C:/Projects/video/output/Barcelona/output/English/thumbnail.png) |
+| Simplified Chinese | [MP4](C:/Projects/video/output/Barcelona/output/Barcelona_Cinematic_Travel_Short_ZH.mp4) | [thumbnail.png](C:/Projects/video/output/Barcelona/output/Simplified-Chinese/thumbnail.png) |
+| German | [MP4](C:/Projects/video/output/Barcelona/output/Barcelona_Cinematic_Travel_Short_DE.mp4) | [thumbnail.png](C:/Projects/video/output/Barcelona/output/German/thumbnail.png) |
+| Russian | [MP4](C:/Projects/video/output/Barcelona/output/Barcelona_Cinematic_Travel_Short_RU.mp4) | [thumbnail.png](C:/Projects/video/output/Barcelona/output/Russian/thumbnail.png) |
+
+I added the localized `thumbnail.png` requirement to [AGENTS.md](C:/Projects/video/AGENTS.md) for future episodes. Barcelona’s four covers use a credited Casa Batlló photograph.
+
+The supplied scripts and timeline are preserved. The Sagrada Família reveal at **1:52** uses a labeled illustration. Independent historical, language, and commercial rights reviews remain open. All 52 earlier exports matched their original hashes. [Delivery and QA report](C:/Projects/video/output/Barcelona/reports/DELIVERY.md)
+
+To rebuild from the cached narration, run this from the repository root.
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_barcelona.ps1 -Offline
+```

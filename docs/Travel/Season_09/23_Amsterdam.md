@@ -1,4 +1,4 @@
-Read @Amsterdam_Codex_Production_Prompt.md and execute its instructions using @Amsterdam_Creative_Production.json as the machine-readable source of truth and @Amsterdam_Creative_Production.md as the editorial reference.
+in output/Amsterdam folder, Read @Amsterdam_Codex_Production_Prompt.md and execute its instructions using @Amsterdam_Creative_Production.json as the machine-readable source of truth and @Amsterdam_Creative_Production.md as the editorial reference.
 
 Reuse the existing successful cinematic travel video production pipeline wherever possible.
 
@@ -224,4 +224,18 @@ Planned videos
 Cinematic Travel Series — cumulative production scope
 
 **Production note:** All three downloadable files have been generated using the existing Venice JSON schema. Timeline continuity, total frame count, narration-to-shot references, and multilingual language keys have been programmatically validated. Actual voiceover timing, native-language review, remaining landmark checks, footage acquisition, licensing, subtitle synchronization, and final rendering remain Codex's responsibility.
+
+---
+---
+
+Amsterdam is ready to build. Preflight verified all 48 shots and the exact 179-second timeline. The illuminated Magere Brug reveal stays at **1:52**, and the opening wheel, bell, and freewheel return at **2:52**. Four localized `thumbnail.png` files are already in the [Amsterdam output folder](C:/Projects/video/output/Amsterdam/output). Previous exports matched their original hashes.
+
+From `C:\Projects\video`, run these in order:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_amsterdam.ps1 -VoicesOnly
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_amsterdam.ps1 -Offline
+```
+
+The first command records narration and generates timed captions. The second renders and validates the four watermark-free MP4s. Both steps are pending your run. [Production notes](C:/Projects/video/output/Amsterdam/README.md) · [Thumbnail preview](C:/Projects/video/output/Amsterdam/reports/city-thumbnails.jpg)
 

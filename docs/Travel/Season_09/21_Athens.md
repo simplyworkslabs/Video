@@ -1,4 +1,4 @@
-Read @Athens_Codex_Production_Prompt.md and execute its instructions using @Athens_Creative_Production.json as the machine-readable source of truth and @Athens_Creative_Production.md as the editorial reference.
+in output/Athens folder, Read @Athens_Codex_Production_Prompt.md and execute its instructions using @Athens_Creative_Production.json as the machine-readable source of truth and @Athens_Creative_Production.md as the editorial reference.
 
 Reuse the existing successful cinematic travel video production pipeline wherever possible.
 
@@ -223,4 +223,25 @@ Planned videos
 Cinematic Travel Series — cumulative production scope
 
 **Production note:** All three downloadable files have been generated using the existing Florence JSON schema. Timeline continuity, total frame count, narration references, and multilingual language keys have been programmatically validated. Actual voiceover timing, native-language review, remaining factual checks, archaeological filming permissions, footage acquisition, licensing, subtitle synchronization, and final rendering remain Codex's responsibility.
+
+---
+---
+
+Athens is ready to build. Preflight verified all 48 shots, the exact 179-second timeline, the Acropolis reveal at **1:52**, and the stone-shadow callback at **2:52**. Four localized `thumbnail.png` files are already in the [Athens output folder](C:/Projects/video/output/Athens/output). Earlier exports matched their original hashes.
+
+From `C:\Projects\video`, run these in order:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_athens.ps1 -VoicesOnly
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_athens.ps1 -Offline
+```
+
+The first command records narration and generates timed captions. The second renders and validates all four watermark-free MP4s. Both steps are pending your run. [Production notes](C:/Projects/video/output/Athens/README.md) · [Thumbnail preview](C:/Projects/video/output/Athens/reports/city-thumbnails.jpg)
+
+**San Francisco titles**
+
+- **English** — San Francisco — What the Fog Reveals
+- **Simplified Chinese** — 旧金山｜雾中所见
+- **German** — San Francisco — Was der Nebel enthüllt
+- **Russian** — Сан-Франциско — Что открывает туман
 

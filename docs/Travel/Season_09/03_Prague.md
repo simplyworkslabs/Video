@@ -214,3 +214,18 @@ Cinematic Travel Series — cumulative production scope
 
 **Production note:** All three downloadable files have been generated using the existing Vienna JSON schema. Timeline continuity, frame counts, act boundaries, narration references, and multilingual language keys have been programmatically validated. Actual voiceover timing, native-language review, remaining factual checks, footage acquisition, licensing, subtitle synchronization, and final rendering remain Codex's responsibility.
 
+---
+---
+
+Prague’s four-language production package is ready. Preflight verified all **48 shots**, the supplied scripts, and the exact **179.000-second, 1080 × 1920, 30 fps** timeline. All four [localized thumbnails](C:/Projects/video/output/Prague/reports/city-thumbnails.jpg) are ready, and prior exports were preserved.
+
+The blue-hour castle and bridge reveal lands at **1:56**, and the archway and footstep return at **2:52**. The two St Vitus interior shots use the brief’s exterior fallback. Historical, language, and commercial rights reviews remain pending. [Delivery and QA report](C:/Projects/video/output/Prague/reports/DELIVERY.md)
+
+Run these from `C:\Projects\video` to record the voices, then render and validate the four watermark-free MP4s in `output\Prague\output`:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_prague.ps1 -VoicesOnly
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_prague.ps1 -Offline
+```
+
+

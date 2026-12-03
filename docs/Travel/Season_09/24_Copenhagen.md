@@ -1,4 +1,4 @@
-Read @Copenhagen_Codex_Production_Prompt.md and execute its instructions using @Copenhagen_Creative_Production.json as the machine-readable source of truth and @Copenhagen_Creative_Production.md as the editorial reference.
+in output/Copenhagen folder, Read @Copenhagen_Codex_Production_Prompt.md and execute its instructions using @Copenhagen_Creative_Production.json as the machine-readable source of truth and @Copenhagen_Creative_Production.md as the editorial reference.
 
 Reuse the existing successful cinematic travel video production pipeline wherever possible.
 
@@ -226,4 +226,16 @@ Planned videos
 Cinematic Travel Series — cumulative production scope
 
 **Production note:** All three downloadable files have been generated using the existing Amsterdam JSON schema. Timeline continuity, frame counts, act boundaries, narration-to-shot references, and multilingual language keys have been programmatically validated. Actual voiceover timing, native-language review, CopenHill access conditions, footage acquisition, licensing, subtitle synchronization, and final rendering remain Codex's responsibility.
+
+---
+---
+
+The 179-second timeline passed preflight, and all four [Nyhavn thumbnails](/C:/Projects/video/output/Copenhagen/reports/city-thumbnails.jpg) are ready. Run these from the repository root to record the voices, then render and validate the four watermark-free MP4s.
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_copenhagen.ps1 -VoicesOnly
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_copenhagen.ps1 -Offline
+```
+
+The MP4s will appear together in `output/Copenhagen/output`. The illustrated cut uses credited location photos and original artwork. Historical, native-language, and commercial rights reviews remain pending. [Delivery report](/C:/Projects/video/output/Copenhagen/reports/DELIVERY.md)
 

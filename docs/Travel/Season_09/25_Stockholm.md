@@ -1,4 +1,4 @@
-Read @Stockholm_Codex_Production_Prompt.md and execute its instructions using @Stockholm_Creative_Production.json as the machine-readable source of truth and @Stockholm_Creative_Production.md as the editorial reference.
+in output/Stockholm folder, Read @Stockholm_Codex_Production_Prompt.md and execute its instructions using @Stockholm_Creative_Production.json as the machine-readable source of truth and @Stockholm_Creative_Production.md as the editorial reference.
 
 Reuse the existing successful cinematic travel video production pipeline wherever possible.
 
@@ -227,4 +227,20 @@ Planned videos
 Cinematic Travel Series — 100 planned multilingual Shorts
 
 **Production note:** All three downloadable files have been generated using the existing Copenhagen JSON schema. Timeline continuity, total frame count, narration-to-shot references, and multilingual language keys have been programmatically validated. Actual voiceover timing, native-language review, Vasa Museum filming permissions, footage acquisition, licensing, subtitle synchronization, and final rendering remain Codex's responsibility.
+
+---
+---
+
+Stockholm’s four-language production package is ready. Preflight verified the supplied scripts, all 48 shots, and the exact **179.000-second, 1080 × 1920, 30 fps** timeline. The cut keeps the Monteliusvägen reveal at **1:52** and the ferry wake callback at **2:52**. Previous destination files were left untouched.
+
+All four [localized thumbnails](C:/Projects/video/output/Stockholm/reports/city-thumbnails.jpg) are ready. The illustrated edition uses credited photographs of the original Vasa for the museum sequence. Museum commercial-use review remains pending. [Delivery and QA report](C:/Projects/video/output/Stockholm/reports/DELIVERY.md)
+
+Run these from `C:\Projects\video`. The first records all four voices and measures caption timing. The second renders and validates the four watermark-free MP4s.
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_stockholm.ps1 -VoicesOnly
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_stockholm.ps1 -Offline
+```
+
+The finished MP4s will appear together in `output/Stockholm/output`.
 

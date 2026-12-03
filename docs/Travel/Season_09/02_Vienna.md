@@ -212,3 +212,19 @@ Cinematic Travel Series — cumulative production scope
 
 **Production note:** All three downloadable files have been generated using the existing Munich JSON schema. Timeline continuity, frame counts, act boundaries, narration references, and multilingual language keys have been programmatically validated. Actual voiceover timing, native-language review, footage acquisition, music licensing, remaining factual checks, subtitle synchronization, and final rendering remain Codex's responsibility.
 
+---
+---
+
+Vienna’s four-language production package is ready. Preflight verified all 48 shots, the supplied scripts, and the exact **179.000-second, 1080 × 1920, 30 fps** timeline. The German edition uses an Austrian German voice. Previous destination files were left untouched.
+
+The four [localized Prater thumbnails](C:/Projects/video/output/Vienna/reports/city-thumbnails.jpg) are ready. The illustrated cut uses credited Vienna photographs, original coffeehouse artwork, and an Austrian waltz-inspired score. Publication approval for the Prater cabin view remains pending. [Delivery and QA report](C:/Projects/video/output/Vienna/reports/DELIVERY.md) · [Prater operator’s terms](https://wienerriesenrad.com/en/terms-and-conditions-of-carriage/)
+
+Run these from `C:\Projects\video` to record the four voices, then render and validate the watermark-free MP4s:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_vienna.ps1 -VoicesOnly
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_vienna.ps1 -Offline
+```
+
+The finished MP4s will appear together in `output\Vienna\output`.
+

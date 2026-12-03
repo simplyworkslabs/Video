@@ -1,14 +1,20 @@
 [CmdletBinding()]
 param(
-    [ValidateSet('all','en','zh','de','ru')][string]$Language = 'all',
+    [ValidateSet('all','en-US','zh-CN','de-DE','ru-RU','en','zh','de','ru')][string]$Language = 'all',
     [switch]$Offline,
     [switch]$VoicesOnly,
-    [switch]$PlanOnly
+    [switch]$PlanOnly,
+    [switch]$Preview,
+    [switch]$Documentary
 )
 
 $ErrorActionPreference = 'Stop'
-if ($PlanOnly -and $VoicesOnly) { throw 'Choose -PlanOnly or -VoicesOnly.' }
+if (@($PlanOnly, $VoicesOnly, $Preview, $Documentary).Where({ $_ }).Count -gt 1) {
+    throw 'Choose one of -PlanOnly, -VoicesOnly, -Preview or -Documentary.'
+}
 $env:PYTHONUTF8 = '1'
+$ShortLanguage = @{en='en-US'; zh='zh-CN'; de='de-DE'; ru='ru-RU'}
+if ($ShortLanguage.ContainsKey($Language)) { $Language = $ShortLanguage[$Language] }
 $Python = Join-Path $PSScriptRoot '.venv\Scripts\python.exe'
 if (-not (Test-Path -LiteralPath $Python)) {
     $BasePython = (Get-Command python -ErrorAction Stop).Source
@@ -20,9 +26,11 @@ if (-not (Test-Path -LiteralPath $Python)) {
     }
 }
 $Project = Join-Path $PSScriptRoot 'output\Vienna'
-$Arguments = @((Join-Path $Project 'render.py'), '--language', $Language)
+$Arguments = @((Join-Path $Project 'scripts\production.py'), '--language', $Language)
 if ($Offline) { $Arguments += '--offline' }
 if ($VoicesOnly) { $Arguments += '--voices-only' }
+if ($Preview) { $Arguments += '--preview' }
+if ($Documentary) { $Arguments += '--documentary' }
 if ($PlanOnly) {
     & $Python @Arguments --plan-only
     if ($LASTEXITCODE -ne 0) { throw 'Vienna preflight failed. See the error above.' }
@@ -34,8 +42,8 @@ foreach ($Tool in @('ffmpeg','ffprobe')) {
 $Imports = 'import numpy; import PIL'
 $Dependencies = @('numpy>=1.26,<3', 'Pillow>=10,<13')
 if (-not $Offline) {
-    $Imports += '; import edge_tts'
-    $Dependencies += 'edge-tts>=7.3.1,<8'
+    $Imports += '; from edge_tts.exceptions import IncompleteAudio'
+    $Dependencies += 'edge-tts>=7.4.1,<8'
 }
 & $Python -c $Imports
 if ($LASTEXITCODE -ne 0) {
@@ -54,6 +62,16 @@ try {
 try {
     & $Python @Arguments
     if ($LASTEXITCODE -ne 0) { throw 'Vienna build did not finish. See the error above. Existing exports and cached takes were preserved.' }
+    if (-not ($VoicesOnly -or $Preview -or $Documentary)) {
+        $Covers = @((Join-Path $PSScriptRoot 'generate_travel_thumbnails.py'), '--city', 'Vienna')
+        if ($Language -ne 'all') { $Covers += @('--language', $Language) }
+        & $Python @Covers
+        if ($LASTEXITCODE -ne 0) { throw 'Vienna MP4s were built. Thumbnail generation failed.' }
+        if ($Language -eq 'all') {
+            & $Python (Join-Path $Project 'scripts\review_exports.py')
+            if ($LASTEXITCODE -ne 0) { throw 'Vienna MP4s and thumbnails were built. The delivery QA check failed.' }
+        }
+    }
 } finally {
     $Lock.Dispose()
 }

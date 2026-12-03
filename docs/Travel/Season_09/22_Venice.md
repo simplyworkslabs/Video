@@ -1,4 +1,4 @@
-Read @Venice_Codex_Production_Prompt.md and execute its instructions using @Venice_Creative_Production.json as the machine-readable source of truth and @Venice_Creative_Production.md as the editorial reference.
+in output/Venice folder, Read @Venice_Codex_Production_Prompt.md and execute its instructions using @Venice_Creative_Production.json as the machine-readable source of truth and @Venice_Creative_Production.md as the editorial reference.
 
 Reuse the existing successful cinematic travel video production pipeline wherever possible.
 
@@ -223,4 +223,18 @@ Planned videos
 Cinematic Travel Series — cumulative production scope
 
 **Production note:** All three downloadable files have been generated using the existing Athens JSON schema. Timeline continuity, frame counts, act boundaries, narration-to-shot references, and multilingual language keys have been programmatically validated. Actual voiceover timing, native-language review, footage acquisition, licensing, remaining factual checks, subtitle synchronization, and final rendering remain Codex's responsibility.
+
+---
+---
+
+Venice is ready to build. Preflight verified all 48 shots and the exact 179-second timeline. The Grand Canal and Salute reveal stays at **1:52**, and the oar reflection returns at **2:52**. Four localized thumbnails are already in the [Venice output folder](C:/Projects/video/output/Venice/output). Earlier exports matched their original hashes.
+
+From `C:\Projects\video`, run these in order:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_venice.ps1 -VoicesOnly
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_venice.ps1 -Offline
+```
+
+The first command records narration and generates timed captions. The second renders and validates all four watermark-free MP4s. Both steps are pending your run. [Production notes](C:/Projects/video/output/Venice/README.md) · [Thumbnail preview](C:/Projects/video/output/Venice/reports/city-thumbnails.jpg)
 

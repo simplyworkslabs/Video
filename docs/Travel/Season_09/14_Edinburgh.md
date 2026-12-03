@@ -207,3 +207,20 @@ Cinematic Travel Series — cumulative production scope
 
 **Production note:** All three downloadable files have been generated using the existing San Francisco JSON schema. Timeline continuity, frame counts, act boundaries, and multilingual language keys have been programmatically validated. Final narration-to-shot alignment, actual voiceover duration, native-language review, remaining factual checks, footage acquisition, licensing, subtitle synchronization, and rendering remain Codex's responsibility.
 
+---
+---
+
+**Edinburgh — Where the Stone Meets the Wild** is finished. All four watermark-free MP4s are together in `output/Edinburgh/output`. Each passed validation at **179.000 seconds, 1080 × 1920, and 30 fps**.
+
+- [English MP4](/C:/Projects/video/output/Edinburgh/output/Edinburgh_Cinematic_Travel_Short_EN.mp4)
+- [Simplified Chinese MP4](/C:/Projects/video/output/Edinburgh/output/Edinburgh_Cinematic_Travel_Short_ZH.mp4)
+- [German MP4](/C:/Projects/video/output/Edinburgh/output/Edinburgh_Cinematic_Travel_Short_DE.mp4)
+- [Russian MP4](/C:/Projects/video/output/Edinburgh/output/Edinburgh_Cinematic_Travel_Short_RU.mp4)
+
+The edit preserves all 48 shots and the supplied narration, with the Arthur’s Seat reveal at **1:40**, the cut to Dean Village at **2:04**, and the stone passage and fiddle returning at **2:52**. The English edition uses Edge TTS’s UK English voice Ryan. Independent historical, native-language pronunciation, and commercial rights reviews remain open. The supplied files and 40 earlier exports matched their original hashes. [Delivery and QA](/C:/Projects/video/output/Edinburgh/reports/DELIVERY.md) · [Illustration provenance and prompts](/C:/Projects/video/output/Edinburgh/assets/provenance.json)
+
+To rebuild using cached narration, run this from the repository root.
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_edinburgh.ps1 -Offline
+```

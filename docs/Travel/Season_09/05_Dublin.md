@@ -221,3 +221,6 @@ Cinematic Travel Series — cumulative production scope
 
 **Production note:** All three downloadable files have been generated using the existing Paris JSON schema. Timeline continuity, frame counts, act boundaries, narration-to-shot references, and multilingual language keys have been programmatically validated. Actual voiceover timing, native-language review, remaining factual checks, footage acquisition, licensing, coastal filming conditions, subtitle synchronization, and final rendering remain Codex's responsibility.
 
+---
+---
+
