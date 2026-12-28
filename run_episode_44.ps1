@@ -6,7 +6,7 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 $Root = $PSScriptRoot
-$Episode = Join-Path $Root 'Season_05_Wonders_of_the_World\Episode_44_Taj_Mahal'
+$Episode = Join-Path $Root 'Wonders_of_the_World\Episode_44_Taj_Mahal'
 $Python = Join-Path $Root '.venv\Scripts\python.exe'
 if (-not (Test-Path -LiteralPath $Python)) { throw "Python venv not found: $Python. Create it and install the episode requirements first." }
 foreach ($Tool in @('ffmpeg','ffprobe')) {

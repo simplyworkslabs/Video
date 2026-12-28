@@ -2,7 +2,7 @@ param([switch]$VoicesOnly,[switch]$VisualsOnly,[switch]$Offline)
 $ErrorActionPreference='Stop'
 $root=Split-Path -Parent $MyInvocation.MyCommand.Path
 $python=Join-Path $root '.venv\Scripts\python.exe'
-$project=Join-Path $root 'Season_05_Wonders_of_the_World\Episode_43_Machu_Picchu\project'
+$project=Join-Path $root 'Wonders_of_the_World\Episode_43_Machu_Picchu\project'
 if(-not (Test-Path -LiteralPath $python)){throw 'Missing .venv\Scripts\python.exe. Create the project virtual environment with Python 3.11 or newer first.'}
 foreach($tool in @('ffmpeg','ffprobe')){
  if(-not (Get-Command $tool -ErrorAction SilentlyContinue)){throw "Missing $tool on PATH. Install FFmpeg with FFprobe, then reopen PowerShell."}

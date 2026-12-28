@@ -21,7 +21,7 @@ function Remove-CacheDirectory([System.IO.DirectoryInfo]$Directory) {
 }
 
 $Root = (Get-Item -LiteralPath $PSScriptRoot -Force).FullName.TrimEnd('\')
-$Project = Join-Path $Root 'Season_6_Architectural_Icons\Episode_52_Statue_of_Liberty\project'
+$Project = Join-Path $Root 'output\Episode_52_Statue_of_Liberty\project'
 if (-not (Test-Path -LiteralPath (Join-Path $Project 'render_liberty.py') -PathType Leaf)) {
     throw 'Run this script from the video project root.'
 }

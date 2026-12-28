@@ -8,7 +8,7 @@ $ErrorActionPreference = 'Stop'
 if ($VoicesOnly -and $VisualsOnly) { throw 'Choose -VoicesOnly or -VisualsOnly.' }
 $env:PYTHONUTF8 = '1'
 $Python = Join-Path $PSScriptRoot '.venv\Scripts\python.exe'
-$Project = Join-Path $PSScriptRoot 'Season_6_Architectural_Icons\Episode_57_Hagia_Sophia\project'
+$Project = Join-Path $PSScriptRoot 'output\Episode_57_Hagia_Sophia\project'
 if (-not (Test-Path -LiteralPath $Python)) { throw "Missing project Python: $Python" }
 foreach ($Tool in @('ffmpeg','ffprobe')) {
     if (-not (Get-Command $Tool -ErrorAction SilentlyContinue)) { throw "Missing $Tool on PATH." }

@@ -3,7 +3,7 @@ $ErrorActionPreference='Stop'
 $root=Split-Path -Parent $MyInvocation.MyCommand.Path
 $python=Join-Path $root '.venv\Scripts\python.exe'
 if (-not (Test-Path -LiteralPath $python)) { throw 'Use the existing project Python environment with NumPy and edge-tts.' }
-$project=Join-Path $root 'Season_05_Wonders_of_the_World\Episode_41_Great_Wall_of_China\project'
+$project=Join-Path $root 'Wonders_of_the_World\Episode_41_Great_Wall_of_China\project'
 $arguments=@((Join-Path $project 'render_zh.py'))
 if ($VisualsOnly) { $arguments += '--visuals-only' }
 if ($Offline) { $arguments += '--offline' }

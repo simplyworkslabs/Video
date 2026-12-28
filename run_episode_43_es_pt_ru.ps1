@@ -9,7 +9,7 @@ $env:PYTHONUTF8='1'
 if($VoicesOnly -and $VisualsOnly){throw 'Choose -VoicesOnly or -VisualsOnly, not both.'}
 $root=Split-Path -Parent $MyInvocation.MyCommand.Path
 $python=Join-Path $root '.venv\Scripts\python.exe'
-$project=Join-Path $root 'Season_05_Wonders_of_the_World\Episode_43_Machu_Picchu\project'
+$project=Join-Path $root 'Wonders_of_the_World\Episode_43_Machu_Picchu\project'
 if(-not (Test-Path -LiteralPath $python)){throw 'Missing .venv\Scripts\python.exe. Create the Python virtual environment first.'}
 foreach($tool in @('ffmpeg','ffprobe')){if(-not (Get-Command $tool -ErrorAction SilentlyContinue)){throw "Missing $tool on PATH."}}
 if(-not (Test-Path -LiteralPath 'C:\Windows\Fonts\arial.ttf')){throw 'Arial is required for Spanish, Portuguese and Cyrillic overlays/subtitles.'}

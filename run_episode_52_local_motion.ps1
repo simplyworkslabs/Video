@@ -3,7 +3,7 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
-$Episode = Join-Path $PSScriptRoot 'Season_6_Architectural_Icons\Episode_52_Statue_of_Liberty'
+$Episode = Join-Path $PSScriptRoot 'output\Episode_52_Statue_of_Liberty'
 $PilotDir = Join-Path $Episode 'project\cache\local_motion'
 $BasePython = Join-Path $PSScriptRoot '.venv\Scripts\python.exe'
 $PilotPython = Join-Path $PilotDir 'venv\Scripts\python.exe'

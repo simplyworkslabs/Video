@@ -7,7 +7,7 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
-$episode = Join-Path $root 'Season_05_Wonders_of_the_World\Episode_41_Great_Wall_of_China'
+$episode = Join-Path $root 'Wonders_of_the_World\Episode_41_Great_Wall_of_China'
 $python = Join-Path $root '.venv\Scripts\python.exe'
 if (-not (Test-Path -LiteralPath $python)) {
     $basePython = (Get-Command python -ErrorAction Stop).Source

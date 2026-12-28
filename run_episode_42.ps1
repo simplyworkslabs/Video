@@ -2,7 +2,7 @@ param([switch]$VoicesOnly,[switch]$VisualsOnly,[switch]$Offline)
 $ErrorActionPreference='Stop'
 $root=Split-Path -Parent $MyInvocation.MyCommand.Path
 $python=Join-Path $root '.venv\Scripts\python.exe'
-$project=Join-Path $root 'Season_05_Wonders_of_the_World\Episode_42_Petra\project'
+$project=Join-Path $root 'Wonders_of_the_World\Episode_42_Petra\project'
 if (-not (Test-Path -LiteralPath $python)) { throw 'Existing project .venv is required (numpy, edge-tts).' }
 $arguments=@((Join-Path $project $(if($VoicesOnly){'voices.py'}else{'render.py'})))
 if($Offline){$arguments+='--offline'}

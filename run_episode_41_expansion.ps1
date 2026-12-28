@@ -8,7 +8,7 @@ $ErrorActionPreference = 'Stop'
 if ($PrepareOnly -and $VoicesOnly) { throw 'Choose -PrepareOnly or -VoicesOnly.' }
 $env:PYTHONUTF8 = '1'
 $Python = Join-Path $PSScriptRoot '.venv\Scripts\python.exe'
-$Project = Join-Path $PSScriptRoot 'Season_05_Wonders_of_the_World\Episode_41_Great_Wall_of_China\project'
+$Project = Join-Path $PSScriptRoot 'Wonders_of_the_World\Episode_41_Great_Wall_of_China\project'
 if (-not (Test-Path -LiteralPath $Python)) { throw "Missing project Python: $Python" }
 foreach ($Tool in @('ffmpeg','ffprobe')) {
     if (-not (Get-Command $Tool -ErrorAction SilentlyContinue)) { throw "Missing $Tool on PATH." }
