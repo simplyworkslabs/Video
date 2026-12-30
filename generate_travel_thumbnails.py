@@ -150,7 +150,11 @@ def main():
                         help="Rebuild only this destination.")
     parser.add_argument("--language", choices=LANGUAGES, help="Rebuild only this language.")
     options = parser.parse_args()
-    destinations = (options.city,) if options.city else DESTINATIONS
+    destinations = (options.city,) if options.city else tuple(
+        city for city in DESTINATIONS if (ROOT / "output" / city).is_dir()
+    )
+    if not destinations:
+        parser.error("No default destination projects exist. Use --city to select a project.")
     editions = read_editions(destinations, options.language)
     checked_inputs = {p: checksum(p) for row in editions for p in (row[3], row[4])}
     for city, locale, name, source, _, target in editions:
